@@ -1,4 +1,5 @@
 ﻿l_simp_chinese:
+ bgbn_FRONTEND_NAME: "大少女乐团国"
  bgbn_start.2.a: "那就开场吧。"
  bgbn_setting_extra_events: "额外日常事件"
  bgbn_setting_gift: "开局赠礼（一次性）"
@@ -20,4 +21,3 @@
  bgbn_tap_to_start: "TAP TO START"
  bgbn_open_setting: "打开本局设置"
  bgbn_open_setting_desc: "重新打开大少女乐团国的本局设置界面。"
-

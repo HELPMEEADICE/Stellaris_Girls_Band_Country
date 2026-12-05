@@ -1,7 +1,7 @@
 guiTypes = {
 
 	#设置项的选项按钮容器（custom_gui_option 指向这里）
-	containerWindowType = {
+		containerWindowType = {
 		name = "bgbn_setting_option"
 		position = { x=0 y=0 }
 		size = { width = 400 height = 57 }
@@ -11,7 +11,7 @@ guiTypes = {
 			quadTextureSprite = "GFX_button_animated_265_34"
 			position = { x=0 y=0 }
 			font = "cg_16b"
-			text = "bgbn_tap_to_start"
+			text = "OPTION_TEXT"
 			clicksound = "confirm_click"
 		}
 
@@ -19,6 +19,12 @@ guiTypes = {
 			name = "trigger_icons"
 			position = { x = 0  y = 10 }
 			size = { x=65 y= 28 }
+		}
+		OverlappingElementsBoxType = {
+			name = "effect_icons"
+			position = { x = 370 y = 8 }
+			size = { x = 72 y = 28 }
+			format = right
 		}
 	}
 
@@ -32,7 +38,7 @@ guiTypes = {
 
 		background = {
 			name = "background"
-			quadTextureSprite = "gfx_message_bg"
+			quadTextureSprite = "GFX_tile_large_bg"
 		}
 
 		#标题
@@ -120,6 +126,101 @@ guiTypes = {
 			font = "cg_16b"
 			text = "bgbn_setting_placeholder"
 			effect = "bgbn_setting_placeholder_effect"
+		}
+		#============ 引擎要求的外交控件（照原版 diplomacy_curator_event_view.gui 结构，坐标移出屏幕）============
+		containerWindowType = {
+			name = "portrait_background"
+			position = { x = -1453 y = -12450 }
+			size = { width = 964 height = 350 }
+			clipping = yes
+			iconType = { name = "event_picture" spriteType = "GFX_diplomacy_portrait_frame" position = { x = -6 y = -5 } }
+			iconType = { name = "portrait" position = { x = 250 y = 0 } spriteType = "GFX_portrait_character" }
+		}
+		containerWindowType = {
+			name = "portrait"
+			position = { x = -1453 y = -12450 }
+			size = { width = 964 height = 350 }
+			clipping = yes
+			iconType = { name = "portrait" spriteType = "GFX_portrait_gamesetup_mask" alwaysTransparent = yes }
+			iconType = { name = "black_frame" spriteType = "GFX_diplomacy_portrait_shadow_frame" position = { x = -4 y = -5 } alwaysTransparent = yes }
+			iconType = { name = "stripes_1" spriteType = "GFX_diplomacy_stripes_2" alwaysTransparent = yes }
+			iconType = { name = "city_frame" spriteType = "GFX_diplomacy_portrait_frame" position = { x = -6 y = -5 } alwaysTransparent = yes }
+		}
+		iconType = { name = "empire_info_bg" spriteType = "GFX_diplomacy_dark_fade_bg" position = { x = -1453 y = -12450 } alwaysTransparent = yes }
+		instantTextBoxType = { name = "empire_name" font = "malgun_goth_24" position = { x = -1453 y = -12450 } maxWidth = 450 maxHeight = 16 format = LEFT fixedSize = yes text_color_code = "E" }
+		instantTextBoxType = { name = "empire_government_type" font = "cg_16b" position = { x = -1453 y = -12450 } maxWidth = 250 maxHeight = 16 format = LEFT fixedSize = yes text_color_code = "Y" }
+		instantTextBoxType = { name = "empire_personality_type" font = "cg_16b" position = { x = -1453 y = -12450 } maxWidth = 250 maxHeight = 16 format = LEFT fixedSize = yes }
+		OverlappingElementsBoxType = { name = "empire_ethics_icons" position = { x = -1453 y = -12450 } size = { x = 240 y = 30 } spacing = 2.0 format = left }
+		buttonType = { name = "empire_flag" quadTextureSprite = "GFX_empire_flag_128" position = { x = -1453 y = -12450 } orientation = UPPER_LEFT }
+		containerWindowType = {
+			name = "leader_details"
+			position = { x = -1453 y = -12450 }
+			containerWindowType = {
+				name = "empire_traits_box"
+				position = { x = 0 y = -5 }
+				size = { width = 210 height = 75 }
+				background = { name = "ethics_bg" spriteType = "GFX_tiles_dark_area_cut_8" }
+			}
+			instantTextBoxType = { name = "empire_traits_label" position = { x = 214 y = 37 } font = "cg_16b" maxWidth = 230 maxHeight = 20 fixedSize = yes format = left alwaysTransparent = yes }
+			overlappingElementsBoxType = { name = "leader_traits" position = { x = 215 y = 55 } size = { x = 125 y = 330 } }
+			instantTextBoxType = { name = "leader_name" position = { x = 10 y = 0 } font = "cg_16b" maxWidth = 330 maxHeight = 20 fixedSize = yes format = left text_color_code = "E" }
+			instantTextBoxType = { name = "leader_species" position = { x = 10 y = 18 } font = "cg_16b" maxWidth = 330 maxHeight = 20 fixedSize = yes format = left }
+		}
+		containerWindowType = {
+			name = "opinion_window"
+			position = { x = -1453 y = -12450 }
+			size = { width = 94 height = 30 }
+			background = { name = "opinion_bg" spriteType = "GFX_tiled_window_transparent" }
+			iconType = { name = "their_opinion_icon" spriteType = "GFX_diplomacy_opinion" position = { x = 7 y = 4 } alwaysTransparent = yes }
+			instantTextBoxType = { name = "their_opinion" font = "cg_16b" maxWidth = 40 position = { x = 40 y = 7 } format = left alwaysTransparent = yes }
+		}
+		instantTextBoxType = { name = "heading" font = "malgun_goth_24" position = { x = -1453 y = -12450 } maxWidth = 543 maxHeight = 22 fixedSize = yes alwaysTransparent = yes }
+		iconType = { name = "empire_header_line" quadTextureSprite = "GFX_line_long_caravaneer" position = { x = -1453 y = -12450 } alwaysTransparent = yes }
+		buttonType = { name = "focus_button" position = { x = -1453 y = -12450 } spriteType = "GFX_fleetview_focus" buttonFont = "cg_16b" }
+		buttonType = { name = "tts_button" position = { x = -1453 y = -12450 } spriteType = "GFX_button_tts_start" buttonFont = "cg_16b" }
+		buttonType = { name = "alien_message_background" size = { x = 485 y = 240 } position = { x = -1453 y = -12450 } spriteType = "GFX_tiles_dark_area_cut_8" alwaysTransparent = yes }
+		instantTextBoxType = { name = "alien_message" font = "cg_16b" position = { x = -1453 y = -12450 } maxWidth = 465 maxHeight = 220 format = left scrollbartype = "standardtext_slider" }
+		buttonType = { name = "confirm_button" quadTextureSprite = "GFX_standard_button_142_34_button" position = { x = -1453 y = -12450 } font = "cg_16b" text = "MESSAGE_OK" clicksound = "confirmation" }
+
+
+
+		#============ 选项区（照舰R：EVENT_DIPLO 可见，option_list 放在右下角）============
+		containerWindowType = {
+			name = "EVENT_DIPLO"
+			position = { x = 720 y = 560 }
+			size = { width = 460 height = 200 }
+			moveable = no
+
+			instantTextBoxType = {
+				name = "action_title"
+				font = "cg_16b"
+				position = { x = 0 y = -40 }
+				maxWidth = 460
+				maxHeight = 40
+				format = CENTER_LEFT
+				fixedSize = yes
+				alwaysTransparent = yes
+			}
+			instantTextBoxType = { name = "action_desc" font = "cg_16b" position = { x = -1453 y = -12450 } } # hidden
+
+			listboxType = {
+				name = "option_list"
+				position = { x = 0 y = 0 }
+				backGround = ""
+				size = { x = 460 y = 150 }
+				spacing = 10
+				scrollbartype = "standardlistbox_slider"
+				borderSize = { x = 0 y = 0 }
+				Orientation = "UPPER_LEFT"
+			}
+		}
+		#关闭按钮（没有它玩家出不去）
+		buttonType = {
+			name = "close"
+			quadTextureSprite = "GFX_close"
+			position = { x = 1160 y = 8 }
+			shortcut = "ESCAPE"
+			clicksound = "back_click"
 		}
 
 	}
