@@ -23,9 +23,10 @@ country_event = {
 	title = bgbn_setting_header
 	desc = bgbn_setting_placeholder_tip
 	picture = GFX_evt_kirakira
-	diplomatic = yes
-	custom_gui = bgbn_setting_window
-	custom_gui_option = bgbn_setting_option
+	# 2026-12-17 staff 要求：注释掉 UI 界面（custom_gui 设置窗口），事件退回普通弹窗
+	#diplomatic = yes
+	#custom_gui = bgbn_setting_window
+	#custom_gui_option = bgbn_setting_option
 
 	trigger = {
 		has_authority = auth_radiant_harmony
