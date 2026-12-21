@@ -1,10 +1,10 @@
-create_sakiko = { #丰川祥子
+create_bgbn_sakiko = { #丰川祥子
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_sakiko1
-		custom_description = PRESCRIPTED_ruler_name_sakiko1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_sakiko1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_sakiko1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -13,27 +13,27 @@ create_sakiko = { #丰川祥子
 		randomize_traits = no
 		background_ethic = ethic_authoritarian
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_mujica
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_mujica
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = sakiko_leader_mujica_portrait
-			set_leader_flag = sakiko
-			set_leader_flag = mujica
+			change_leader_portrait = sakiko_leader_bgbn_mujica_portrait
+			set_leader_flag = bgbn_sakiko
+			set_leader_flag = bgbn_mujica
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_keyboardist
-			save_global_event_target_as = sakiko
+			save_global_event_target_as = bgbn_sakiko
 		}
 	}
 }
-create_mutsumi = { #若叶睦
+create_bgbn_mutsumi = { #若叶睦
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_mutsumi1
-		custom_description = PRESCRIPTED_ruler_name_mutsumi1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_mutsumi1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_mutsumi1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -42,27 +42,27 @@ create_mutsumi = { #若叶睦
 		randomize_traits = no
 		background_ethic = ethic_spiritualist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_mujica
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_mujica
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = mutsumi_leader_mujica_portrait
-			set_leader_flag = mutsumi
-			set_leader_flag = mujica
+			change_leader_portrait = mutsumi_leader_bgbn_mujica_portrait
+			set_leader_flag = bgbn_mutsumi
+			set_leader_flag = bgbn_mujica
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_guitarist
-			save_global_event_target_as = mutsumi
+			save_global_event_target_as = bgbn_mutsumi
 		}
 	}
 }
-create_uika = { #三角初华
+create_bgbn_uika = { #三角初华
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_uika1
-		custom_description = PRESCRIPTED_ruler_name_uika1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_uika1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_uika1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -71,27 +71,27 @@ create_uika = { #三角初华
 		randomize_traits = no
 		background_ethic = ethic_authoritarian
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_mujica
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_mujica
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = uika_leader_mujica_portrait
-			set_leader_flag = uika
-			set_leader_flag = mujica
+			change_leader_portrait = uika_leader_bgbn_mujica_portrait
+			set_leader_flag = bgbn_uika
+			set_leader_flag = bgbn_mujica
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_vocal
-			save_global_event_target_as = uika
+			save_global_event_target_as = bgbn_uika
 		}
 	}
 }
-create_umiri = { #八幡海玲
+create_bgbn_umiri = { #八幡海玲
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_umiri1
-		custom_description = PRESCRIPTED_ruler_name_umiri1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_umiri1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_umiri1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -100,27 +100,27 @@ create_umiri = { #八幡海玲
 		randomize_traits = no
 		background_ethic = ethic_authoritarian
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_mujica
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_mujica
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = umiri_leader_mujica_portrait
-			set_leader_flag = umiri
-			set_leader_flag = mujica
+			change_leader_portrait = umiri_leader_bgbn_mujica_portrait
+			set_leader_flag = bgbn_umiri
+			set_leader_flag = bgbn_mujica
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_bassist
-			save_global_event_target_as = umiri
+			save_global_event_target_as = bgbn_umiri
 		}
 	}
 }
-create_nyamu = { #祐天寺若麦
+create_bgbn_nyamu = { #祐天寺若麦
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_nyamu1
-		custom_description = PRESCRIPTED_ruler_name_nyamu1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_nyamu1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_nyamu1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -129,59 +129,59 @@ create_nyamu = { #祐天寺若麦
 		randomize_traits = no
 		background_ethic = ethic_egalitarian
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_mujica
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_mujica
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = nyamu_leader_mujica_portrait
-			set_leader_flag = nyamu
-			set_leader_flag = mujica
+			change_leader_portrait = nyamu_leader_bgbn_mujica_portrait
+			set_leader_flag = bgbn_nyamu
+			set_leader_flag = bgbn_mujica
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_drummer
-			save_global_event_target_as = nyamu
+			save_global_event_target_as = bgbn_nyamu
 		}
 	}
 }
 
-fix_mujica = {
+fix_bgbn_mujica = {
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = sakiko
+			has_leader_flag = bgbn_sakiko
 		}
-		change_leader_portrait = "sakiko_leader_mujica_portrait"
+		change_leader_portrait = "sakiko_leader_bgbn_mujica_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = mutsumi
+			has_leader_flag = bgbn_mutsumi
 		}
-		change_leader_portrait = "mutsumi_leader_mujica_portrait"
+		change_leader_portrait = "mutsumi_leader_bgbn_mujica_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = umiri
+			has_leader_flag = bgbn_umiri
 		}
-		change_leader_portrait = "umiri_leader_mujica_portrait"
+		change_leader_portrait = "umiri_leader_bgbn_mujica_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = uika
+			has_leader_flag = bgbn_uika
 		}
-		change_leader_portrait = "uika_leader_mujica_portrait"
+		change_leader_portrait = "uika_leader_bgbn_mujica_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = nyamu
+			has_leader_flag = bgbn_nyamu
 		}
-		change_leader_portrait = "nyamu_leader_mujica_portrait"
+		change_leader_portrait = "nyamu_leader_bgbn_mujica_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}

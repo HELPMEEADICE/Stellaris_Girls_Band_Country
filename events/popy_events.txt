@@ -1,53 +1,53 @@
-namespace = popy
+namespace = bgbn_popy
 
 country_event = {
-	id = popy.0
+	id = bgbn_popy.0
 	is_triggered_only = yes
 	diplomatic = yes
 	picture_event_data = {
-		portrait = popy_leader_popipa_portrait
+		portrait = popy_leader_bgbn_popipa_portrait
 		room = ksm_room
 	}
-	title = popy.0.t
-	desc = popy.0.d
+	title = bgbn_popy.0.t
+	desc = bgbn_popy.0.d
 
 	option = {
-		name = popy.scientist
-		set_country_flag = POPY_scientist
-		creat_popy_scientist = yes
+		name = bgbn_popy.scientist
+		set_country_flag = bgbn_POPY_scientist
+		creat_bgbn_popy_scientist = yes
 	}
 
 	option = {
-		name = popy.commander
-		set_country_flag = POPY_commander
-		creat_popy_commander = yes
+		name = bgbn_popy.commander
+		set_country_flag = bgbn_POPY_commander
+		creat_bgbn_popy_commander = yes
 	}
 
 	option = {
-		name = popy.official
-		set_country_flag = POPY_official
-		creat_popy_official = yes
+		name = bgbn_popy.official
+		set_country_flag = bgbn_POPY_official
+		creat_bgbn_popy_official = yes
 	}
 }
 
 #从科学家进入
 country_event = {
-	id = popy.1
+	id = bgbn_popy.1
 	is_triggered_only = yes
 	diplomatic = yes
 	picture_event_data = {
-		portrait = popy_leader_popipa_portrait
+		portrait = popy_leader_bgbn_popipa_portrait
 		room = ksm_room
 	}
-	title = popy.1.t
-	desc = popy.1.d
+	title = bgbn_popy.1.t
+	desc = bgbn_popy.1.d
 
 	option = {
-		name = popy.commander
+		name = bgbn_popy.commander
 		hidden_effect = {
 			every_owned_leader = {
         		limit = {
-        		    has_leader_flag = popy
+        		    has_leader_flag = bgbn_popy
         		}
 				remove_leader = THIS
         		kill_leader = { 
@@ -56,17 +56,17 @@ country_event = {
 				}
         	}
 		}
-		remove_country_flag = POPY_scientist
-		set_country_flag = POPY_commander
-		creat_popy_commander = yes
+		remove_country_flag = bgbn_POPY_scientist
+		set_country_flag = bgbn_POPY_commander
+		creat_bgbn_popy_commander = yes
 	}
 
 	option = {
-		name = popy.official
+		name = bgbn_popy.official
 		hidden_effect = {
 			every_owned_leader = {
         		limit = {
-        		    has_leader_flag = popy
+        		    has_leader_flag = bgbn_popy
         		}
 				remove_leader = THIS
         		kill_leader = { 
@@ -75,31 +75,31 @@ country_event = {
 				}
         	}
 		}
-		remove_country_flag = POPY_scientist
-		set_country_flag = POPY_official
-		creat_popy_official = yes
+		remove_country_flag = bgbn_POPY_scientist
+		set_country_flag = bgbn_POPY_official
+		creat_bgbn_popy_official = yes
 	}
 }
 
 
 #从军官进入
 country_event = {
-	id = popy.2
+	id = bgbn_popy.2
 	is_triggered_only = yes
 	diplomatic = yes
 	picture_event_data = {
-		portrait = popy_leader_popipa_portrait
+		portrait = popy_leader_bgbn_popipa_portrait
 		room = ksm_room
 	}
-	title = popy.2.t
-	desc = popy.2.d
+	title = bgbn_popy.2.t
+	desc = bgbn_popy.2.d
 
 	option = {
-		name = popy.scientist
+		name = bgbn_popy.scientist
 		hidden_effect = {
 			every_owned_leader = {
         		limit = {
-        		    has_leader_flag = popy
+        		    has_leader_flag = bgbn_popy
         		}
 				remove_leader = THIS
         		kill_leader = { 
@@ -108,17 +108,17 @@ country_event = {
 				}
         	}
 		}
-		remove_country_flag = POPY_commander
-		set_country_flag = POPY_scientist
-		creat_popy_scientist = yes
+		remove_country_flag = bgbn_POPY_commander
+		set_country_flag = bgbn_POPY_scientist
+		creat_bgbn_popy_scientist = yes
 	}
 
 	option = {
-		name = popy.official
+		name = bgbn_popy.official
 		hidden_effect = {
 			every_owned_leader = {
         		limit = {
-        		    has_leader_flag = popy
+        		    has_leader_flag = bgbn_popy
         		}
 				remove_leader = THIS
         		kill_leader = { 
@@ -127,30 +127,30 @@ country_event = {
 				}
         	}
 		}
-		remove_country_flag = POPY_commander
-		set_country_flag = POPY_official
-		creat_popy_official = yes
+		remove_country_flag = bgbn_POPY_commander
+		set_country_flag = bgbn_POPY_official
+		creat_bgbn_popy_official = yes
 	}
 }
 
 #从行政官进入
 country_event = {
-	id = popy.3
+	id = bgbn_popy.3
 	is_triggered_only = yes
 	diplomatic = yes
 	picture_event_data = {
-		portrait = popy_leader_popipa_portrait
+		portrait = popy_leader_bgbn_popipa_portrait
 		room = ksm_room
 	}
-	title = popy.3.t
-	desc = popy.3.d
+	title = bgbn_popy.3.t
+	desc = bgbn_popy.3.d
 
 	option = {
-		name = popy.scientist
+		name = bgbn_popy.scientist
 		hidden_effect = {
 			every_owned_leader = {
         		limit = {
-        		    has_leader_flag = popy
+        		    has_leader_flag = bgbn_popy
         		}
 				remove_leader = THIS
         		kill_leader = { 
@@ -159,17 +159,17 @@ country_event = {
 				}
         	}
 		}
-		remove_country_flag = POPY_official
-		set_country_flag = POPY_scientist
-		creat_popy_scientist = yes
+		remove_country_flag = bgbn_POPY_official
+		set_country_flag = bgbn_POPY_scientist
+		creat_bgbn_popy_scientist = yes
 	}
 
 	option = {
-		name = popy.commander
+		name = bgbn_popy.commander
 		hidden_effect = {
 			every_owned_leader = {
         		limit = {
-        		    has_leader_flag = popy
+        		    has_leader_flag = bgbn_popy
         		}
 				remove_leader = THIS
         		kill_leader = { 
@@ -178,8 +178,8 @@ country_event = {
 				}
         	}
 		}
-		remove_country_flag = POPY_official
-		set_country_flag = POPY_commander
-		creat_popy_commander = yes
+		remove_country_flag = bgbn_POPY_official
+		set_country_flag = bgbn_POPY_commander
+		creat_bgbn_popy_commander = yes
 	}
 }

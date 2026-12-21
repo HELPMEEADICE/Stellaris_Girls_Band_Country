@@ -1,11 +1,11 @@
-creat_popy_scientist = {
+creat_bgbn_popy_scientist = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		background_job = executive
 		skip_background_generation = yes
-		name = PRESCRIPTED_ruler_name_popy1
-		custom_description = PRESCRIPTED_ruler_name_popy1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_popy1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_popy1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -13,25 +13,25 @@ creat_popy_scientist = {
 		skill = 10
 		randomize_traits = no
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_popy_scientist
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_popy_scientist
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = popy_leader_popipa_portrait
-			set_leader_flag = popy
-			save_global_event_target_as = popy
+			change_leader_portrait = popy_leader_bgbn_popipa_portrait
+			set_leader_flag = bgbn_popy
+			save_global_event_target_as = bgbn_popy
 		}
 	}
 }
-creat_popy_official = {
+creat_bgbn_popy_official = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official
 		background_job = executive
 		skip_background_generation = yes
-		name = PRESCRIPTED_ruler_name_popy1
-		custom_description = PRESCRIPTED_ruler_name_popy1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_popy1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_popy1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -39,25 +39,25 @@ creat_popy_official = {
 		skill = 10
 		randomize_traits = no
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_popy_official
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_popy_official
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = popy_leader_popipa_portrait
-			set_leader_flag = popy
-			save_global_event_target_as = popy
+			change_leader_portrait = popy_leader_bgbn_popipa_portrait
+			set_leader_flag = bgbn_popy
+			save_global_event_target_as = bgbn_popy
 		}
 	}
 }
-creat_popy_commander = {
+creat_bgbn_popy_commander = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		background_job = executive
 		skip_background_generation = yes
-		name = PRESCRIPTED_ruler_name_popy1
-		custom_description = PRESCRIPTED_ruler_name_popy1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_popy1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_popy1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -65,14 +65,14 @@ creat_popy_commander = {
 		skill = 10
 		randomize_traits = no
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_popy_commander
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_popy_commander
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = popy_leader_popipa_portrait
-			set_leader_flag = popy
-			save_global_event_target_as = popy
+			change_leader_portrait = popy_leader_bgbn_popipa_portrait
+			set_leader_flag = bgbn_popy
+			save_global_event_target_as = bgbn_popy
 		}
 	}
 }

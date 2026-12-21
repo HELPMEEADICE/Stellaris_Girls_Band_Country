@@ -1,10 +1,10 @@
-create_ran = {
+create_bgbn_ran = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_ran1
-		custom_description = PRESCRIPTED_ruler_name_ran1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_ran1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_ran1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -13,28 +13,28 @@ create_ran = {
 		randomize_traits = no
 		background_ethic = ethic_pacifist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_ag
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_ag
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = ran_leader_ag_portrait
-			set_leader_flag = ran
-			set_leader_flag = ag
+			change_leader_portrait = ran_leader_bgbn_ag_portrait
+			set_leader_flag = bgbn_ran
+			set_leader_flag = bgbn_ag
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_vocal
-			save_global_event_target_as = ran
+			save_global_event_target_as = bgbn_ran
 		}
 	}
 }
-create_moca = {
+create_bgbn_moca = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official
 		background_job = executive
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_moca1
-		custom_description = PRESCRIPTED_ruler_name_moca1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_moca1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_moca1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -43,27 +43,27 @@ create_moca = {
 		randomize_traits = no
 		background_ethic = ethic_authoritarian
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_ag
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_ag
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = moca_leader_ag_portrait
-			set_leader_flag = moca
-			set_leader_flag = ag
+			change_leader_portrait = moca_leader_bgbn_ag_portrait
+			set_leader_flag = bgbn_moca
+			set_leader_flag = bgbn_ag
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_guitarist
-			save_global_event_target_as = moca
+			save_global_event_target_as = bgbn_moca
 		}
 	}
 }
-create_tsugu = {
+create_bgbn_tsugu = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_tsugu1
-		custom_description = PRESCRIPTED_ruler_name_tsugu1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_tsugu1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_tsugu1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -72,27 +72,27 @@ create_tsugu = {
 		randomize_traits = no
 		background_ethic = ethic_materialist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_ag
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_ag
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = tsugu_leader_ag_portrait
-			set_leader_flag = tsugu
-			set_leader_flag = ag
+			change_leader_portrait = tsugu_leader_bgbn_ag_portrait
+			set_leader_flag = bgbn_tsugu
+			set_leader_flag = bgbn_ag
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_keyboardist
-			save_global_event_target_as = tsugu
+			save_global_event_target_as = bgbn_tsugu
 		}
 	}
 }
-create_tme = {
+create_bgbn_tme = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_tme1
-		custom_description = PRESCRIPTED_ruler_name_tme1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_tme1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_tme1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -101,27 +101,27 @@ create_tme = {
 		randomize_traits = no
 		background_ethic = ethic_militarist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_ag
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_ag
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = tme_leader_ag_portrait
-			set_leader_flag = tme
-			set_leader_flag = ag
+			change_leader_portrait = tme_leader_bgbn_ag_portrait
+			set_leader_flag = bgbn_tme
+			set_leader_flag = bgbn_ag
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_drummer
-			save_global_event_target_as = tme
+			save_global_event_target_as = bgbn_tme
 		}
 	}
 }
-create_hmr = {
+create_bgbn_hmr = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_hmr1
-		custom_description = PRESCRIPTED_ruler_name_hmr1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_hmr1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_hmr1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -130,59 +130,59 @@ create_hmr = {
 		randomize_traits = no
 		background_ethic = ethic_xenophile
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_ag
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_ag
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = hmr_leader_ag_portrait
-			set_leader_flag = hmr
-			set_leader_flag = ag
+			change_leader_portrait = hmr_leader_bgbn_ag_portrait
+			set_leader_flag = bgbn_hmr
+			set_leader_flag = bgbn_ag
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_bassist
-			save_global_event_target_as = hmr
+			save_global_event_target_as = bgbn_hmr
 		}
 	}
 }
 
-fix_ag = {
+fix_bgbn_ag = {
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = ran
+			has_leader_flag = bgbn_ran
 		}
-		change_leader_portrait = "ran_leader_ag_portrait"
+		change_leader_portrait = "ran_leader_bgbn_ag_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = moca
+			has_leader_flag = bgbn_moca
 		}
-		change_leader_portrait = "moca_leader_ag_portrait"
+		change_leader_portrait = "moca_leader_bgbn_ag_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = tsugu
+			has_leader_flag = bgbn_tsugu
 		}
-		change_leader_portrait = "tsugu_leader_ag_portrait"
+		change_leader_portrait = "tsugu_leader_bgbn_ag_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = hmr
+			has_leader_flag = bgbn_hmr
 		}
-		change_leader_portrait = "hmr_leader_ag_portrait"
+		change_leader_portrait = "hmr_leader_bgbn_ag_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = tme
+			has_leader_flag = bgbn_tme
 		}
-		change_leader_portrait = "tme_leader_ag_portrait"
+		change_leader_portrait = "tme_leader_bgbn_ag_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}

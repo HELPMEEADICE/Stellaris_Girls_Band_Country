@@ -1,10 +1,10 @@
-create_tomori = { #高松灯
+create_bgbn_tomori = { #高松灯
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_tomori1
-		custom_description = PRESCRIPTED_ruler_name_tomori1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_tomori1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_tomori1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -13,27 +13,27 @@ create_tomori = { #高松灯
 		randomize_traits = no
 		background_ethic = ethic_spiritualist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_mygo
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_mygo
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = tomori_leader_mygo_portrait
-			set_leader_flag = tomori
-			set_leader_flag = mygo
+			change_leader_portrait = tomori_leader_bgbn_mygo_portrait
+			set_leader_flag = bgbn_tomori
+			set_leader_flag = bgbn_mygo
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_vocal
-			save_global_event_target_as = tomori
+			save_global_event_target_as = bgbn_tomori
 		}
 	}
 }
-create_anon = { #千早爱音
+create_bgbn_anon = { #千早爱音
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_anon1
-		custom_description = PRESCRIPTED_ruler_name_anon1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_anon1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_anon1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -42,27 +42,27 @@ create_anon = { #千早爱音
 		randomize_traits = no
 		background_ethic = ethic_materialist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_mygo
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_mygo
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = anon_leader_mygo_portrait
-			set_leader_flag = anon
-			set_leader_flag = mygo
+			change_leader_portrait = anon_leader_bgbn_mygo_portrait
+			set_leader_flag = bgbn_anon
+			set_leader_flag = bgbn_mygo
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_guitarist
-			save_global_event_target_as = anon
+			save_global_event_target_as = bgbn_anon
 		}
 	}
 }
-create_rana = { #要乐奈
+create_bgbn_rana = { #要乐奈
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_rana1
-		custom_description = PRESCRIPTED_ruler_name_rana1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_rana1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_rana1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -71,27 +71,27 @@ create_rana = { #要乐奈
 		randomize_traits = no
 		background_ethic = ethic_militarist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_mygo
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_mygo
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = rana_leader_mygo_portrait
-			set_leader_flag = rana
-			set_leader_flag = mygo
+			change_leader_portrait = rana_leader_bgbn_mygo_portrait
+			set_leader_flag = bgbn_rana
+			set_leader_flag = bgbn_mygo
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_guitarist
-			save_global_event_target_as = rana
+			save_global_event_target_as = bgbn_rana
 		}
 	}
 }
-create_soyo = { #长崎素世
+create_bgbn_soyo = { #长崎素世
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_soyo1
-		custom_description = PRESCRIPTED_ruler_name_soyo1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_soyo1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_soyo1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -100,27 +100,27 @@ create_soyo = { #长崎素世
 		randomize_traits = no
 		background_ethic = ethic_xenophile
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_mygo
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_mygo
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = soyo_leader_mygo_portrait
-			set_leader_flag = soyo
-			set_leader_flag = mygo
+			change_leader_portrait = soyo_leader_bgbn_mygo_portrait
+			set_leader_flag = bgbn_soyo
+			set_leader_flag = bgbn_mygo
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_bassist
-			save_global_event_target_as = soyo
+			save_global_event_target_as = bgbn_soyo
 		}
 	}
 }
-create_taki = { #锥名立希
+create_bgbn_taki = { #锥名立希
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_taki1
-		custom_description = PRESCRIPTED_ruler_name_taki1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_taki1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_taki1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -129,59 +129,59 @@ create_taki = { #锥名立希
 		randomize_traits = no
 		background_ethic = ethic_authoritarian
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_mygo
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_mygo
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = taki_leader_mygo_portrait
-			set_leader_flag = taki
-			set_leader_flag = mygo
+			change_leader_portrait = taki_leader_bgbn_mygo_portrait
+			set_leader_flag = bgbn_taki
+			set_leader_flag = bgbn_mygo
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_drummer
-			save_global_event_target_as = taki
+			save_global_event_target_as = bgbn_taki
 		}
 	}
 }
 
-fix_mygo = {
+fix_bgbn_mygo = {
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = tomori
+			has_leader_flag = bgbn_tomori
 		}
-		change_leader_portrait = "tomori_leader_mygo_portrait"
+		change_leader_portrait = "tomori_leader_bgbn_mygo_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = anon
+			has_leader_flag = bgbn_anon
 		}
-		change_leader_portrait = "anon_leader_mygo_portrait"
+		change_leader_portrait = "anon_leader_bgbn_mygo_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = soyo
+			has_leader_flag = bgbn_soyo
 		}
-		change_leader_portrait = "soyo_leader_mygo_portrait"
+		change_leader_portrait = "soyo_leader_bgbn_mygo_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = rana
+			has_leader_flag = bgbn_rana
 		}
-		change_leader_portrait = "rana_leader_mygo_portrait"
+		change_leader_portrait = "rana_leader_bgbn_mygo_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = taki
+			has_leader_flag = bgbn_taki
 		}
-		change_leader_portrait = "taki_leader_mygo_portrait"
+		change_leader_portrait = "taki_leader_bgbn_mygo_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}

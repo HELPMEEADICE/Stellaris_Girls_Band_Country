@@ -15,7 +15,7 @@ country_event = {
     is_triggered_only = yes
 
     trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
     }
 
     immediate = {
@@ -35,7 +35,7 @@ country_event = {
     is_triggered_only = yes
 
     trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
     }
 
     fire_only_once = yes

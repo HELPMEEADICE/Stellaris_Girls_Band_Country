@@ -1,10 +1,10 @@
-create_mashiro = {	#仓田真白
+create_bgbn_mashiro = {	#仓田真白
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_mashiro1
-		custom_description = PRESCRIPTED_ruler_name_mashiro1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_mashiro1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_mashiro1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -13,27 +13,27 @@ create_mashiro = {	#仓田真白
 		randomize_traits = no
 		background_ethic = ethic_spiritualist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_monica
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_monica
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = mashiro_leader_monica_portrait
-			set_leader_flag = mashiro
-			set_leader_flag = monica
+			change_leader_portrait = mashiro_leader_bgbn_monica_portrait
+			set_leader_flag = bgbn_mashiro
+			set_leader_flag = bgbn_monica
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_vocal
-			save_global_event_target_as = mashiro
+			save_global_event_target_as = bgbn_mashiro
 		}
 	}
 }
-create_rui = {	#八潮瑠唯
+create_bgbn_rui = {	#八潮瑠唯
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_rui1
-		custom_description = PRESCRIPTED_ruler_name_rui1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_rui1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_rui1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -42,27 +42,27 @@ create_rui = {	#八潮瑠唯
 		randomize_traits = no
 		background_ethic = ethic_authoritarian #威权
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_monica
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_monica
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = rui_leader_monica_portrait
-			set_leader_flag = rui
-			set_leader_flag = monica
+			change_leader_portrait = rui_leader_bgbn_monica_portrait
+			set_leader_flag = bgbn_rui
+			set_leader_flag = bgbn_monica
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_violinist
-			save_global_event_target_as = rui
+			save_global_event_target_as = bgbn_rui
 		}
 	}
 }
-create_tsukushi = {	#二叶筑紫
+create_bgbn_tsukushi = {	#二叶筑紫
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_tsukushi1
-		custom_description = PRESCRIPTED_ruler_name_tsukushi1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_tsukushi1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_tsukushi1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -71,27 +71,27 @@ create_tsukushi = {	#二叶筑紫
 		randomize_traits = no
 		background_ethic = ethic_pacifist #和平
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_monica
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_monica
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = tsukushi_leader_monica_portrait
-			set_leader_flag = tsukushi
-			set_leader_flag = monica
+			change_leader_portrait = tsukushi_leader_bgbn_monica_portrait
+			set_leader_flag = bgbn_tsukushi
+			set_leader_flag = bgbn_monica
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_drummer
-			save_global_event_target_as = tsukushi
+			save_global_event_target_as = bgbn_tsukushi
 		}
 	}
 }
-create_nanami = {	#广町七深
+create_bgbn_nanami = {	#广町七深
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_nanami1
-		custom_description = PRESCRIPTED_ruler_name_nanami1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_nanami1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_nanami1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -100,27 +100,27 @@ create_nanami = {	#广町七深
 		randomize_traits = no
 		background_ethic = ethic_egalitarian #平等
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_monica
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_monica
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = nanami_leader_monica_portrait
-			set_leader_flag = nanami
-			set_leader_flag = monica
+			change_leader_portrait = nanami_leader_bgbn_monica_portrait
+			set_leader_flag = bgbn_nanami
+			set_leader_flag = bgbn_monica
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_bassist
-			save_global_event_target_as = nanami
+			save_global_event_target_as = bgbn_nanami
 		}
 	}
 }
-create_toko = { #桐谷透子
+create_bgbn_toko = { #桐谷透子
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_toko1
-		custom_description = PRESCRIPTED_ruler_name_toko1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_toko1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_toko1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -129,59 +129,59 @@ create_toko = { #桐谷透子
 		randomize_traits = no
 		background_ethic = ethic_xenophile
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_monica
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_monica
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = toko_leader_monica_portrait
-			set_leader_flag = toko
-			set_leader_flag = monica
+			change_leader_portrait = toko_leader_bgbn_monica_portrait
+			set_leader_flag = bgbn_toko
+			set_leader_flag = bgbn_monica
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_guitarist
-			save_global_event_target_as = toko
+			save_global_event_target_as = bgbn_toko
 		}
 	}
 }
 
-fix_monica = {
+fix_bgbn_monica = {
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = mashiro
+			has_leader_flag = bgbn_mashiro
 		}
-		change_leader_portrait = "mashiro_leader_monica_portrait"
+		change_leader_portrait = "mashiro_leader_bgbn_monica_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = rui
+			has_leader_flag = bgbn_rui
 		}
-		change_leader_portrait = "rui_leader_monica_portrait"
+		change_leader_portrait = "rui_leader_bgbn_monica_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = nanami
+			has_leader_flag = bgbn_nanami
 		}
-		change_leader_portrait = "nanami_leader_monica_portrait"
+		change_leader_portrait = "nanami_leader_bgbn_monica_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = tsukushi
+			has_leader_flag = bgbn_tsukushi
 		}
-		change_leader_portrait = "tsukushi_leader_monica_portrait"
+		change_leader_portrait = "tsukushi_leader_bgbn_monica_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = toko
+			has_leader_flag = bgbn_toko
 		}
-		change_leader_portrait = "toko_leader_monica_portrait"
+		change_leader_portrait = "toko_leader_bgbn_monica_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}

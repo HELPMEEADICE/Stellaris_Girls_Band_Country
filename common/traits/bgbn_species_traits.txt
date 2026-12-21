@@ -1,5 +1,5 @@
 #物种特质文件
-trait_first_glowing = {
+trait_bgbn_first_glowing = {
 	cost = 0
 	icon = "1"
 

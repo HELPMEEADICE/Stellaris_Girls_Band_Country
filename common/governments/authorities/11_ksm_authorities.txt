@@ -54,6 +54,6 @@ auth_radiant_harmony = {
 	}
 
 	tags = {
-		AUTHORITY_POPIPA
+		AUTHORITY_bgbn_POPIPA
 	}
 }

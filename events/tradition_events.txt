@@ -22,12 +22,12 @@ country_event = {
 			limit = {
 				is_same_species = root
 				species = {
-					has_trait = { trait_first_glowing = no }
+					has_trait = { trait_bgbn_first_glowing = no }
 				}
 			}
 			modify_species = {
 				species = this
-				add_trait = trait_first_glowing
+				add_trait = trait_bgbn_first_glowing
 			}
 		}
 	}

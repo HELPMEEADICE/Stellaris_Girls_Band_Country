@@ -1,63 +1,63 @@
 spriteTypes = {
 	spriteType = {
-		name = "GFX_edict_type_popy"
-		textureFile = "gfx/interface/icons/popy_edict_icon.dds"
+		name = "GFX_edict_type_bgbn_popy"
+		textureFile = "gfx/interface/icons/bgbn_popy_edict_icon.dds"
 	}
 	spriteType = {
-		name = "GFX_edict_type_popipa"
-		textureFile = "gfx/interface/icons/popipa_edict_icon.dds"
+		name = "GFX_edict_type_bgbn_popipa"
+		textureFile = "gfx/interface/icons/bgbn_popipa_edict_icon.dds"
 	}
 	spriteType = {
-		name = "GFX_edict_type_asuka"
-		textureFile = "gfx/interface/icons/asuka_edict_icon.dds"
+		name = "GFX_edict_type_bgbn_asuka"
+		textureFile = "gfx/interface/icons/bgbn_asuka_edict_icon.dds"
 	}
 	spriteType = {
-		name = "GFX_edict_type_roselia"
-		textureFile = "gfx/interface/icons/roselia_edict_icon.dds"
+		name = "GFX_edict_type_bgbn_roselia"
+		textureFile = "gfx/interface/icons/bgbn_roselia_edict_icon.dds"
 	}
 	spriteType = {
-		name = "GFX_edict_type_paspal"
-		textureFile = "gfx/interface/icons/paspal_edict_icon.dds"
+		name = "GFX_edict_type_bgbn_paspal"
+		textureFile = "gfx/interface/icons/bgbn_paspal_edict_icon.dds"
 	}
 	spriteType = {
-		name = "GFX_edict_type_ras"
-		textureFile = "gfx/interface/icons/ras_edict_icon.dds"
+		name = "GFX_edict_type_bgbn_ras"
+		textureFile = "gfx/interface/icons/bgbn_ras_edict_icon.dds"
 	}
 	spriteType = {
-		name = "GFX_edict_type_ag"
-		textureFile = "gfx/interface/icons/afterglow_edict_icon.dds"
+		name = "GFX_edict_type_bgbn_ag"
+		textureFile = "gfx/interface/icons/bgbn_afterglow_edict_icon.dds"
 	}
 	spriteType = {
-		name = "GFX_edict_type_hhw"
-		textureFile = "gfx/interface/icons/hhw_edict_icon.dds"
+		name = "GFX_edict_type_bgbn_hhw"
+		textureFile = "gfx/interface/icons/bgbn_hhw_edict_icon.dds"
 	}
 	spriteType = {
-		name = "GFX_edict_type_monica"
-		textureFile = "gfx/interface/icons/monica_edict_icon.dds"
+		name = "GFX_edict_type_bgbn_monica"
+		textureFile = "gfx/interface/icons/bgbn_monica_edict_icon.dds"
 	}
 	spriteType = {
-		name = "GFX_edict_type_mygo"
-		textureFile = "gfx/interface/icons/mygo_edict_icon.dds"
+		name = "GFX_edict_type_bgbn_mygo"
+		textureFile = "gfx/interface/icons/bgbn_mygo_edict_icon.dds"
 	}
 	spriteType = {
-		name = "GFX_edict_type_mujica"
-		textureFile = "gfx/interface/icons/mujica_edict_icon.dds"
+		name = "GFX_edict_type_bgbn_mujica"
+		textureFile = "gfx/interface/icons/bgbn_mujica_edict_icon.dds"
 	}
 	spriteType = {
-		name = "GFX_edict_type_mugendai"
-		textureFile = "gfx/interface/icons/mugendai_edict_icon.dds"
+		name = "GFX_edict_type_bgbn_mugendai"
+		textureFile = "gfx/interface/icons/bgbn_mugendai_edict_icon.dds"
 	}
 	spriteType = {
-		name = "GFX_edict_type_millsage"
-		textureFile = "gfx/interface/icons/millsage_edict_icon.dds"
+		name = "GFX_edict_type_bgbn_millsage"
+		textureFile = "gfx/interface/icons/bgbn_millsage_edict_icon.dds"
 	}
 	spriteType = {
-		name = "GFX_edict_type_dumbrock"
-		textureFile = "gfx/interface/icons/dumbrock_edict_icon.dds"
+		name = "GFX_edict_type_bgbn_dumbrock"
+		textureFile = "gfx/interface/icons/bgbn_dumbrock_edict_icon.dds"
 	}
 	spriteType = {
-		name = "GFX_edict_type_yumenokessho"
-		textureFile = "gfx/interface/icons/yumenokessho_edict_icon.dds"
+		name = "GFX_edict_type_bgbn_yumenokessho"
+		textureFile = "gfx/interface/icons/bgbn_yumenokessho_edict_icon.dds"
 	}
 }
 

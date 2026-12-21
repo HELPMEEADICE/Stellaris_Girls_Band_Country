@@ -1,10 +1,10 @@
-create_kkr = {
+create_bgbn_kkr = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_kkr1
-		custom_description = PRESCRIPTED_ruler_name_kkr1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_kkr1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_kkr1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -13,27 +13,27 @@ create_kkr = {
 		randomize_traits = no
 		background_ethic = ethic_materialist #唯物
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_hhw
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_hhw
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = kkr_leader_hhw_portrait
-			set_leader_flag = kkr
-			set_leader_flag = hhw
+			change_leader_portrait = kkr_leader_bgbn_hhw_portrait
+			set_leader_flag = bgbn_kkr
+			set_leader_flag = bgbn_hhw
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_vocal
-			save_global_event_target_as = kkr
+			save_global_event_target_as = bgbn_kkr
 		}
 	}
 }
-create_hgm = {	#北泽育美
+create_bgbn_hgm = {	#北泽育美
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_hgm1
-		custom_description = PRESCRIPTED_ruler_name_hgm1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_hgm1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_hgm1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -42,27 +42,27 @@ create_hgm = {	#北泽育美
 		randomize_traits = no
 		background_ethic = ethic_spiritualist #唯心
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_hhw
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_hhw
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = hgm_leader_hhw_portrait
-			set_leader_flag = hgm
-			set_leader_flag = hhw
+			change_leader_portrait = hgm_leader_bgbn_hhw_portrait
+			set_leader_flag = bgbn_hgm
+			set_leader_flag = bgbn_hhw
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_bassist
-			save_global_event_target_as = hgm
+			save_global_event_target_as = bgbn_hgm
 		}
 	}
 }
-create_msk = {	#奥泽美咲
+create_bgbn_msk = {	#奥泽美咲
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official #指挥官
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_msk1
-		custom_description = PRESCRIPTED_ruler_name_msk1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_msk1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_msk1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -71,27 +71,27 @@ create_msk = {	#奥泽美咲
 		randomize_traits = no
 		background_ethic = ethic_spiritualist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_hhw
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_hhw
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = msk_leader_hhw_portrait
-			set_leader_flag = msk
-			set_leader_flag = hhw
+			change_leader_portrait = msk_leader_bgbn_hhw_portrait
+			set_leader_flag = bgbn_msk
+			set_leader_flag = bgbn_hhw
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_dj
-			save_global_event_target_as = msk
+			save_global_event_target_as = bgbn_msk
 		}
 	}
 }
-create_kaoru = {	#濑田薰
+create_bgbn_kaoru = {	#濑田薰
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_kaoru1
-		custom_description = PRESCRIPTED_ruler_name_kaoru1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_kaoru1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_kaoru1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -100,27 +100,27 @@ create_kaoru = {	#濑田薰
 		randomize_traits = no
 		background_ethic = ethic_spiritualist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_hhw
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_hhw
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = kaoru_leader_hhw_portrait
-			set_leader_flag = kaoru
-			set_leader_flag = hhw
+			change_leader_portrait = kaoru_leader_bgbn_hhw_portrait
+			set_leader_flag = bgbn_kaoru
+			set_leader_flag = bgbn_hhw
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_guitarist
-			save_global_event_target_as = kaoru
+			save_global_event_target_as = bgbn_kaoru
 		}
 	}
 }
-create_kanon = {	#松原花音
+create_bgbn_kanon = {	#松原花音
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_kanon1
-		custom_description = PRESCRIPTED_ruler_name_kanon1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_kanon1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_kanon1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -129,59 +129,59 @@ create_kanon = {	#松原花音
 		randomize_traits = no
 		background_ethic = ethic_spiritualist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_hhw
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_hhw
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = kanon_leader_hhw_portrait
-			set_leader_flag = kanon
-			set_leader_flag = hhw
+			change_leader_portrait = kanon_leader_bgbn_hhw_portrait
+			set_leader_flag = bgbn_kanon
+			set_leader_flag = bgbn_hhw
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_drummer
-			save_global_event_target_as = kanon
+			save_global_event_target_as = bgbn_kanon
 		}
 	}
 }
 
-fix_hhw = {
+fix_bgbn_hhw = {
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = kkr
+			has_leader_flag = bgbn_kkr
 		}
-		change_leader_portrait = "kkr_leader_hhw_portrait"
+		change_leader_portrait = "kkr_leader_bgbn_hhw_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = hgm
+			has_leader_flag = bgbn_hgm
 		}
-		change_leader_portrait = "hgm_leader_hhw_portrait"
+		change_leader_portrait = "hgm_leader_bgbn_hhw_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = kaoru
+			has_leader_flag = bgbn_kaoru
 		}
-		change_leader_portrait = "kaoru_leader_hhw_portrait"
+		change_leader_portrait = "kaoru_leader_bgbn_hhw_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = msk
+			has_leader_flag = bgbn_msk
 		}
-		change_leader_portrait = "msk_leader_hhw_portrait"
+		change_leader_portrait = "msk_leader_bgbn_hhw_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = kanon
+			has_leader_flag = bgbn_kanon
 		}
-		change_leader_portrait = "kanon_leader_hhw_portrait"
+		change_leader_portrait = "kanon_leader_bgbn_hhw_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}

@@ -266,7 +266,7 @@ sound = {
 #AAAAAAAAAA
 soundgroup = 
 {
-	name = advisor_kasumi
+	name = advisor_bgbn_kasumi
 	soundeffectoverrides =
 	{
 		advisor_sample_voice_type = kasumi_advisor_generic_phrase

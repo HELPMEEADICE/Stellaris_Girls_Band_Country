@@ -1,215 +1,215 @@
 portraits = {
-	ksm_leader_popipa_portrait ={
-		texturefile = "gfx/models/portraits/kasumi.png"
+	ksm_leader_bgbn_popipa_portrait ={
+		texturefile = "gfx/models/portraits/bgbn_kasumi.png"
 	}
-	arisa_leader_popipa_portrait ={
-		texturefile = "gfx/models/portraits/arisa.png"
+	arisa_leader_bgbn_popipa_portrait ={
+		texturefile = "gfx/models/portraits/bgbn_arisa.png"
 	}
-	saaya_leader_popipa_portrait ={
-		texturefile = "gfx/models/portraits/saaya.png"
+	saaya_leader_bgbn_popipa_portrait ={
+		texturefile = "gfx/models/portraits/bgbn_saaya.png"
 	}
-	tae_leader_popipa_portrait ={
-		texturefile = "gfx/models/portraits/tae.png"
+	tae_leader_bgbn_popipa_portrait ={
+		texturefile = "gfx/models/portraits/bgbn_tae.png"
 	}
-	rimi_leader_popipa_portrait ={
-		texturefile = "gfx/models/portraits/rimi.png"
-	}
-
-	asuka_leader_popipa_portrait ={
-		texturefile = "gfx/models/portraits/asuka.png"
+	rimi_leader_bgbn_popipa_portrait ={
+		texturefile = "gfx/models/portraits/bgbn_rimi.png"
 	}
 
-	popy_leader_popipa_portrait ={
-		texturefile = "gfx/models/portraits/popy.png"
+	asuka_leader_bgbn_popipa_portrait ={
+		texturefile = "gfx/models/portraits/bgbn_asuka.png"
+	}
+
+	popy_leader_bgbn_popipa_portrait ={
+		texturefile = "gfx/models/portraits/bgbn_popy.png"
 	}
 
 	#paspal
-	aya_leader_paspal_portrait ={
-		texturefile = "gfx/models/portraits/paspal/aya.png"
+	aya_leader_bgbn_paspal_portrait ={
+		texturefile = "gfx/models/portraits/paspal/bgbn_aya.png"
 	}
-	cst_leader_paspal_portrait ={
-		texturefile = "gfx/models/portraits/paspal/cst.png"
+	cst_leader_bgbn_paspal_portrait ={
+		texturefile = "gfx/models/portraits/paspal/bgbn_cst.png"
 	}
-	eve_leader_paspal_portrait ={
-		texturefile = "gfx/models/portraits/paspal/eve.png"
+	eve_leader_bgbn_paspal_portrait ={
+		texturefile = "gfx/models/portraits/paspal/bgbn_eve.png"
 	}
-	maya_leader_paspal_portrait ={
-		texturefile = "gfx/models/portraits/paspal/maya.png"
+	maya_leader_bgbn_paspal_portrait ={
+		texturefile = "gfx/models/portraits/paspal/bgbn_maya.png"
 	}
-	hina_leader_paspal_portrait ={
-		texturefile = "gfx/models/portraits/paspal/hina.png"
+	hina_leader_bgbn_paspal_portrait ={
+		texturefile = "gfx/models/portraits/paspal/bgbn_hina.png"
 	}
 	#roselia
-	ykn_leader_roselia_portrait ={
-		texturefile = "gfx/models/portraits/roselia/ykn.png"
+	ykn_leader_bgbn_roselia_portrait ={
+		texturefile = "gfx/models/portraits/roselia/bgbn_ykn.png"
 	}
-	rinko_leader_roselia_portrait ={
-		texturefile = "gfx/models/portraits/roselia/rinko.png"
+	rinko_leader_bgbn_roselia_portrait ={
+		texturefile = "gfx/models/portraits/roselia/bgbn_rinko.png"
 	}
-	lisa_leader_roselia_portrait ={
-		texturefile = "gfx/models/portraits/roselia/lisa.png"
+	lisa_leader_bgbn_roselia_portrait ={
+		texturefile = "gfx/models/portraits/roselia/bgbn_lisa.png"
 	}
-	ako_leader_roselia_portrait ={
-		texturefile = "gfx/models/portraits/roselia/ako.png"
+	ako_leader_bgbn_roselia_portrait ={
+		texturefile = "gfx/models/portraits/roselia/bgbn_ako.png"
 	}
-	sayo_leader_roselia_portrait ={
-		texturefile = "gfx/models/portraits/roselia/sayo.png"
+	sayo_leader_bgbn_roselia_portrait ={
+		texturefile = "gfx/models/portraits/roselia/bgbn_sayo.png"
 	}
 	#ras
-	chuchu_leader_ras_portrait ={
-		texturefile = "gfx/models/portraits/ras/chuchu.png"
+	chuchu_leader_bgbn_ras_portrait ={
+		texturefile = "gfx/models/portraits/ras/bgbn_chuchu.png"
 	}
-	lock_leader_ras_portrait ={
-		texturefile = "gfx/models/portraits/ras/lock.png"
+	lock_leader_bgbn_ras_portrait ={
+		texturefile = "gfx/models/portraits/ras/bgbn_lock.png"
 	}
-	layer_leader_ras_portrait ={
-		texturefile = "gfx/models/portraits/ras/layer.png"
+	layer_leader_bgbn_ras_portrait ={
+		texturefile = "gfx/models/portraits/ras/bgbn_layer.png"
 	}
-	masking_leader_ras_portrait ={
-		texturefile = "gfx/models/portraits/ras/masking.png"
+	masking_leader_bgbn_ras_portrait ={
+		texturefile = "gfx/models/portraits/ras/bgbn_masking.png"
 	}
-	pareo_leader_ras_portrait ={
-		texturefile = "gfx/models/portraits/ras/pareo.png"
+	pareo_leader_bgbn_ras_portrait ={
+		texturefile = "gfx/models/portraits/ras/bgbn_pareo.png"
 	}
 	#ag
-	ran_leader_ag_portrait ={
-		texturefile = "gfx/models/portraits/ag/ran.png"
+	ran_leader_bgbn_ag_portrait ={
+		texturefile = "gfx/models/portraits/ag/bgbn_ran.png"
 	}
-	moca_leader_ag_portrait ={
-		texturefile = "gfx/models/portraits/ag/moca.png"
+	moca_leader_bgbn_ag_portrait ={
+		texturefile = "gfx/models/portraits/ag/bgbn_moca.png"
 	}
-	hmr_leader_ag_portrait ={
-		texturefile = "gfx/models/portraits/ag/hmr.png"
+	hmr_leader_bgbn_ag_portrait ={
+		texturefile = "gfx/models/portraits/ag/bgbn_hmr.png"
 	}
-	tsugu_leader_ag_portrait ={
-		texturefile = "gfx/models/portraits/ag/tsugu.png"
+	tsugu_leader_bgbn_ag_portrait ={
+		texturefile = "gfx/models/portraits/ag/bgbn_tsugu.png"
 	}
-	tme_leader_ag_portrait ={
-		texturefile = "gfx/models/portraits/ag/tme.png"
+	tme_leader_bgbn_ag_portrait ={
+		texturefile = "gfx/models/portraits/ag/bgbn_tme.png"
 	}
 	#hhw
-	kkr_leader_hhw_portrait ={
-		texturefile = "gfx/models/portraits/hhw/kkr.png"
+	kkr_leader_bgbn_hhw_portrait ={
+		texturefile = "gfx/models/portraits/hhw/bgbn_kkr.png"
 	}
-	hgm_leader_hhw_portrait ={
-		texturefile = "gfx/models/portraits/hhw/hgm.png"
+	hgm_leader_bgbn_hhw_portrait ={
+		texturefile = "gfx/models/portraits/hhw/bgbn_hgm.png"
 	}
-	msk_leader_hhw_portrait ={
-		texturefile = "gfx/models/portraits/hhw/msk.png"
+	msk_leader_bgbn_hhw_portrait ={
+		texturefile = "gfx/models/portraits/hhw/bgbn_msk.png"
 	}
-	kaoru_leader_hhw_portrait ={
-		texturefile = "gfx/models/portraits/hhw/kaoru.png"
+	kaoru_leader_bgbn_hhw_portrait ={
+		texturefile = "gfx/models/portraits/hhw/bgbn_kaoru.png"
 	}
-	kanon_leader_hhw_portrait ={
-		texturefile = "gfx/models/portraits/hhw/kanon.png"
+	kanon_leader_bgbn_hhw_portrait ={
+		texturefile = "gfx/models/portraits/hhw/bgbn_kanon.png"
 	}
 	#monica
-	mashiro_leader_monica_portrait ={
-		texturefile = "gfx/models/portraits/monica/mashiro.png"
+	mashiro_leader_bgbn_monica_portrait ={
+		texturefile = "gfx/models/portraits/monica/bgbn_mashiro.png"
 	}
-	rui_leader_monica_portrait ={
-		texturefile = "gfx/models/portraits/monica/rui.png"
+	rui_leader_bgbn_monica_portrait ={
+		texturefile = "gfx/models/portraits/monica/bgbn_rui.png"
 	}
-	tsukushi_leader_monica_portrait ={
-		texturefile = "gfx/models/portraits/monica/tsukushi.png"
+	tsukushi_leader_bgbn_monica_portrait ={
+		texturefile = "gfx/models/portraits/monica/bgbn_tsukushi.png"
 	}
-	nanami_leader_monica_portrait ={
-		texturefile = "gfx/models/portraits/monica/nanami.png"
+	nanami_leader_bgbn_monica_portrait ={
+		texturefile = "gfx/models/portraits/monica/bgbn_nanami.png"
 	}
-	toko_leader_monica_portrait ={
-		texturefile = "gfx/models/portraits/monica/toko.png"
+	toko_leader_bgbn_monica_portrait ={
+		texturefile = "gfx/models/portraits/monica/bgbn_toko.png"
 	}
 	#mygo
-	tomori_leader_mygo_portrait ={
-		texturefile = "gfx/models/portraits/mygo/tomori.png"
+	tomori_leader_bgbn_mygo_portrait ={
+		texturefile = "gfx/models/portraits/mygo/bgbn_tomori.png"
 	}
-	anon_leader_mygo_portrait ={
-		texturefile = "gfx/models/portraits/mygo/anon.png"
+	anon_leader_bgbn_mygo_portrait ={
+		texturefile = "gfx/models/portraits/mygo/bgbn_anon.png"
 	}
-	rana_leader_mygo_portrait ={
-		texturefile = "gfx/models/portraits/mygo/rana.png"
+	rana_leader_bgbn_mygo_portrait ={
+		texturefile = "gfx/models/portraits/mygo/bgbn_rana.png"
 	}
-	soyo_leader_mygo_portrait ={
-		texturefile = "gfx/models/portraits/mygo/soyo.png"
+	soyo_leader_bgbn_mygo_portrait ={
+		texturefile = "gfx/models/portraits/mygo/bgbn_soyo.png"
 	}
-	taki_leader_mygo_portrait ={
-		texturefile = "gfx/models/portraits/mygo/taki.png"
+	taki_leader_bgbn_mygo_portrait ={
+		texturefile = "gfx/models/portraits/mygo/bgbn_taki.png"
 	}
 	#mujica
-	sakiko_leader_mujica_portrait ={
-		texturefile = "gfx/models/portraits/mujica/sakiko.png"
+	sakiko_leader_bgbn_mujica_portrait ={
+		texturefile = "gfx/models/portraits/mujica/bgbn_sakiko.png"
 	}
-	mutsumi_leader_mujica_portrait ={
-		texturefile = "gfx/models/portraits/mujica/mutsumi.png"
+	mutsumi_leader_bgbn_mujica_portrait ={
+		texturefile = "gfx/models/portraits/mujica/bgbn_mutsumi.png"
 	}
-	uika_leader_mujica_portrait ={
-		texturefile = "gfx/models/portraits/mujica/uika.png"
+	uika_leader_bgbn_mujica_portrait ={
+		texturefile = "gfx/models/portraits/mujica/bgbn_uika.png"
 	}
-	umiri_leader_mujica_portrait ={
-		texturefile = "gfx/models/portraits/mujica/umiri.png"
+	umiri_leader_bgbn_mujica_portrait ={
+		texturefile = "gfx/models/portraits/mujica/bgbn_umiri.png"
 	}
-	nyamu_leader_mujica_portrait ={
-		texturefile = "gfx/models/portraits/mujica/nyamu.png"
+	nyamu_leader_bgbn_mujica_portrait ={
+		texturefile = "gfx/models/portraits/mujica/bgbn_nyamu.png"
 	}
 	#mugendai
-	arale_leader_mugendai_portrait ={
-		texturefile = "gfx/models/portraits/mugendai/arale.png"
+	arale_leader_bgbn_mugendai_portrait ={
+		texturefile = "gfx/models/portraits/mugendai/bgbn_arale.png"
 	}
-	nonoka_leader_mugendai_portrait ={
-		texturefile = "gfx/models/portraits/mugendai/nonoka.png"
+	nonoka_leader_bgbn_mugendai_portrait ={
+		texturefile = "gfx/models/portraits/mugendai/bgbn_nonoka.png"
 	}
-	ritsu_leader_mugendai_portrait ={
-		texturefile = "gfx/models/portraits/mugendai/ritsu.png"
+	ritsu_leader_bgbn_mugendai_portrait ={
+		texturefile = "gfx/models/portraits/mugendai/bgbn_ritsu.png"
 	}
-	miyako_leader_mugendai_portrait ={
-		texturefile = "gfx/models/portraits/mugendai/miyako.png"
+	miyako_leader_bgbn_mugendai_portrait ={
+		texturefile = "gfx/models/portraits/mugendai/bgbn_miyako.png"
 	}
-	yuno_leader_mugendai_portrait ={
-		texturefile = "gfx/models/portraits/mugendai/yuno.png"
+	yuno_leader_bgbn_mugendai_portrait ={
+		texturefile = "gfx/models/portraits/mugendai/bgbn_yuno.png"
 	}
-	hotaru_leader_millsage_portrait ={
-		texturefile = "gfx/models/portraits/millsage/hotaru.png"
+	hotaru_leader_bgbn_millsage_portrait ={
+		texturefile = "gfx/models/portraits/millsage/bgbn_hotaru.png"
 	}
-	natsume_leader_millsage_portrait ={
-		texturefile = "gfx/models/portraits/millsage/natsume.png"
+	natsume_leader_bgbn_millsage_portrait ={
+		texturefile = "gfx/models/portraits/millsage/bgbn_natsume.png"
 	}
-	nagi_leader_millsage_portrait ={
-		texturefile = "gfx/models/portraits/millsage/nagi.png"
+	nagi_leader_bgbn_millsage_portrait ={
+		texturefile = "gfx/models/portraits/millsage/bgbn_nagi.png"
 	}
-	mahoro_leader_millsage_portrait ={
-		texturefile = "gfx/models/portraits/millsage/mahoro.png"
+	mahoro_leader_bgbn_millsage_portrait ={
+		texturefile = "gfx/models/portraits/millsage/bgbn_mahoro.png"
 	}
-	houka_leader_millsage_portrait ={
-		texturefile = "gfx/models/portraits/millsage/houka.png"
+	houka_leader_bgbn_millsage_portrait ={
+		texturefile = "gfx/models/portraits/millsage/bgbn_houka.png"
 	}
-	raika_leader_dumbrock_portrait ={
-		texturefile = "gfx/models/portraits/dumbrock/raika.png"
+	raika_leader_bgbn_dumbrock_portrait ={
+		texturefile = "gfx/models/portraits/dumbrock/bgbn_raika.png"
 	}
-	miku_leader_dumbrock_portrait ={
-		texturefile = "gfx/models/portraits/dumbrock/miku.png"
+	miku_leader_bgbn_dumbrock_portrait ={
+		texturefile = "gfx/models/portraits/dumbrock/bgbn_miku.png"
 	}
-	chieri_leader_dumbrock_portrait ={
-		texturefile = "gfx/models/portraits/dumbrock/chieri.png"
+	chieri_leader_bgbn_dumbrock_portrait ={
+		texturefile = "gfx/models/portraits/dumbrock/bgbn_chieri.png"
 	}
-	yomogi_leader_dumbrock_portrait ={
-		texturefile = "gfx/models/portraits/dumbrock/yomogi.png"
+	yomogi_leader_bgbn_dumbrock_portrait ={
+		texturefile = "gfx/models/portraits/dumbrock/bgbn_yomogi.png"
 	}
-	shizuku_leader_dumbrock_portrait ={
-		texturefile = "gfx/models/portraits/dumbrock/shizuku.png"
+	shizuku_leader_bgbn_dumbrock_portrait ={
+		texturefile = "gfx/models/portraits/dumbrock/bgbn_shizuku.png"
 	}
-	rose_leader_yumenokessho_portrait ={
-		texturefile = "gfx/models/portraits/yumenokessho/rose.png"
+	rose_leader_bgbn_yumenokessho_portrait ={
+		texturefile = "gfx/models/portraits/yumenokessho/bgbn_rose.png"
 	}
-	pastel_leader_yumenokessho_portrait ={
-		texturefile = "gfx/models/portraits/yumenokessho/pastel.png"
+	pastel_leader_bgbn_yumenokessho_portrait ={
+		texturefile = "gfx/models/portraits/yumenokessho/bgbn_pastel.png"
 	}
-	halo_leader_yumenokessho_portrait ={
-		texturefile = "gfx/models/portraits/yumenokessho/halo.png"
+	halo_leader_bgbn_yumenokessho_portrait ={
+		texturefile = "gfx/models/portraits/yumenokessho/bgbn_halo.png"
 	}
-	aver_leader_yumenokessho_portrait ={
-		texturefile = "gfx/models/portraits/yumenokessho/aver.png"
+	aver_leader_bgbn_yumenokessho_portrait ={
+		texturefile = "gfx/models/portraits/yumenokessho/bgbn_aver.png"
 	}
-	mew_leader_yumenokessho_portrait ={
-		texturefile = "gfx/models/portraits/yumenokessho/mew.png"
+	mew_leader_bgbn_yumenokessho_portrait ={
+		texturefile = "gfx/models/portraits/yumenokessho/bgbn_mew.png"
 	}
 }

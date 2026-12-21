@@ -1,3 +1,3 @@
-empire_poppinparty = {
-	flags = { poppinparty custom_start_screen }
+empire_bgbn_poppinparty = {
+	flags = { bgbn_poppinparty custom_start_screen }
 }

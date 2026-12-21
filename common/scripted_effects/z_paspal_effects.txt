@@ -1,10 +1,10 @@
-create_aya = {
+create_bgbn_aya = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official										#领袖类型
 		skip_background_generation = no							#no使领袖生成母星，思潮，此前岗位 yes跳过
-		name = PRESCRIPTED_ruler_name_aya1
-		custom_description = PRESCRIPTED_ruler_name_aya1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_aya1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_aya1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -13,28 +13,28 @@ create_aya = {
 		randomize_traits = no
 		background_ethic = ethic_xenophile						#设定领袖思潮
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_paspal
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_paspal
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = aya_leader_paspal_portrait
-			set_leader_flag = aya
-			set_leader_flag = paspal
+			change_leader_portrait = aya_leader_bgbn_paspal_portrait
+			set_leader_flag = bgbn_aya
+			set_leader_flag = bgbn_paspal
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_vocal					#设定领袖此前岗位
-			save_global_event_target_as = aya
+			save_global_event_target_as = bgbn_aya
 		}
 	}
 }
 
-create_cst = {
+create_bgbn_cst = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_cst1
-		custom_description = PRESCRIPTED_ruler_name_cst1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_cst1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_cst1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -43,28 +43,28 @@ create_cst = {
 		randomize_traits = no
 		background_ethic = ethic_authoritarian
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_paspal
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_paspal
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = cst_leader_paspal_portrait
-			set_leader_flag = cst
-			set_leader_flag = paspal
+			change_leader_portrait = cst_leader_bgbn_paspal_portrait
+			set_leader_flag = bgbn_cst
+			set_leader_flag = bgbn_paspal
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_bassist
-			save_global_event_target_as = cst
+			save_global_event_target_as = bgbn_cst
 		}
 	}
 }
 
-create_eve = {
+create_bgbn_eve = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_eve1
-		custom_description = PRESCRIPTED_ruler_name_eve1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_eve1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_eve1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -73,28 +73,28 @@ create_eve = {
 		randomize_traits = no
 		background_ethic = ethic_spiritualist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_paspal
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_paspal
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = eve_leader_paspal_portrait
-			set_leader_flag = eve
-			set_leader_flag = paspal
+			change_leader_portrait = eve_leader_bgbn_paspal_portrait
+			set_leader_flag = bgbn_eve
+			set_leader_flag = bgbn_paspal
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_keyboardist
-			save_global_event_target_as = eve
+			save_global_event_target_as = bgbn_eve
 		}
 	}
 }
 
-create_hina = {
+create_bgbn_hina = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_hina1
-		custom_description = PRESCRIPTED_ruler_name_hina1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_hina1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_hina1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -103,28 +103,28 @@ create_hina = {
 		randomize_traits = no
 		background_ethic = ethic_egalitarian
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_paspal
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_paspal
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = hina_leader_paspal_portrait
-			set_leader_flag = hina
-			set_leader_flag = paspal
+			change_leader_portrait = hina_leader_bgbn_paspal_portrait
+			set_leader_flag = bgbn_hina
+			set_leader_flag = bgbn_paspal
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_guitarist
-			save_global_event_target_as = hina
+			save_global_event_target_as = bgbn_hina
 		}
 	}
 }
 
-create_maya = {
+create_bgbn_maya = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_maya1
-		custom_description = PRESCRIPTED_ruler_name_maya1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_maya1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_maya1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -133,59 +133,59 @@ create_maya = {
 		randomize_traits = no
 		background_ethic = ethic_materialist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_paspal
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_paspal
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = maya_leader_paspal_portrait
-			set_leader_flag = maya
-			set_leader_flag = paspal
+			change_leader_portrait = maya_leader_bgbn_paspal_portrait
+			set_leader_flag = bgbn_maya
+			set_leader_flag = bgbn_paspal
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_drummer
-			save_global_event_target_as = maya
+			save_global_event_target_as = bgbn_maya
 		}
 	}
 }
 
-fix_paspal = {
+fix_bgbn_paspal = {
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = aya
+			has_leader_flag = bgbn_aya
 		}
-		change_leader_portrait = "aya_leader_paspal_portrait"
+		change_leader_portrait = "aya_leader_bgbn_paspal_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = cst
+			has_leader_flag = bgbn_cst
 		}
-		change_leader_portrait = "cst_leader_paspal_portrait"
+		change_leader_portrait = "cst_leader_bgbn_paspal_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = eve
+			has_leader_flag = bgbn_eve
 		}
-		change_leader_portrait = "eve_leader_paspal_portrait"
+		change_leader_portrait = "eve_leader_bgbn_paspal_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = maya
+			has_leader_flag = bgbn_maya
 		}
-		change_leader_portrait = "maya_leader_paspal_portrait"
+		change_leader_portrait = "maya_leader_bgbn_paspal_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = hina
+			has_leader_flag = bgbn_hina
 		}
-		change_leader_portrait = "hina_leader_paspal_portrait"
+		change_leader_portrait = "hina_leader_bgbn_paspal_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}

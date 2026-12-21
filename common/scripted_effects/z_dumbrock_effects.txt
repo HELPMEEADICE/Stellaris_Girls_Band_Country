@@ -1,10 +1,10 @@
-create_raika = { #须贺蕾叶
+create_bgbn_raika = { #须贺蕾叶
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_raika1
-		custom_description = PRESCRIPTED_ruler_name_raika1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_raika1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_raika1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -13,27 +13,27 @@ create_raika = { #须贺蕾叶
 		randomize_traits = no
 		background_ethic = ethic_xenophile
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_dumbrock
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_dumbrock
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = raika_leader_dumbrock_portrait
-			set_leader_flag = raika
-			set_leader_flag = dumbrock
+			change_leader_portrait = raika_leader_bgbn_dumbrock_portrait
+			set_leader_flag = bgbn_raika
+			set_leader_flag = bgbn_dumbrock
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_vocal
-			save_global_event_target_as = raika #方便在事件中锁定领袖
+			save_global_event_target_as = bgbn_raika #方便在事件中锁定领袖
 		}
 	}
 }
-create_miku = { #马桥心玖
+create_bgbn_miku = { #马桥心玖
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_miku1
-		custom_description = PRESCRIPTED_ruler_name_miku1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_miku1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_miku1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -42,27 +42,27 @@ create_miku = { #马桥心玖
 		randomize_traits = no
 		background_ethic = ethic_materialist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_dumbrock
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_dumbrock
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = miku_leader_dumbrock_portrait
-			set_leader_flag = miku
-			set_leader_flag = dumbrock
+			change_leader_portrait = miku_leader_bgbn_dumbrock_portrait
+			set_leader_flag = bgbn_miku
+			set_leader_flag = bgbn_dumbrock
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_vocal
-			save_global_event_target_as = miku
+			save_global_event_target_as = bgbn_miku
 		}
 	}
 }
-create_chieri = { #梅里千樱梨
+create_bgbn_chieri = { #梅里千樱梨
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_chieri1
-		custom_description = PRESCRIPTED_ruler_name_chieri1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_chieri1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_chieri1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -71,27 +71,27 @@ create_chieri = { #梅里千樱梨
 		randomize_traits = no
 		background_ethic = ethic_militarist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_dumbrock
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_dumbrock
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = chieri_leader_dumbrock_portrait
-			set_leader_flag = chieri
-			set_leader_flag = dumbrock
+			change_leader_portrait = chieri_leader_bgbn_dumbrock_portrait
+			set_leader_flag = bgbn_chieri
+			set_leader_flag = bgbn_dumbrock
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_drummer
-			save_global_event_target_as = chieri
+			save_global_event_target_as = bgbn_chieri
 		}
 	}
 }
-create_yomogi = { #矢仓蓬咲
+create_bgbn_yomogi = { #矢仓蓬咲
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_yomogi1
-		custom_description = PRESCRIPTED_ruler_name_yomogi1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_yomogi1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_yomogi1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -100,27 +100,27 @@ create_yomogi = { #矢仓蓬咲
 		randomize_traits = no
 		background_ethic = ethic_pacifist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_dumbrock
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_dumbrock
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = yomogi_leader_dumbrock_portrait
-			set_leader_flag = yomogi
-			set_leader_flag = dumbrock
+			change_leader_portrait = yomogi_leader_bgbn_dumbrock_portrait
+			set_leader_flag = bgbn_yomogi
+			set_leader_flag = bgbn_dumbrock
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_bassist
-			save_global_event_target_as = yomogi
+			save_global_event_target_as = bgbn_yomogi
 		}
 	}
 }
-create_shizuku = { #四宫宁月
+create_bgbn_shizuku = { #四宫宁月
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_shizuku1
-		custom_description = PRESCRIPTED_ruler_name_shizuku1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_shizuku1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_shizuku1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -129,59 +129,59 @@ create_shizuku = { #四宫宁月
 		randomize_traits = no
 		background_ethic = ethic_spiritualist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_dumbrock
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_dumbrock
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = shizuku_leader_dumbrock_portrait
-			set_leader_flag = shizuku
-			set_leader_flag = dumbrock
+			change_leader_portrait = shizuku_leader_bgbn_dumbrock_portrait
+			set_leader_flag = bgbn_shizuku
+			set_leader_flag = bgbn_dumbrock
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_keyboardist
-			save_global_event_target_as = shizuku
+			save_global_event_target_as = bgbn_shizuku
 		}
 	}
 }
 
-fix_dumbrock = {
+fix_bgbn_dumbrock = {
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = raika
+			has_leader_flag = bgbn_raika
 		}
-		change_leader_portrait = "raika_leader_dumbrock_portrait"
+		change_leader_portrait = "raika_leader_bgbn_dumbrock_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = miku
+			has_leader_flag = bgbn_miku
 		}
-		change_leader_portrait = "miku_leader_dumbrock_portrait"
+		change_leader_portrait = "miku_leader_bgbn_dumbrock_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = yomogi
+			has_leader_flag = bgbn_yomogi
 		}
-		change_leader_portrait = "yomogi_leader_dumbrock_portrait"
+		change_leader_portrait = "yomogi_leader_bgbn_dumbrock_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = chieri
+			has_leader_flag = bgbn_chieri
 		}
-		change_leader_portrait = "chieri_leader_dumbrock_portrait"
+		change_leader_portrait = "chieri_leader_bgbn_dumbrock_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = shizuku
+			has_leader_flag = bgbn_shizuku
 		}
-		change_leader_portrait = "shizuku_leader_dumbrock_portrait"
+		change_leader_portrait = "shizuku_leader_bgbn_dumbrock_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}

@@ -1,10 +1,10 @@
-create_ykn = {
+create_bgbn_ykn = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_ykn1
-		custom_description = PRESCRIPTED_ruler_name_ykn1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_ykn1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_ykn1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -13,27 +13,27 @@ create_ykn = {
 		randomize_traits = no
 		background_ethic = ethic_militarist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_roselia
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_roselia
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = ykn_leader_roselia_portrait
-			set_leader_flag = ykn
-			set_leader_flag = roselia
+			change_leader_portrait = ykn_leader_bgbn_roselia_portrait
+			set_leader_flag = bgbn_ykn
+			set_leader_flag = bgbn_roselia
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_vocal
-			save_global_event_target_as = ykn #方便在事件中锁定领袖
+			save_global_event_target_as = bgbn_ykn #方便在事件中锁定领袖
 		}
 	}
 }
-create_sayo = {
+create_bgbn_sayo = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_sayo1
-		custom_description = PRESCRIPTED_ruler_name_sayo1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_sayo1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_sayo1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -42,27 +42,27 @@ create_sayo = {
 		randomize_traits = no
 		background_ethic = ethic_authoritarian
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_roselia
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_roselia
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = sayo_leader_roselia_portrait
-			set_leader_flag = sayo
-			set_leader_flag = roselia
+			change_leader_portrait = sayo_leader_bgbn_roselia_portrait
+			set_leader_flag = bgbn_sayo
+			set_leader_flag = bgbn_roselia
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_guitarist
-			save_global_event_target_as = sayo
+			save_global_event_target_as = bgbn_sayo
 		}
 	}
 }
-create_rinko = {
+create_bgbn_rinko = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_rinko1
-		custom_description = PRESCRIPTED_ruler_name_rinko1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_rinko1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_rinko1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -71,27 +71,27 @@ create_rinko = {
 		randomize_traits = no
 		background_ethic = ethic_pacifist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_roselia
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_roselia
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = rinko_leader_roselia_portrait
-			set_leader_flag = rinko
-			set_leader_flag = roselia
+			change_leader_portrait = rinko_leader_bgbn_roselia_portrait
+			set_leader_flag = bgbn_rinko
+			set_leader_flag = bgbn_roselia
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_keyboardist
-			save_global_event_target_as = rinko
+			save_global_event_target_as = bgbn_rinko
 		}
 	}
 }
-create_lisa = {
+create_bgbn_lisa = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_lisa1
-		custom_description = PRESCRIPTED_ruler_name_lisa1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_lisa1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_lisa1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -100,27 +100,27 @@ create_lisa = {
 		randomize_traits = no
 		background_ethic = ethic_egalitarian
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_roselia
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_roselia
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = lisa_leader_roselia_portrait
-			set_leader_flag = lisa
-			set_leader_flag = roselia
+			change_leader_portrait = lisa_leader_bgbn_roselia_portrait
+			set_leader_flag = bgbn_lisa
+			set_leader_flag = bgbn_roselia
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_bassist
-			save_global_event_target_as = lisa
+			save_global_event_target_as = bgbn_lisa
 		}
 	}
 }
-create_ako = {
+create_bgbn_ako = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_ako1
-		custom_description = PRESCRIPTED_ruler_name_ako1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_ako1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_ako1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -129,59 +129,59 @@ create_ako = {
 		randomize_traits = no
 		background_ethic = ethic_materialist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_roselia
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_roselia
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = ako_leader_roselia_portrait
-			set_leader_flag = ako
-			set_leader_flag = roselia
+			change_leader_portrait = ako_leader_bgbn_roselia_portrait
+			set_leader_flag = bgbn_ako
+			set_leader_flag = bgbn_roselia
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_drummer
-			save_global_event_target_as = ako
+			save_global_event_target_as = bgbn_ako
 		}
 	}
 }
 
-fix_roselia = {
+fix_bgbn_roselia = {
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = ykn
+			has_leader_flag = bgbn_ykn
 		}
-		change_leader_portrait = "ykn_leader_roselia_portrait"
+		change_leader_portrait = "ykn_leader_bgbn_roselia_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = sayo
+			has_leader_flag = bgbn_sayo
 		}
-		change_leader_portrait = "sayo_leader_roselia_portrait"
+		change_leader_portrait = "sayo_leader_bgbn_roselia_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = lisa
+			has_leader_flag = bgbn_lisa
 		}
-		change_leader_portrait = "lisa_leader_roselia_portrait"
+		change_leader_portrait = "lisa_leader_bgbn_roselia_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = rinko
+			has_leader_flag = bgbn_rinko
 		}
-		change_leader_portrait = "rinko_leader_roselia_portrait"
+		change_leader_portrait = "rinko_leader_bgbn_roselia_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = ako
+			has_leader_flag = bgbn_ako
 		}
-		change_leader_portrait = "ako_leader_roselia_portrait"
+		change_leader_portrait = "ako_leader_bgbn_roselia_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}

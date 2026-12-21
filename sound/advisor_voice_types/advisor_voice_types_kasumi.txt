@@ -1,6 +1,6 @@
-advisor_kasumi = {
-	name = "advisor_kasumi"
-	icon = "gfx/interface/icons/vo/kasumi.dds"
+advisor_bgbn_kasumi = {
+	name = "advisor_bgbn_kasumi"
+	icon = "gfx/interface/icons/vo/bgbn_kasumi.dds"
 	playable = {
 		always = yes
 	}

@@ -5,7 +5,7 @@
 
 # ==================== 薇欧拉病毒（violavirus）：完美假面网络协议 ====================
 situation_violavirus = {
-	picture = GFX_edict_type_popipa
+	picture = GFX_edict_type_bgbn_popipa
 	initial_progress = 0
 	progress_direction = monodirectional
 	complete_icon_frame = GFX_situation_outcome_frame_blue

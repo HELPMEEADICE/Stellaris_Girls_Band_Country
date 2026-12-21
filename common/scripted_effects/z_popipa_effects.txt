@@ -1,10 +1,10 @@
-create_ksm = {
+create_bgbn_ksm = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_ksm1
-		custom_description = EMPIRE_DESIGN_kasumi_desc
+		name = PRESCRIPTED_ruler_name_bgbn_ksm1
+		custom_description = EMPIRE_DESIGN_bgbn_kasumi_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -13,31 +13,31 @@ create_ksm = {
 		randomize_traits = no
 		background_ethic = ethic_xenophile
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_kasumi_sparkling_heartbeat
-			trait = trait_poppin_party
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_kasumi_sparkling_heartbeat
+			trait = trait_bgbn_poppin_party
 		}
 		event_leader = yes
 		effect = {
-			set_leader_flag = ruler_ksm
+			set_leader_flag = ruler_bgbn_ksm
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_vocal
-			save_global_event_target_as = ksm
+			save_global_event_target_as = bgbn_ksm
 		}
 	}
 	last_created_leader = {
-		change_leader_portrait = "ksm_leader_popipa_portrait"
+		change_leader_portrait = "ksm_leader_bgbn_popipa_portrait"
 		set_age = 18
 	}
 	set_leader = last_created_leader
 }
-create_ars = {
+create_bgbn_ars = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_arisa1
-		custom_description = PRESCRIPTED_ruler_name_arisa1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_arisa1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_arisa1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -46,27 +46,27 @@ create_ars = {
 		randomize_traits = no
 		background_ethic = ethic_materialist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_arisa_sparkling_heartbeat
-			trait = trait_poppin_party
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_arisa_sparkling_heartbeat
+			trait = trait_bgbn_poppin_party
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = arisa_leader_popipa_portrait
-			set_leader_flag = arisa
+			change_leader_portrait = arisa_leader_bgbn_popipa_portrait
+			set_leader_flag = bgbn_arisa
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_keyboardist
 			save_global_event_target_as = ars
 		}
 	}
 }
-create_saaya = {
+create_bgbn_saaya = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_saaya1
-		custom_description = PRESCRIPTED_ruler_name_saaya1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_saaya1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_saaya1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -75,27 +75,27 @@ create_saaya = {
 		randomize_traits = no
 		background_ethic = ethic_xenophile
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_saaya_sparkling_heartbeat
-			trait = trait_poppin_party
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_saaya_sparkling_heartbeat
+			trait = trait_bgbn_poppin_party
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = saaya_leader_popipa_portrait
-			set_leader_flag = saaya
+			change_leader_portrait = saaya_leader_bgbn_popipa_portrait
+			set_leader_flag = bgbn_saaya
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_drummer
-			save_global_event_target_as = saaya
+			save_global_event_target_as = bgbn_saaya
 		}
 	}
 }
-create_tae = {
+create_bgbn_tae = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_tae1
-		custom_description = PRESCRIPTED_ruler_name_tae1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_tae1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_tae1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -104,27 +104,27 @@ create_tae = {
 		randomize_traits = no
 		background_ethic = ethic_spiritualist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_tae_sparkling_heartbeat
-			trait = trait_poppin_party
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_tae_sparkling_heartbeat
+			trait = trait_bgbn_poppin_party
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = tae_leader_popipa_portrait
-			set_leader_flag = tae
+			change_leader_portrait = tae_leader_bgbn_popipa_portrait
+			set_leader_flag = bgbn_tae
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_guitarist
-			save_global_event_target_as = tae
+			save_global_event_target_as = bgbn_tae
 		}
 	}
 }
-create_rimi = {
+create_bgbn_rimi = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_rimi1
-		custom_description = PRESCRIPTED_ruler_name_rimi1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_rimi1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_rimi1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -133,27 +133,27 @@ create_rimi = {
 		randomize_traits = no
 		background_ethic = ethic_pacifist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_rimi_sparkling_heartbeat
-			trait = trait_poppin_party
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_rimi_sparkling_heartbeat
+			trait = trait_bgbn_poppin_party
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = rimi_leader_popipa_portrait
-			set_leader_flag = rimi
+			change_leader_portrait = rimi_leader_bgbn_popipa_portrait
+			set_leader_flag = bgbn_rimi
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_bassist
-			save_global_event_target_as = rimi
+			save_global_event_target_as = bgbn_rimi
 		}
 	}
 }
-create_asuka = {
+create_bgbn_asuka = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_asuka1
-		custom_description = PRESCRIPTED_ruler_name_asuka1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_asuka1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_asuka1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -162,14 +162,14 @@ create_asuka = {
 		randomize_traits = no
 		background_ethic = ethic_materialist
 		traits = {
-			trait = leader_trait_star_beat
+			trait = leader_trait_bgbn_star_beat
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = asuka_leader_popipa_portrait
-			set_leader_flag = asuka
+			change_leader_portrait = asuka_leader_bgbn_popipa_portrait
+			set_leader_flag = bgbn_asuka
 			set_leader_flag = legendary_leader
-			save_global_event_target_as = asuka
+			save_global_event_target_as = bgbn_asuka
 			
 		}
 	}

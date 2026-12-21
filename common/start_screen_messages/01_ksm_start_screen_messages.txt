@@ -1,8 +1,8 @@
 part = {
 	location = 0
-	localization = "START_SCREEN_poppinparty"
+	localization = "START_SCREEN_bgbn_poppinparty"
 
 	trigger = {
-		has_country_flag = poppinparty
+		has_country_flag = bgbn_poppinparty
 	}
 }

@@ -1,10 +1,10 @@
-create_chuchu = {
+create_bgbn_chuchu = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_chuchu1
-		custom_description = PRESCRIPTED_ruler_name_chuchu1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_chuchu1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_chuchu1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -13,28 +13,28 @@ create_chuchu = {
 		randomize_traits = no
 		background_ethic = ethic_authoritarian 
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_ras
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_ras
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = chuchu_leader_ras_portrait
-			set_leader_flag = chuchu
-			set_leader_flag = ras
+			change_leader_portrait = chuchu_leader_bgbn_ras_portrait
+			set_leader_flag = bgbn_chuchu
+			set_leader_flag = bgbn_ras
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_dj
-			save_global_event_target_as = chuchu
+			save_global_event_target_as = bgbn_chuchu
 		}
 	}
 }
 
-create_lock = {
+create_bgbn_lock = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_lock1
-		custom_description = PRESCRIPTED_ruler_name_lock1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_lock1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_lock1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -43,28 +43,28 @@ create_lock = {
 		randomize_traits = no
 		background_ethic = ethic_pacifist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_ras
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_ras
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = lock_leader_ras_portrait
-			set_leader_flag = lock
-			set_leader_flag = ras
+			change_leader_portrait = lock_leader_bgbn_ras_portrait
+			set_leader_flag = bgbn_lock
+			set_leader_flag = bgbn_ras
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_guitarist
-			save_global_event_target_as = lock
+			save_global_event_target_as = bgbn_lock
 		}
 	}
 }
 
-create_layer = {
+create_bgbn_layer = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_layer1
-		custom_description = PRESCRIPTED_ruler_name_layer1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_layer1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_layer1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -73,28 +73,28 @@ create_layer = {
 		randomize_traits = no
 		background_ethic = ethic_xenophile
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_ras
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_ras
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = layer_leader_ras_portrait
-			set_leader_flag = layer
-			set_leader_flag = ras
+			change_leader_portrait = layer_leader_bgbn_ras_portrait
+			set_leader_flag = bgbn_layer
+			set_leader_flag = bgbn_ras
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_vocal
-			save_global_event_target_as = layer
+			save_global_event_target_as = bgbn_layer
 		}
 	}
 }
 
-create_masking = {
+create_bgbn_masking = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_masking1
-		custom_description = PRESCRIPTED_ruler_name_masking1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_masking1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_masking1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -103,28 +103,28 @@ create_masking = {
 		randomize_traits = no
 		background_ethic = ethic_militarist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_ras
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_ras
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = masking_leader_ras_portrait
-			set_leader_flag = masking
-			set_leader_flag = ras
+			change_leader_portrait = masking_leader_bgbn_ras_portrait
+			set_leader_flag = bgbn_masking
+			set_leader_flag = bgbn_ras
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_drummer
-			save_global_event_target_as = masking
+			save_global_event_target_as = bgbn_masking
 		}
 	}
 }
 
-create_pareo = {
+create_bgbn_pareo = {
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_pareo1
-		custom_description = PRESCRIPTED_ruler_name_pareo1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_pareo1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_pareo1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -133,59 +133,59 @@ create_pareo = {
 		randomize_traits = no
 		background_ethic = ethic_authoritarian
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_ras
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_ras
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = pareo_leader_ras_portrait
-			set_leader_flag = pareo
-			set_leader_flag = ras
+			change_leader_portrait = pareo_leader_bgbn_ras_portrait
+			set_leader_flag = bgbn_pareo
+			set_leader_flag = bgbn_ras
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_keyboardist
-			save_global_event_target_as = pareo
+			save_global_event_target_as = bgbn_pareo
 		}
 	}
 }
 
-fix_ras = {
+fix_bgbn_ras = {
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = chuchu
+			has_leader_flag = bgbn_chuchu
 		}
-		change_leader_portrait = "chuchu_leader_ras_portrait"
+		change_leader_portrait = "chuchu_leader_bgbn_ras_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = layer
+			has_leader_flag = bgbn_layer
 		}
-		change_leader_portrait = "layer_leader_ras_portrait"
+		change_leader_portrait = "layer_leader_bgbn_ras_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = lock
+			has_leader_flag = bgbn_lock
 		}
-		change_leader_portrait = "lock_leader_ras_portrait"
+		change_leader_portrait = "lock_leader_bgbn_ras_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = masking
+			has_leader_flag = bgbn_masking
 		}
-		change_leader_portrait = "masking_leader_ras_portrait"
+		change_leader_portrait = "masking_leader_bgbn_ras_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = pareo
+			has_leader_flag = bgbn_pareo
 		}
-		change_leader_portrait = "pareo_leader_ras_portrait"
+		change_leader_portrait = "pareo_leader_bgbn_ras_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}

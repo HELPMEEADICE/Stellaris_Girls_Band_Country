@@ -4,7 +4,7 @@
 
 
 ### Sol System
-sol_ksm_system_initializer = {
+sol_bgbn_ksm_system_initializer = {
 	name = "NAME_Sol"
 
 	class = "sc_g"
@@ -95,7 +95,7 @@ sol_ksm_system_initializer = {
 	}
 
 	planet = {
-		name = "NAME_Earth_ksm"
+		name = "NAME_Earth_bgbn_ksm"
 		class = "pc_continental"
 		orbit_distance = 25
 		orbit_angle = 120

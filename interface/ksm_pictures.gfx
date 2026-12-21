@@ -4,51 +4,51 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/kira_galaxy.dds"
 	}
 	spriteType = {
-		name = "GFX_evt_paspal_1"
-		texturefile = "gfx/event_pictures/paspal_1.dds"
+		name = "GFX_evt_bgbn_paspal_1"
+		texturefile = "gfx/event_pictures/bgbn_paspal_1.dds"
 	}
 	spriteType = {
-		name = "GFX_evt_roselia_1"
-		texturefile = "gfx/event_pictures/roselia_1.dds"
+		name = "GFX_evt_bgbn_roselia_1"
+		texturefile = "gfx/event_pictures/bgbn_roselia_1.dds"
 	}
 	spriteType = {
-		name = "GFX_evt_ras_1"
-		texturefile = "gfx/event_pictures/ras_1.dds"
+		name = "GFX_evt_bgbn_ras_1"
+		texturefile = "gfx/event_pictures/bgbn_ras_1.dds"
 	}
 	spriteType = {
-		name = "GFX_evt_ag_1"
-		texturefile = "gfx/event_pictures/afterglow_1.dds"
+		name = "GFX_evt_bgbn_ag_1"
+		texturefile = "gfx/event_pictures/bgbn_afterglow_1.dds"
 	}
 	spriteType = {
-		name = "GFX_evt_hhw_1"
-		texturefile = "gfx/event_pictures/hhw_1.dds"
+		name = "GFX_evt_bgbn_hhw_1"
+		texturefile = "gfx/event_pictures/bgbn_hhw_1.dds"
 	}
 	spriteType = {
-		name = "GFX_evt_monica_1"
-		texturefile = "gfx/event_pictures/monica_1.dds"
+		name = "GFX_evt_bgbn_monica_1"
+		texturefile = "gfx/event_pictures/bgbn_monica_1.dds"
 	}
 	spriteType = {
-		name = "GFX_evt_mygo_1"
-		texturefile = "gfx/event_pictures/mygo_1.dds"
+		name = "GFX_evt_bgbn_mygo_1"
+		texturefile = "gfx/event_pictures/bgbn_mygo_1.dds"
 	}
 	spriteType = {
-		name = "GFX_evt_mujica_1"
-		texturefile = "gfx/event_pictures/mujica_1.dds"
+		name = "GFX_evt_bgbn_mujica_1"
+		texturefile = "gfx/event_pictures/bgbn_mujica_1.dds"
 	}
 	spriteType = {
-		name = "GFX_evt_mugendai_1"
-		texturefile = "gfx/event_pictures/mugendai_1.dds"
+		name = "GFX_evt_bgbn_mugendai_1"
+		texturefile = "gfx/event_pictures/bgbn_mugendai_1.dds"
 	}
 	spriteType = {
-		name = "GFX_evt_millsage_1"
-		texturefile = "gfx/event_pictures/millsage_1.dds"
+		name = "GFX_evt_bgbn_millsage_1"
+		texturefile = "gfx/event_pictures/bgbn_millsage_1.dds"
 	}
 	spriteType = {
-		name = "GFX_evt_dumbrock_1"
-		texturefile = "gfx/event_pictures/dumbrock_1.dds"
+		name = "GFX_evt_bgbn_dumbrock_1"
+		texturefile = "gfx/event_pictures/bgbn_dumbrock_1.dds"
 	}
 	spriteType = {
-		name = "GFX_evt_yumenokessho_1"
-		texturefile = "gfx/event_pictures/yumenokessho_1.dds"
+		name = "GFX_evt_bgbn_yumenokessho_1"
+		texturefile = "gfx/event_pictures/bgbn_yumenokessho_1.dds"
 	}
 }

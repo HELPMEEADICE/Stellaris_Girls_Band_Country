@@ -11,7 +11,7 @@ country_event = {
     location = event_target:ramdom_live_1_planet
 
     trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
     }
     
     fire_only_once = yes #只触发一次
@@ -42,7 +42,7 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
         
 	}
 
@@ -82,7 +82,7 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
         
 	}
 
@@ -121,7 +121,7 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
         
 	}
 
@@ -155,7 +155,7 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
         
 	}
 
@@ -196,7 +196,7 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
         
 	}
 
@@ -229,7 +229,7 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
         
 	}
 
@@ -264,7 +264,7 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
         
 	}
 
@@ -298,7 +298,7 @@ country_event = {
     is_triggered_only = yes
 
     trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
     }
     
     fire_only_once = yes #只触发一次
@@ -327,7 +327,7 @@ country_event = {
     is_triggered_only = yes
 
     trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
     }
     
     fire_only_once = yes #只触发一次
@@ -359,7 +359,7 @@ planet_event = {
     location = event_target:bgbn_random_live_11_planet
     
     trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
     }
     
     fire_only_once = yes #只触发一次
@@ -393,7 +393,7 @@ planet_event = {
     is_triggered_only = yes
 
     trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
     }
     
     fire_only_once = yes #只触发一次
@@ -424,7 +424,7 @@ country_event = {
     is_triggered_only = yes
 
     trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
     }
     
     fire_only_once = yes #只触发一次
@@ -444,7 +444,7 @@ country_event = {
     is_triggered_only = yes
 
     trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
     }
     
     fire_only_once = yes #只触发一次
@@ -461,7 +461,7 @@ planet_event = {
     is_triggered_only = yes
 
     trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
     }
     
     fire_only_once = yes #只触发一次
@@ -490,7 +490,7 @@ country_event = {
     is_triggered_only = yes
 
     trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
     }
     
     fire_only_once = yes #只触发一次
@@ -519,7 +519,7 @@ country_event = {
     is_triggered_only = yes
 
     trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
     }
     
     fire_only_once = yes #只触发一次
@@ -551,7 +551,7 @@ country_event = {
     is_triggered_only = yes
 
     trigger = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
     }
     
     fire_only_once = yes #只触发一次

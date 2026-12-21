@@ -16,7 +16,7 @@ Useful commands while editing:
 - Review changes: `git diff`
 - Check for whitespace / patch issues: `git diff --check`
 - Search for an event / flag / effect ID: `git grep -n "bgbn_space_exploration\.1"`
-- Search for country flags or scripted effects before renaming: `git grep -n "poppinparty\|create_ksm\|fix_paspal"`
+- Search for country flags or scripted effects before renaming: `git grep -n "poppinparty\|create_bgbn_ksm\|fix_bgbn_paspal"`
 
 Validation is manual in Stellaris. There is no automated way in this repo to run a single test; verification means loading the mod in-game and exercising the relevant event chain / authority / situation / archaeology content.
 
@@ -28,7 +28,7 @@ The mod is mostly data-driven Paradox script. The core gameplay loop is spread a
 
 - `common/on_actions/*.txt` wires the mod into Stellaris lifecycle hooks.
 - `common/on_actions/00_bgbn_start_events.txt` starts the mod’s initialization on `on_game_start_country` and runs a monthly portrait/leader repair event.
-- `common/on_actions/01_bgbn_age_and_leaders_set.txt` triggers the main startup event (`ksm.0`) on game start and repeatedly reapplies leader fixes on modification complete, level-up, and monthly pulse.
+- `common/on_actions/01_bgbn_age_and_leaders_set.txt` triggers the main startup event (`bgbn_ksm.0`) on game start and repeatedly reapplies leader fixes on modification complete, level-up, and monthly pulse.
 - `common/on_actions/05_bgbn_exploration_on_actions.txt` starts exploration content from `on_entering_system_fleet` and `on_survey_planet`.
 
 ### Initialization and empire gating
@@ -38,10 +38,10 @@ Most content is gated behind the custom authority / country flags rather than be
 - `common/governments/authorities/11_ksm_authorities.txt` defines the custom authority `auth_radiant_harmony`.
 - `events/ksm_events.txt` is the main bootstrap file:
   - `bgbn_start.1` grants the `poppinparty` country flag to empires using `auth_radiant_harmony`.
-  - `ksm.0` performs the main setup for player empires with that flag, creates the custom species target, and calls scripted setup effects such as `create_ksm`, `create_ars`, `create_saaya`, `create_tae`, `create_rimi`, and `create_asuka`.
-  - `ksm.2` is a recurring normalization pass that reapplies leader portraits, ages, and cleanup for multiple band-specific leader flags.
+  - `bgbn_ksm.0` performs the main setup for player empires with that flag, creates the custom species target, and calls scripted setup effects such as `create_bgbn_ksm`, `create_bgbn_ars`, `create_bgbn_saaya`, `create_bgbn_tae`, `create_bgbn_rimi`, and `create_bgbn_asuka`.
+  - `bgbn_ksm.2` is a recurring normalization pass that reapplies leader portraits, ages, and cleanup for multiple band-specific leader flags.
 
-In practice, `poppinparty` is the main feature gate. Before changing events or content triggers, check whether they rely on `has_country_flag = poppinparty` or related `have_*` / role flags.
+In practice, `poppinparty` is the main feature gate. Before changing events or content triggers, check whether they rely on `has_country_flag = bgbn_poppinparty` or related `have_*` / role flags.
 
 ### Content organization
 
@@ -70,7 +70,7 @@ A few patterns recur across the mod:
 
 - **Authority -> country flag -> content unlock**: the custom authority grants `poppinparty`, and most custom content checks that flag.
 - **Country event bootstraps scripted effects**: startup events do minimal orchestration and delegate actual leader/species creation to `common/scripted_effects/*.txt`.
-- **Recurring repair events**: portrait and leader consistency is maintained by repeatedly firing `ksm.2` from several on_actions. If a leader visual/state bug appears, inspect both the triggering on_action and the relevant scripted effect.
+- **Recurring repair events**: portrait and leader consistency is maintained by repeatedly firing `bgbn_ksm.2` from several on_actions. If a leader visual/state bug appears, inspect both the triggering on_action and the relevant scripted effect.
 - **Situation split across data + events**: situation definitions in `common/situations/` only define stages/progress hooks; real rewards and branching are in `events/bgbn_situation_events.txt`.
 - **Archaeology split across site defs + event stages**: archaeology site metadata lives in `common/archaeological_site_types/`, but stage text/progression/rewards are in `events/bgbn_ancient_relics_arcsite_events.txt`.
 - **Exploration progression via event-chain counters**: `events/bgbn_all_space_exploration_events.txt` uses event-chain counters and country flags to unlock milestones.

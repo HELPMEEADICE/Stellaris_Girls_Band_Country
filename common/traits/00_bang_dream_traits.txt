@@ -1,6 +1,6 @@
-trait_paspal = {
+trait_bgbn_paspal = {
     cost = 0
-    icon = "gfx/interface/icons/traits/paspal.dds"
+    icon = "gfx/interface/icons/traits/bgbn_paspal.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }
@@ -26,9 +26,9 @@ trait_paspal = {
     }
 }
 
-trait_roselia = {
+trait_bgbn_roselia = {
     cost = 0
-    icon = "gfx/interface/icons/traits/roselia.dds"
+    icon = "gfx/interface/icons/traits/bgbn_roselia.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }
@@ -62,9 +62,9 @@ trait_roselia = {
     }
 }
 
-trait_ras = {
+trait_bgbn_ras = {
     cost = 0
-    icon = "gfx/interface/icons/traits/ras.dds"
+    icon = "gfx/interface/icons/traits/bgbn_ras.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }
@@ -93,9 +93,9 @@ trait_ras = {
     }
 }
 
-trait_ag = {
+trait_bgbn_ag = {
     cost = 0
-    icon = "gfx/interface/icons/traits/afterglow.dds"
+    icon = "gfx/interface/icons/traits/bgbn_afterglow.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }
@@ -125,9 +125,9 @@ trait_ag = {
     }
 }
 
-trait_hhw = {
+trait_bgbn_hhw = {
     cost = 0
-    icon = "gfx/interface/icons/traits/hhw.dds"
+    icon = "gfx/interface/icons/traits/bgbn_hhw.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }
@@ -154,9 +154,9 @@ trait_hhw = {
     }
 }
 
-trait_monica = {
+trait_bgbn_monica = {
     cost = 0
-    icon = "gfx/interface/icons/traits/monica.dds"
+    icon = "gfx/interface/icons/traits/bgbn_monica.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }
@@ -186,9 +186,9 @@ trait_monica = {
     }
 }
 
-trait_mygo = {
+trait_bgbn_mygo = {
     cost = 0
-    icon = "gfx/interface/icons/traits/mygo.dds"
+    icon = "gfx/interface/icons/traits/bgbn_mygo.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }
@@ -220,9 +220,9 @@ trait_mygo = {
     }
 }
 
-trait_mujica = {
+trait_bgbn_mujica = {
     cost = 0
-    icon = "gfx/interface/icons/traits/mujica.dds"
+    icon = "gfx/interface/icons/traits/bgbn_mujica.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }
@@ -253,9 +253,9 @@ trait_mujica = {
     }
 }
 
-trait_mugendai = {
+trait_bgbn_mugendai = {
     cost = 0
-    icon = "gfx/interface/icons/traits/mugendai.dds"
+    icon = "gfx/interface/icons/traits/bgbn_mugendai.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }
@@ -283,9 +283,9 @@ trait_mugendai = {
     }
 }
 
-trait_millsage = {
+trait_bgbn_millsage = {
     cost = 0
-    icon = "gfx/interface/icons/traits/millsage.dds"
+    icon = "gfx/interface/icons/traits/bgbn_millsage.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }
@@ -308,9 +308,9 @@ trait_millsage = {
 }
 
 
-trait_dumbrock = {
+trait_bgbn_dumbrock = {
     cost = 0
-    icon = "gfx/interface/icons/traits/dumbrock.dds"
+    icon = "gfx/interface/icons/traits/bgbn_dumbrock.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }
@@ -328,9 +328,9 @@ trait_dumbrock = {
     }
 }
 
-trait_yumenokessho = {
+trait_bgbn_yumenokessho = {
     cost = 0
-    icon = "gfx/interface/icons/traits/yumenokessho.dds"
+    icon = "gfx/interface/icons/traits/bgbn_yumenokessho.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }

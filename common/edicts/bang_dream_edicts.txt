@@ -1,7 +1,7 @@
 #招募领袖决议
-create_paspal = {
+create_bgbn_paspal = {
     length = 1
-    icon = "GFX_edict_type_paspal"
+    icon = "GFX_edict_type_bgbn_paspal"
     resources = {
         category = edicts
         cost = {
@@ -10,27 +10,27 @@ create_paspal = {
     }
     allow = {
         is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_paspal}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_paspal}
     }
 	potential = {
 		is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_paspal}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_paspal}
 	}
     ai_weight = {
         weight = 0
     }
     effect = {
 		country_event = {
-			id = paspal.0
+			id = bgbn_paspal.0
 		}
     }
 }
 
-create_roselia = {
+create_bgbn_roselia = {
     length = 1
-    icon = "GFX_edict_type_roselia"
+    icon = "GFX_edict_type_bgbn_roselia"
     resources = {
         category = edicts
         cost = {
@@ -39,27 +39,27 @@ create_roselia = {
     }
     allow = {
         is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_roselia}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_roselia}
     }
 	potential = {
 		is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_roselia}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_roselia}
 	}
     ai_weight = {
         weight = 0
     }
     effect = {
 		country_event = {
-			id = roselia.0
+			id = bgbn_roselia.0
 		}
     }
 }
 
-create_ras = {
+create_bgbn_ras = {
     length = 1
-    icon = "GFX_edict_type_ras"
+    icon = "GFX_edict_type_bgbn_ras"
     resources = {
         category = edicts
         cost = {
@@ -68,27 +68,27 @@ create_ras = {
     }
     allow = {
         is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_ras}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_ras}
     }
 	potential = {
 		is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_ras}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_ras}
 	}
     ai_weight = {
         weight = 0
     }
     effect = {
 		country_event = {
-			id = ras.0
+			id = bgbn_ras.0
 		}
     }
 }
 
-create_ag = {
+create_bgbn_ag = {
     length = 1
-    icon = "GFX_edict_type_ag"
+    icon = "GFX_edict_type_bgbn_ag"
     resources = {
         category = edicts
         cost = {
@@ -97,27 +97,27 @@ create_ag = {
     }
     allow = {
         is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_ag}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_ag}
     }
 	potential = {
 		is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_ag}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_ag}
 	}
     ai_weight = {
         weight = 0
     }
     effect = {
 		country_event = {
-			id = ag.0
+			id = bgbn_ag.0
 		}
     }
 }
 
-create_hhw = {
+create_bgbn_hhw = {
     length = 1
-    icon = "GFX_edict_type_hhw"
+    icon = "GFX_edict_type_bgbn_hhw"
     resources = {
         category = edicts
         cost = {
@@ -126,27 +126,27 @@ create_hhw = {
     }
     allow = {
         is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_hhw}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_hhw}
     }
 	potential = {
 		is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_hhw}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_hhw}
 	}
     ai_weight = {
         weight = 0
     }
     effect = {
 		country_event = {
-			id = hhw.1
+			id = bgbn_hhw.1
 		}
     }
 }
 
-create_monica = {
+create_bgbn_monica = {
     length = 1
-    icon = "GFX_edict_type_monica"
+    icon = "GFX_edict_type_bgbn_monica"
     resources = {
         category = edicts
         cost = {
@@ -155,27 +155,27 @@ create_monica = {
     }
     allow = {
         is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_monica}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_monica}
     }
 	potential = {
 		is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_monica}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_monica}
 	}
     ai_weight = {
         weight = 0
     }
     effect = {
 		country_event = {
-			id = monica.1
+			id = bgbn_monica.1
 		}
     }
 }
 
-create_mygo = {
+create_bgbn_mygo = {
     length = 1
-    icon = "GFX_edict_type_mygo"
+    icon = "GFX_edict_type_bgbn_mygo"
     resources = {
         category = edicts
         cost = {
@@ -184,27 +184,27 @@ create_mygo = {
     }
     allow = {
         is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_mygo}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_mygo}
     }
 	potential = {
 		is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_mygo}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_mygo}
 	}
     ai_weight = {
         weight = 0
     }
     effect = {
 		country_event = {
-			id = mygo.1
+			id = bgbn_mygo.1
 		}
     }
 }
 
-create_mujica = {
+create_bgbn_mujica = {
     length = 1
-    icon = "GFX_edict_type_mujica"
+    icon = "GFX_edict_type_bgbn_mujica"
     resources = {
         category = edicts
         cost = {
@@ -213,27 +213,27 @@ create_mujica = {
     }
     allow = {
         is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_mujica}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_mujica}
     }
 	potential = {
 		is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_mujica}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_mujica}
 	}
     ai_weight = {
         weight = 0
     }
     effect = {
 		country_event = {
-			id = mujica.1
+			id = bgbn_mujica.1
 		}
     }
 }
 
-create_mugendai = {
+create_bgbn_mugendai = {
     length = 1
-    icon = "GFX_edict_type_mugendai"
+    icon = "GFX_edict_type_bgbn_mugendai"
     resources = {
         category = edicts
         cost = {
@@ -242,27 +242,27 @@ create_mugendai = {
     }
     allow = {
         is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_mugendai}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_mugendai}
     }
 	potential = {
 		is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_mugendai}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_mugendai}
 	}
     ai_weight = {
         weight = 0
     }
     effect = {
 		country_event = {
-			id = mugendai.1
+			id = bgbn_mugendai.1
 		}
     }
 }
 
-create_millsage = {
+create_bgbn_millsage = {
     length = 1
-    icon = "GFX_edict_type_millsage"
+    icon = "GFX_edict_type_bgbn_millsage"
     resources = {
         category = edicts
         cost = {
@@ -271,28 +271,28 @@ create_millsage = {
     }
     allow = {
         is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_millsage}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_millsage}
     }
 	potential = {
 		is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_millsage}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_millsage}
 	}
     ai_weight = {
         weight = 0
     }
     effect = {
 		country_event = {
-			id = millsage.0
+			id = bgbn_millsage.0
 		}
     }
 }
 
 
-create_dumbrock = {
+create_bgbn_dumbrock = {
     length = 1
-    icon = "GFX_edict_type_dumbrock"
+    icon = "GFX_edict_type_bgbn_dumbrock"
     resources = {
         category = edicts
         cost = {
@@ -301,27 +301,27 @@ create_dumbrock = {
     }
     allow = {
         is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_dumbrock}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_dumbrock}
     }
 	potential = {
 		is_ai = no
-		has_country_flag = poppinparty
-		NOT = {has_country_flag = have_dumbrock}
+		has_country_flag = bgbn_poppinparty
+		NOT = {has_country_flag = have_bgbn_dumbrock}
 	}
     ai_weight = {
         weight = 0
     }
     effect = {
 		country_event = {
-			id = dumbrock.0
+			id = bgbn_dumbrock.0
 		}
     }
 }
 
-recruit_rose = {
+recruit_bgbn_rose = {
     length = 1
-    icon = "GFX_edict_type_yumenokessho"
+    icon = "GFX_edict_type_bgbn_yumenokessho"
     resources = {
         category = edicts
         cost = {
@@ -330,56 +330,19 @@ recruit_rose = {
     }
     allow = {
         is_ai = no
-		has_country_flag = poppinparty
+		has_country_flag = bgbn_poppinparty
 		NOT = {
 			any_owned_leader = {
-				has_leader_flag = rose
+				has_leader_flag = bgbn_rose
 			}
 		}
     }
 	potential = {
 		is_ai = no
-		has_country_flag = poppinparty
+		has_country_flag = bgbn_poppinparty
 		NOT = {
 			any_owned_leader = {
-				has_leader_flag = rose
-			}
-		}
-	}
-    ai_weight = {
-        weight = 0
-    }
-    effect = {
-		country_event = {
-			id = yumenokessho.0
-		}
-    }
-}
-
-recruit_pastel = {
-    length = 1
-    icon = "GFX_edict_type_yumenokessho"
-    resources = {
-        category = edicts
-        cost = {
-            energy=10
-        }
-    }
-    allow = {
-        is_ai = no
-		has_country_flag = poppinparty
-		NOT = {
-			any_owned_leader = {
-				has_leader_flag = pastel
-			}
-		}
-    }
-	potential = {
-		is_ai = no
-		has_country_flag = poppinparty
-		NOT = {
-			any_owned_leader = {
-				has_leader_flag = pastel
+				has_leader_flag = bgbn_rose
 			}
 		}
 	}
@@ -388,14 +351,14 @@ recruit_pastel = {
     }
     effect = {
 		country_event = {
-			id = yumenokessho.1
+			id = bgbn_yumenokessho.0
 		}
     }
 }
 
-recruit_halo = {
+recruit_bgbn_pastel = {
     length = 1
-    icon = "GFX_edict_type_yumenokessho"
+    icon = "GFX_edict_type_bgbn_yumenokessho"
     resources = {
         category = edicts
         cost = {
@@ -404,19 +367,19 @@ recruit_halo = {
     }
     allow = {
         is_ai = no
-		has_country_flag = poppinparty
+		has_country_flag = bgbn_poppinparty
 		NOT = {
 			any_owned_leader = {
-				has_leader_flag = halo
+				has_leader_flag = bgbn_pastel
 			}
 		}
     }
 	potential = {
 		is_ai = no
-		has_country_flag = poppinparty
+		has_country_flag = bgbn_poppinparty
 		NOT = {
 			any_owned_leader = {
-				has_leader_flag = halo
+				has_leader_flag = bgbn_pastel
 			}
 		}
 	}
@@ -425,14 +388,14 @@ recruit_halo = {
     }
     effect = {
 		country_event = {
-			id = yumenokessho.2
+			id = bgbn_yumenokessho.1
 		}
     }
 }
 
-recruit_aver = {
+recruit_bgbn_halo = {
     length = 1
-    icon = "GFX_edict_type_yumenokessho"
+    icon = "GFX_edict_type_bgbn_yumenokessho"
     resources = {
         category = edicts
         cost = {
@@ -441,19 +404,19 @@ recruit_aver = {
     }
     allow = {
         is_ai = no
-		has_country_flag = poppinparty
+		has_country_flag = bgbn_poppinparty
 		NOT = {
 			any_owned_leader = {
-				has_leader_flag = aver
+				has_leader_flag = bgbn_halo
 			}
 		}
     }
 	potential = {
 		is_ai = no
-		has_country_flag = poppinparty
+		has_country_flag = bgbn_poppinparty
 		NOT = {
 			any_owned_leader = {
-				has_leader_flag = aver
+				has_leader_flag = bgbn_halo
 			}
 		}
 	}
@@ -462,14 +425,14 @@ recruit_aver = {
     }
     effect = {
 		country_event = {
-			id = yumenokessho.3
+			id = bgbn_yumenokessho.2
 		}
     }
 }
 
-recruit_mew = {
+recruit_bgbn_aver = {
     length = 1
-    icon = "GFX_edict_type_yumenokessho"
+    icon = "GFX_edict_type_bgbn_yumenokessho"
     resources = {
         category = edicts
         cost = {
@@ -478,19 +441,19 @@ recruit_mew = {
     }
     allow = {
         is_ai = no
-		has_country_flag = poppinparty
+		has_country_flag = bgbn_poppinparty
 		NOT = {
 			any_owned_leader = {
-				has_leader_flag = mew
+				has_leader_flag = bgbn_aver
 			}
 		}
     }
 	potential = {
 		is_ai = no
-		has_country_flag = poppinparty
+		has_country_flag = bgbn_poppinparty
 		NOT = {
 			any_owned_leader = {
-				has_leader_flag = mew
+				has_leader_flag = bgbn_aver
 			}
 		}
 	}
@@ -499,18 +462,55 @@ recruit_mew = {
     }
     effect = {
 		country_event = {
-			id = yumenokessho.4
+			id = bgbn_yumenokessho.3
 		}
     }
 }
-restore_character_portraits = { #修复领袖立绘
+
+recruit_bgbn_mew = {
     length = 1
-    icon = "GFX_edict_type_popipa"
+    icon = "GFX_edict_type_bgbn_yumenokessho"
+    resources = {
+        category = edicts
+        cost = {
+            energy=10
+        }
+    }
     allow = {
-        has_country_flag = poppinparty
+        is_ai = no
+		has_country_flag = bgbn_poppinparty
+		NOT = {
+			any_owned_leader = {
+				has_leader_flag = bgbn_mew
+			}
+		}
+    }
+	potential = {
+		is_ai = no
+		has_country_flag = bgbn_poppinparty
+		NOT = {
+			any_owned_leader = {
+				has_leader_flag = bgbn_mew
+			}
+		}
+	}
+    ai_weight = {
+        weight = 0
+    }
+    effect = {
+		country_event = {
+			id = bgbn_yumenokessho.4
+		}
+    }
+}
+restore_bgbn_character_portraits = { #修复领袖立绘
+    length = 1
+    icon = "GFX_edict_type_bgbn_popipa"
+    allow = {
+        has_country_flag = bgbn_poppinparty
     }
     potential = {
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
     }
     ai_weight = {
         weight = 1000

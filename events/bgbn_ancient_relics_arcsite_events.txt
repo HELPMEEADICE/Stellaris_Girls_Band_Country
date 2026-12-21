@@ -8,7 +8,7 @@ country_event = {			#触发星流前置
 	is_triggered_only = yes
 
 	trigger = {
-		has_country_flag = poppinparty
+		has_country_flag = bgbn_poppinparty
 	}
 
 	immediate = { 
@@ -27,7 +27,7 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
-		has_country_flag = poppinparty
+		has_country_flag = bgbn_poppinparty
 	}
 
 	immediate = {
@@ -1534,7 +1534,7 @@ country_event = {
 	id = elysia_in_bangdream.7
 	title = "elysia_in_bangdream.7.name"
 	desc = "elysia_in_bangdream.7.desc"
-	picture = GFX_evt_yumenokessho_1
+	picture = GFX_evt_bgbn_yumenokessho_1
 	show_sound = event_arc_site_discovery
 	is_triggered_only = yes
 
@@ -1556,7 +1556,7 @@ country_event = {
 	id = elysia_in_bangdream.8
 	title = "elysia_in_bangdream.8.name"
 	desc = "elysia_in_bangdream.8.desc"
-	picture = GFX_evt_yumenokessho_1
+	picture = GFX_evt_bgbn_yumenokessho_1
 	is_triggered_only = yes
 
 	option = {
@@ -1579,7 +1579,7 @@ country_event = {
 	id = elysia_in_bangdream.9
 	title = "elysia_in_bangdream.9.name"
 	desc = "elysia_in_bangdream.9.desc"
-	picture = GFX_evt_yumenokessho_1
+	picture = GFX_evt_bgbn_yumenokessho_1
 	is_triggered_only = yes
 
 	option = {
@@ -1601,7 +1601,7 @@ country_event = {
 	id = elysia_in_bangdream.10
 	title = "elysia_in_bangdream.10.name"
 	desc = "elysia_in_bangdream.10.desc"
-	picture = GFX_evt_yumenokessho_1
+	picture = GFX_evt_bgbn_yumenokessho_1
 	is_triggered_only = yes
 
 	option = {

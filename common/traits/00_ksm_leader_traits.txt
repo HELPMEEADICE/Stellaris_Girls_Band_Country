@@ -1,4 +1,4 @@
-leader_trait_star_beat = {
+leader_trait_bgbn_star_beat = {
 	cost = 0
     icon = "gfx/interface/icons/traits/kirakira.dds"
     initial = no	#能否在初始界面被选择
@@ -42,9 +42,9 @@ leader_trait_star_beat = {
 
 }
 
-trait_kasumi_sparkling_heartbeat = {
+trait_bgbn_kasumi_sparkling_heartbeat = {
     cost = 0
-    icon = "gfx/interface/icons/traits/kasumi.dds"
+    icon = "gfx/interface/icons/traits/bgbn_kasumi.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }
@@ -58,9 +58,9 @@ trait_kasumi_sparkling_heartbeat = {
     }
 }
 
-trait_arisa_sparkling_heartbeat = {
+trait_bgbn_arisa_sparkling_heartbeat = {
     cost = 0
-    icon = "gfx/interface/icons/traits/arisa.dds"
+    icon = "gfx/interface/icons/traits/bgbn_arisa.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }
@@ -74,9 +74,9 @@ trait_arisa_sparkling_heartbeat = {
     }
 }
 
-trait_saaya_sparkling_heartbeat = {
+trait_bgbn_saaya_sparkling_heartbeat = {
     cost = 0
-    icon = "gfx/interface/icons/traits/saaya.dds"
+    icon = "gfx/interface/icons/traits/bgbn_saaya.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }
@@ -93,9 +93,9 @@ trait_saaya_sparkling_heartbeat = {
     }
 }
 
-trait_tae_sparkling_heartbeat = {
+trait_bgbn_tae_sparkling_heartbeat = {
     cost = 0
-    icon = "gfx/interface/icons/traits/tae.dds"
+    icon = "gfx/interface/icons/traits/bgbn_tae.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }
@@ -107,9 +107,9 @@ trait_tae_sparkling_heartbeat = {
     }
 }
 
-trait_rimi_sparkling_heartbeat = {
+trait_bgbn_rimi_sparkling_heartbeat = {
     cost = 0
-    icon = "gfx/interface/icons/traits/rimi.dds"
+    icon = "gfx/interface/icons/traits/bgbn_rimi.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }
@@ -123,9 +123,9 @@ trait_rimi_sparkling_heartbeat = {
     }
 }
 
-trait_poppin_party = {
+trait_bgbn_poppin_party = {
     cost = 0
-    icon = "gfx/interface/icons/traits/poppinparty.dds"
+    icon = "gfx/interface/icons/traits/bgbn_poppinparty.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander scientist official }
@@ -154,9 +154,9 @@ trait_poppin_party = {
     }
 }
 
-trait_popy_commander = {
+trait_bgbn_popy_commander = {
     cost = 0
-    icon = "gfx/interface/icons/traits/Popy_icon.dds"
+    icon = "gfx/interface/icons/traits/bgbn_Popy_icon.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { commander }
@@ -178,9 +178,9 @@ trait_popy_commander = {
     }
 }
 
-trait_popy_scientist = {
+trait_bgbn_popy_scientist = {
     cost = 0
-    icon = "gfx/interface/icons/traits/Popy_icon.dds"
+    icon = "gfx/interface/icons/traits/bgbn_Popy_icon.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { scientist }
@@ -206,9 +206,9 @@ trait_popy_scientist = {
     }
 }
 
-trait_popy_official = {
+trait_bgbn_popy_official = {
     cost = 0
-    icon = "gfx/interface/icons/traits/Popy_icon.dds"
+    icon = "gfx/interface/icons/traits/bgbn_Popy_icon.dds"
     initial = no	#能否在初始界面被选择
 	randomized = no	#是否可以随机生成该特质
 	leader_class = { official }

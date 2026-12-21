@@ -1,10 +1,10 @@
-kasumi = {
-	name = "EMPIRE_DESIGN_kasumi"
+bgbn_kasumi = {
+	name = "EMPIRE_DESIGN_bgbn_kasumi"
 	adjective = "PRESCRIPTED_adjective_humans1"
 	spawn_enabled = no # yes / no / always
 	ignore_portrait_duplication = yes
 
-	ship_prefix = "PRESCRIPTED_ship_prefix_ksm1"
+	ship_prefix = "PRESCRIPTED_ship_prefix_bgbn_ksm1"
 
 	species = {
 		class = "HUM"
@@ -29,11 +29,11 @@ kasumi = {
 
 	origin = "origin_kirakira"
 
-	flag = empire_poppinparty
+	flag = empire_bgbn_poppinparty
 
-	planet_name = "NAME_Earth_ksm"
+	planet_name = "NAME_Earth_bgbn_ksm"
 	planet_class = "pc_continental"
-	initializer = "sol_ksm_system_initializer"
+	initializer = "sol_bgbn_ksm_system_initializer"
 	system_name = "NAME_Sol"
 
 	graphical_culture = "humanoid_01"
@@ -42,7 +42,7 @@ kasumi = {
 	empire_flag = {
 		icon= {
 			category = "human"
-			file = "flag_kasumi.dds"
+			file = "flag_bgbn_kasumi.dds"
 		}
 		background= {
 			category = "backgrounds"
@@ -57,14 +57,14 @@ kasumi = {
 	}
 
 	ruler = {
-		name = "PRESCRIPTED_ruler_name_ksm1"
+		name = "PRESCRIPTED_ruler_name_bgbn_ksm1"
 		gender = female
-		portrait = "ksm_leader_popipa_portrait"
+		portrait = "ksm_leader_bgbn_popipa_portrait"
 		texture = 0
 		attachment = 1
 		clothes = 0
-		trait = "leader_trait_star_beat"
+		trait = "leader_trait_bgbn_star_beat"
 		leader_class = official
 	}
-	advisor_voice_type = advisor_kasumi
+	advisor_voice_type = advisor_bgbn_kasumi
 }

@@ -12,7 +12,7 @@ fleet_event = { #fleet指舰队，独立的科研/工程船也算，ship单指�
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			NOT = {
 				has_country_flag = bgbn_space_exploration_second
 			}
@@ -56,7 +56,7 @@ country_event = {
     is_triggered_only = yes
 
 	trigger = {
-		has_country_flag = poppinparty
+		has_country_flag = bgbn_poppinparty
 	}
 
 	option = {
@@ -88,7 +88,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 	}
@@ -121,7 +121,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}	
 	}
@@ -152,7 +152,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}	
 	}
@@ -183,7 +183,7 @@ country_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 		has_completed_event_chain_counter = {
@@ -230,7 +230,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 	}
@@ -261,7 +261,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 	}
@@ -292,7 +292,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}	
 	}
@@ -323,7 +323,7 @@ country_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 		has_completed_event_chain_counter = {
@@ -370,7 +370,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 	}
@@ -401,7 +401,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}	
 	}
@@ -432,7 +432,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}	
 	}
@@ -463,7 +463,7 @@ country_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 		has_completed_event_chain_counter = {
@@ -510,7 +510,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}	
 	}
@@ -541,7 +541,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 	}
@@ -572,7 +572,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 	}
@@ -603,7 +603,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 	}
@@ -634,7 +634,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}	
 	}
@@ -665,7 +665,7 @@ country_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 		has_completed_event_chain_counter = {
@@ -713,7 +713,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 	}
@@ -744,7 +744,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}	
 	}
@@ -775,7 +775,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}	
 	}
@@ -806,7 +806,7 @@ country_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 		has_completed_event_chain_counter = {
@@ -853,7 +853,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 	}
@@ -884,7 +884,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}	
 	}
@@ -915,7 +915,7 @@ country_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 		has_completed_event_chain_counter = {
@@ -962,7 +962,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}	
 	}
@@ -993,7 +993,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}	
 	}
@@ -1024,7 +1024,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 	}
@@ -1055,7 +1055,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 	}
@@ -1086,7 +1086,7 @@ country_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 		has_completed_event_chain_counter = {
@@ -1133,7 +1133,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}	
 	}
@@ -1164,7 +1164,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}	
 	}
@@ -1195,7 +1195,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}	
 	}
@@ -1226,7 +1226,7 @@ country_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 		has_completed_event_chain_counter = {
@@ -1276,7 +1276,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}	
 	}
@@ -1307,7 +1307,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 	}
@@ -1338,7 +1338,7 @@ ship_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}	
 	}
@@ -1369,7 +1369,7 @@ country_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 		}
 		has_completed_event_chain_counter = {
@@ -1419,7 +1419,7 @@ country_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_event_chain = bgbn_celestial_exploring
 			has_completed_event_chain_counter = {
 				event_chain = bgbn_celestial_exploring
@@ -1465,7 +1465,7 @@ ship_event = {
 	trigger = {
 		owner = {
 			has_event_chain = bgbn_celestial_exploring
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 		}
 	}
 
@@ -1641,7 +1641,7 @@ fleet_event = {
 
 	trigger = {
 		owner = {
-			has_country_flag = poppinparty
+			has_country_flag = bgbn_poppinparty
 			has_country_flag = bgbn_space_exploration_1
 		}
 	}
@@ -1680,7 +1680,7 @@ country_event = {
 	hide_window = yes
 
 	trigger = {
-		has_country_flag = poppinparty
+		has_country_flag = bgbn_poppinparty
 	}
 
 	immediate = {
@@ -1697,7 +1697,7 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
-		has_country_flag = poppinparty
+		has_country_flag = bgbn_poppinparty
 	}
 
 	option = {
@@ -1717,7 +1717,7 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
-		has_country_flag = poppinparty
+		has_country_flag = bgbn_poppinparty
 	}
 
 	option = {

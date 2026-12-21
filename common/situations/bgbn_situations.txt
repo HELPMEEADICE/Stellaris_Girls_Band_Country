@@ -1,5 +1,5 @@
 situation_Reconstruction = {
-	picture = GFX_edict_type_popipa
+	picture = GFX_edict_type_bgbn_popipa
 	initial_progress = 0
 	progress_direction = monodirectional
 	complete_icon_frame = GFX_situation_outcome_frame_blue
@@ -67,7 +67,7 @@ situation_Reconstruction = {
 }
 
 situation_Explore = {
-	picture = GFX_edict_type_popipa
+	picture = GFX_edict_type_bgbn_popipa
 	initial_progress = 0
 	progress_direction = monodirectional
 	complete_icon_frame = GFX_situation_outcome_frame_blue

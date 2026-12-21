@@ -13,7 +13,7 @@ tr_kirakira_adopt = {	#采纳效果
 			}
 			species = {
 				change_species_characteristics = {
-					add_trait = trait_first_glowing
+					add_trait = trait_bgbn_first_glowing
 					add_traits_at_start_of_list = yes
 				}
 			}
@@ -22,7 +22,7 @@ tr_kirakira_adopt = {	#采纳效果
 					is_subspecies = root
 				}
 				change_species_characteristics = {
-					add_trait = trait_first_glowing
+					add_trait = trait_bgbn_first_glowing
 					add_traits_at_start_of_list = yes
 				}
 			}

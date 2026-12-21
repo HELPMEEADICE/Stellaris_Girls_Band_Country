@@ -1,10 +1,10 @@
-create_arale = {	#仲町阿拉蕾
+create_bgbn_arale = {	#仲町阿拉蕾
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_arale1
-		custom_description = PRESCRIPTED_ruler_name_arale1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_arale1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_arale1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -13,27 +13,27 @@ create_arale = {	#仲町阿拉蕾
 		randomize_traits = no
 		background_ethic = ethic_xenophile
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_mugendai
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_mugendai
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = arale_leader_mugendai_portrait
-			set_leader_flag = arale
-			set_leader_flag = mugendai
+			change_leader_portrait = arale_leader_bgbn_mugendai_portrait
+			set_leader_flag = bgbn_arale
+			set_leader_flag = bgbn_mugendai
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_vocal
-			save_global_event_target_as = arale
+			save_global_event_target_as = bgbn_arale
 		}
 	}
 }
-create_nonoka = { #宫永野乃花
+create_bgbn_nonoka = { #宫永野乃花
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_nonoka1
-		custom_description = PRESCRIPTED_ruler_name_nonoka1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_nonoka1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_nonoka1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -42,27 +42,27 @@ create_nonoka = { #宫永野乃花
 		randomize_traits = no
 		background_ethic = ethic_spiritualist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_mugendai
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_mugendai
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = nonoka_leader_mugendai_portrait
-			set_leader_flag = nonoka
-			set_leader_flag = mugendai
+			change_leader_portrait = nonoka_leader_bgbn_mugendai_portrait
+			set_leader_flag = bgbn_nonoka
+			set_leader_flag = bgbn_mugendai
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_guitarist
-			save_global_event_target_as = nonoka
+			save_global_event_target_as = bgbn_nonoka
 		}
 	}
 }
-create_ritsu = { #峰月律
+create_bgbn_ritsu = { #峰月律
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_ritsu1
-		custom_description = PRESCRIPTED_ruler_name_ritsu1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_ritsu1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_ritsu1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -71,27 +71,27 @@ create_ritsu = { #峰月律
 		randomize_traits = no
 		background_ethic = ethic_xenophile
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_mugendai
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_mugendai
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = ritsu_leader_mugendai_portrait
-			set_leader_flag = ritsu
-			set_leader_flag = mugendai
+			change_leader_portrait = ritsu_leader_bgbn_mugendai_portrait
+			set_leader_flag = bgbn_ritsu
+			set_leader_flag = bgbn_mugendai
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_guitarist
-			save_global_event_target_as = ritsu
+			save_global_event_target_as = bgbn_ritsu
 		}
 	}
 }
-create_miyako = { #藤都子
+create_bgbn_miyako = { #藤都子
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_miyako1
-		custom_description = PRESCRIPTED_ruler_name_miyako1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_miyako1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_miyako1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -100,27 +100,27 @@ create_miyako = { #藤都子
 		randomize_traits = no
 		background_ethic = ethic_materialist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_mugendai
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_mugendai
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = miyako_leader_mugendai_portrait
-			set_leader_flag = miyako
-			set_leader_flag = mugendai
+			change_leader_portrait = miyako_leader_bgbn_mugendai_portrait
+			set_leader_flag = bgbn_miyako
+			set_leader_flag = bgbn_mugendai
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_keyboardist
-			save_global_event_target_as = miyako
+			save_global_event_target_as = bgbn_miyako
 		}
 	}
 }
-create_yuno = { #千石由乃
+create_bgbn_yuno = { #千石由乃
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_yuno1
-		custom_description = PRESCRIPTED_ruler_name_yuno1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_yuno1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_yuno1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -129,59 +129,59 @@ create_yuno = { #千石由乃
 		randomize_traits = no
 		background_ethic = ethic_pacifist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_mugendai
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_mugendai
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = yuno_leader_mugendai_portrait
-			set_leader_flag = yuno
-			set_leader_flag = mugendai
+			change_leader_portrait = yuno_leader_bgbn_mugendai_portrait
+			set_leader_flag = bgbn_yuno
+			set_leader_flag = bgbn_mugendai
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_dj
-			save_global_event_target_as = yuno
+			save_global_event_target_as = bgbn_yuno
 		}
 	}
 }
 
-fix_mugendai = {
+fix_bgbn_mugendai = {
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = arale
+			has_leader_flag = bgbn_arale
 		}
-		change_leader_portrait = "arale_leader_mugendai_portrait"
+		change_leader_portrait = "arale_leader_bgbn_mugendai_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = nonoka
+			has_leader_flag = bgbn_nonoka
 		}
-		change_leader_portrait = "nonoka_leader_mugendai_portrait"
+		change_leader_portrait = "nonoka_leader_bgbn_mugendai_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = miyako
+			has_leader_flag = bgbn_miyako
 		}
-		change_leader_portrait = "miyako_leader_mugendai_portrait"
+		change_leader_portrait = "miyako_leader_bgbn_mugendai_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = ritsu
+			has_leader_flag = bgbn_ritsu
 		}
-		change_leader_portrait = "ritsu_leader_mugendai_portrait"
+		change_leader_portrait = "ritsu_leader_bgbn_mugendai_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = yuno
+			has_leader_flag = bgbn_yuno
 		}
-		change_leader_portrait = "yuno_leader_mugendai_portrait"
+		change_leader_portrait = "yuno_leader_bgbn_mugendai_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}

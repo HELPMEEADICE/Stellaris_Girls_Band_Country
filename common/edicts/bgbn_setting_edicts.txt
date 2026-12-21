@@ -2,7 +2,7 @@
 
 bgbn_open_setting = {
     length = 1
-    icon = "GFX_edict_type_popipa"
+    icon = "GFX_edict_type_bgbn_popipa"
     resources = {
         category = edicts
         cost = {
@@ -11,11 +11,11 @@ bgbn_open_setting = {
     }
     allow = {
         is_ai = no
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
     }
     potential = {
         is_ai = no
-        has_country_flag = poppinparty
+        has_country_flag = bgbn_poppinparty
     }
     ai_weight = {
         weight = 0

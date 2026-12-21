@@ -4,7 +4,7 @@
  tradition_kirakira: "闪耀"
  tradition_kirakira_desc: "诞生在新星的馈赠，启迪于柴薪的焰光，我们的文化中一直保有着对如光芒般闪耀的追求。如今，随着在星辰间的不断探索以及对自然真理的深入研究，我们似乎可以开始为尝试我们的每一个社会成员赋予一项前所未有的权利——定义和追寻崭新未及的闪耀。"
  tr_kirakira_adopt: "闪耀传统"
- tr_kirakira_adopt_tooltip: "所有属于你初始物种的人口将获得§Y$trait_first_glowing$§!特质\n萤光始熠特质：人口降级速度-150%，领袖寿命+100%\n获得科技§Y$tech_gene_tailoring$§!"
+ tr_kirakira_adopt_tooltip: "所有属于你初始物种的人口将获得§Y$trait_bgbn_first_glowing$§!特质\n萤光始熠特质：人口降级速度-150%，领袖寿命+100%\n获得科技§Y$tech_gene_tailoring$§!"
  tr_kirakira_socialized_upbringing: "社会公养"
  tr_kirakira_socialized_upbringing_delayed: "在古老的文明史上曾有无数歌颂爱情与亲情的传世佳篇，但自然而野性的两性生殖繁衍模式、以及围绕其组建产生的婚姻与血缘系统却正逐渐无法跟上我们的脚步，更加开始阻碍了我们绝大多数个体相当程度的发展。于是，我们将用共同的劳动生产与先进的生物技术来建成全面覆盖的社会公养机制，给予人在天赋和奋斗外的彻底平等，也将爱情，生育与养老的义务转化为了自由的权利。"
  tr_kirakira_post_scarcity_production_paradigm: "解放生产"

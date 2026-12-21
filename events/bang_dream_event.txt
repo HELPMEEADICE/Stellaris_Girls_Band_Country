@@ -1,360 +1,360 @@
-namespace = paspal
-namespace = roselia
-namespace = ras
-namespace = ag
-namespace = hhw
-namespace = monica
-namespace = mygo
-namespace = mujica
-namespace = mugendai
-namespace = millsage
-namespace = dumbrock
-namespace = yumenokessho
+namespace = bgbn_paspal
+namespace = bgbn_roselia
+namespace = bgbn_ras
+namespace = bgbn_ag
+namespace = bgbn_hhw
+namespace = bgbn_monica
+namespace = bgbn_mygo
+namespace = bgbn_mujica
+namespace = bgbn_mugendai
+namespace = bgbn_millsage
+namespace = bgbn_dumbrock
+namespace = bgbn_yumenokessho
 namespace = bgbn_leader_fix
 
 #领袖事件
 country_event = {
-	id = paspal.0
+	id = bgbn_paspal.0
 	is_triggered_only = yes
-	picture = GFX_evt_paspal_1
-	title = paspal.0.t
-	desc = paspal.0.d
+	picture = GFX_evt_bgbn_paspal_1
+	title = bgbn_paspal.0.t
+	desc = bgbn_paspal.0.d
 
 	immediate = {
 		play_sound = { sound = kyu_mai_flower location = capital_scope }
 	}
 		
 	option = {
-		name = paspal.0.a
-		set_country_flag = have_paspal
-		create_aya = yes
-		create_cst = yes
-		create_eve = yes
-		create_hina = yes
-		create_maya = yes
-		custom_tooltip = C_PASPAL
+		name = bgbn_paspal.0.a
+		set_country_flag = have_bgbn_paspal
+		create_bgbn_aya = yes
+		create_bgbn_cst = yes
+		create_bgbn_eve = yes
+		create_bgbn_hina = yes
+		create_bgbn_maya = yes
+		custom_tooltip = C_bgbn_PASPAL
 	}
 }
 
 country_event = {
-	id = roselia.0
+	id = bgbn_roselia.0
 	is_triggered_only = yes
-	picture = GFX_evt_roselia_1
-	title = roselia.0.t
-	desc = roselia.0.d
+	picture = GFX_evt_bgbn_roselia_1
+	title = bgbn_roselia.0.t
+	desc = bgbn_roselia.0.d
 
 	immediate = {
 		play_sound = { sound = sage_der_rosen location = capital_scope }
 	}
 		
 	option = {
-		name = roselia.0.a
-		set_country_flag = have_roselia
-		create_ykn = yes
-		create_lisa = yes
-		create_sayo = yes
-		create_rinko = yes
-		create_ako = yes
-		custom_tooltip = C_ROSELIA
+		name = bgbn_roselia.0.a
+		set_country_flag = have_bgbn_roselia
+		create_bgbn_ykn = yes
+		create_bgbn_lisa = yes
+		create_bgbn_sayo = yes
+		create_bgbn_rinko = yes
+		create_bgbn_ako = yes
+		custom_tooltip = C_bgbn_ROSELIA
 	}
 }
 
 country_event = {
-	id = ras.0
+	id = bgbn_ras.0
 	is_triggered_only = yes
-	picture = GFX_evt_ras_1
-	title = ras.0.t
-	desc = ras.0.d
+	picture = GFX_evt_bgbn_ras_1
+	title = bgbn_ras.0.t
+	desc = bgbn_ras.0.d
 
 	immediate = {
 		play_sound = { sound = hell_or_hell location = capital_scope }
 	}
 		
 	option = {
-		name = ras.0.a
-		set_country_flag = have_ras
-		create_chuchu = yes
-		create_lock = yes
-		create_layer = yes
-		create_masking = yes
-		create_pareo = yes
-		custom_tooltip = C_RAS
+		name = bgbn_ras.0.a
+		set_country_flag = have_bgbn_ras
+		create_bgbn_chuchu = yes
+		create_bgbn_lock = yes
+		create_bgbn_layer = yes
+		create_bgbn_masking = yes
+		create_bgbn_pareo = yes
+		custom_tooltip = C_bgbn_RAS
 	}
 }
 
 country_event = {
-	id = ag.0
+	id = bgbn_ag.0
 	is_triggered_only = yes
-	picture = GFX_evt_ag_1
-	title = ag.0.t
-	desc = ag.0.d
+	picture = GFX_evt_bgbn_ag_1
+	title = bgbn_ag.0.t
+	desc = bgbn_ag.0.d
 
 	immediate = {
 		play_sound = { sound = yolo location = capital_scope }
 	}
 		
 	option = {
-		name = ag.0.a
-		set_country_flag = have_ag
-		create_ran = yes
-		create_moca = yes
-		create_tsugu = yes
-		create_hmr = yes
-		create_tme = yes
-		custom_tooltip = C_AG
+		name = bgbn_ag.0.a
+		set_country_flag = have_bgbn_ag
+		create_bgbn_ran = yes
+		create_bgbn_moca = yes
+		create_bgbn_tsugu = yes
+		create_bgbn_hmr = yes
+		create_bgbn_tme = yes
+		custom_tooltip = C_bgbn_AG
 	}
 }
 
 country_event = {
-	id = hhw.1
+	id = bgbn_hhw.1
 	is_triggered_only = yes
-	picture = GFX_evt_hhw_1
-	title = hhw.1.t
-	desc = hhw.1.d
+	picture = GFX_evt_bgbn_hhw_1
+	title = bgbn_hhw.1.t
+	desc = bgbn_hhw.1.d
 
 	immediate = {
 		play_sound = { sound = happy_happier_happiest location = capital_scope }
 	}
 		
 	option = {
-		name = hhw.1.a
-		set_country_flag = have_hhw
-		create_kkr = yes
-		create_hgm = yes
-		create_msk = yes
-		create_kaoru = yes
-		create_kanon = yes
-		custom_tooltip = C_hhw
+		name = bgbn_hhw.1.a
+		set_country_flag = have_bgbn_hhw
+		create_bgbn_kkr = yes
+		create_bgbn_hgm = yes
+		create_bgbn_msk = yes
+		create_bgbn_kaoru = yes
+		create_bgbn_kanon = yes
+		custom_tooltip = C_bgbn_hhw
 	}
 }
 
 country_event = {
-	id = monica.1
+	id = bgbn_monica.1
 	is_triggered_only = yes
-	picture = GFX_evt_monica_1
-	title = monica.1.t
-	desc = monica.1.d
+	picture = GFX_evt_bgbn_monica_1
+	title = bgbn_monica.1.t
+	desc = bgbn_monica.1.d
 
 	immediate = {
 		play_sound = { sound = chakai_no_wingbeat location = capital_scope }
 	}
 		
 	option = {
-		name = monica.1.a
-		set_country_flag = have_monica
-		create_mashiro = yes
-		create_rui = yes
-		create_tsukushi = yes
-		create_nanami = yes
-		create_toko = yes
-		custom_tooltip = C_monica
+		name = bgbn_monica.1.a
+		set_country_flag = have_bgbn_monica
+		create_bgbn_mashiro = yes
+		create_bgbn_rui = yes
+		create_bgbn_tsukushi = yes
+		create_bgbn_nanami = yes
+		create_bgbn_toko = yes
+		custom_tooltip = C_bgbn_monica
 	}
 }
 
 country_event = {
-	id = mygo.1
+	id = bgbn_mygo.1
 	is_triggered_only = yes
-	picture = GFX_evt_mygo_1
-	title = mygo.1.t
-	desc = mygo.1.d
+	picture = GFX_evt_bgbn_mygo_1
+	title = bgbn_mygo.1.t
+	desc = bgbn_mygo.1.d
 
 	immediate = {
 		play_sound = { sound = hitoshizuku location = capital_scope }
 	}
 		
 	option = {
-		name = mygo.1.a
-		set_country_flag = have_mygo
-		create_tomori = yes
-		create_anon = yes
-		create_rana = yes
-		create_soyo = yes
-		create_taki = yes
-		custom_tooltip = C_mygo
+		name = bgbn_mygo.1.a
+		set_country_flag = have_bgbn_mygo
+		create_bgbn_tomori = yes
+		create_bgbn_anon = yes
+		create_bgbn_rana = yes
+		create_bgbn_soyo = yes
+		create_bgbn_taki = yes
+		custom_tooltip = C_bgbn_mygo
 	}
 }
 
 country_event = {
-	id = mujica.1
+	id = bgbn_mujica.1
 	is_triggered_only = yes
-	picture = GFX_evt_mujica_1
-	title = mujica.1.t
-	desc = mujica.1.d
+	picture = GFX_evt_bgbn_mujica_1
+	title = bgbn_mujica.1.t
+	desc = bgbn_mujica.1.d
 
 	immediate = {
 		play_sound = { sound = ave_mujica location = capital_scope }
 	}
 		
 	option = {
-		name = mujica.1.a
-		set_country_flag = have_mujica
-		create_sakiko = yes
-		create_mutsumi = yes
-		create_uika= yes
-		create_umiri = yes
-		create_nyamu = yes
-		custom_tooltip = C_mujica
+		name = bgbn_mujica.1.a
+		set_country_flag = have_bgbn_mujica
+		create_bgbn_sakiko = yes
+		create_bgbn_mutsumi = yes
+		create_bgbn_uika= yes
+		create_bgbn_umiri = yes
+		create_bgbn_nyamu = yes
+		custom_tooltip = C_bgbn_mujica
 	}
 }
 
 country_event = {
-	id = mugendai.1
+	id = bgbn_mugendai.1
 	is_triggered_only = yes
-	picture = GFX_evt_mugendai_1
-	title = mugendai.1.t
-	desc = mugendai.1.d
+	picture = GFX_evt_bgbn_mugendai_1
+	title = bgbn_mugendai.1.t
+	desc = bgbn_mugendai.1.d
 
 	immediate = {
 		play_sound = { sound = dream_fantasy_world location = capital_scope }
 	}
 		
 	option = {
-		name = mugendai.1.a
-		set_country_flag = have_mugendai
-		create_arale = yes
-		create_nonoka = yes
-		create_ritsu = yes
-		create_miyako = yes
-		create_yuno = yes
-		custom_tooltip = C_mugendai
+		name = bgbn_mugendai.1.a
+		set_country_flag = have_bgbn_mugendai
+		create_bgbn_arale = yes
+		create_bgbn_nonoka = yes
+		create_bgbn_ritsu = yes
+		create_bgbn_miyako = yes
+		create_bgbn_yuno = yes
+		custom_tooltip = C_bgbn_mugendai
 	}
 }
 
-#millsage（骨架：音效与配图待补，补好后在 immediate 里加 play_sound、picture 换成 GFX_evt_millsage_1）
+#millsage（骨架：音效与配图待补，补好后在 immediate 里加 play_sound、picture 换成 GFX_evt_bgbn_millsage_1）
 country_event = {
-	id = millsage.0
+	id = bgbn_millsage.0
 	is_triggered_only = yes
-	picture = GFX_evt_millsage_1
-	title = millsage.0.t
-	desc = millsage.0.d
+	picture = GFX_evt_bgbn_millsage_1
+	title = bgbn_millsage.0.t
+	desc = bgbn_millsage.0.d
 
 	immediate = {
 		#play_sound = { sound = <millsage 音效> location = capital_scope }
 	}
 
 	option = {
-		name = millsage.0.a
-		set_country_flag = have_millsage
-		create_hotaru = yes
-		create_natsume = yes
-		create_nagi = yes
-		create_mahoro = yes
-		create_houka = yes
-		custom_tooltip = C_MILLSAGE
+		name = bgbn_millsage.0.a
+		set_country_flag = have_bgbn_millsage
+		create_bgbn_hotaru = yes
+		create_bgbn_natsume = yes
+		create_bgbn_nagi = yes
+		create_bgbn_mahoro = yes
+		create_bgbn_houka = yes
+		custom_tooltip = C_bgbn_MILLSAGE
 	}
 }
 
 
 #dumbrock（骨架：音效与配图待补，补好后在 immediate 加 play_sound）
 country_event = {
-	id = dumbrock.0
+	id = bgbn_dumbrock.0
 	is_triggered_only = yes
-	picture = GFX_evt_dumbrock_1
-	title = dumbrock.0.t
-	desc = dumbrock.0.d
+	picture = GFX_evt_bgbn_dumbrock_1
+	title = bgbn_dumbrock.0.t
+	desc = bgbn_dumbrock.0.d
 
 	immediate = {
 		#play_sound = { sound = <dumbrock 音效> location = capital_scope }
 	}
 
 	option = {
-		name = dumbrock.0.a
-		set_country_flag = have_dumbrock
-		create_raika = yes
-		create_miku = yes
-		create_chieri = yes
-		create_yomogi = yes
-		create_shizuku = yes
-		custom_tooltip = C_DUMBROCK
+		name = bgbn_dumbrock.0.a
+		set_country_flag = have_bgbn_dumbrock
+		create_bgbn_raika = yes
+		create_bgbn_miku = yes
+		create_bgbn_chieri = yes
+		create_bgbn_yomogi = yes
+		create_bgbn_shizuku = yes
+		custom_tooltip = C_bgbn_DUMBROCK
 	}
 }
-#yumenokessho.0（ROSE）——单人招募，骨架：配图待补
+#bgbn_yumenokessho.0（ROSE）——单人招募，骨架：配图待补
 country_event = {
-	id = yumenokessho.0
+	id = bgbn_yumenokessho.0
 	is_triggered_only = yes
-	picture = GFX_evt_yumenokessho_1
-	title = yumenokessho.0.t
-	desc = yumenokessho.0.d
+	picture = GFX_evt_bgbn_yumenokessho_1
+	title = bgbn_yumenokessho.0.t
+	desc = bgbn_yumenokessho.0.d
 
 	immediate = {
 	}
 
 	option = {
-		name = yumenokessho.0.a
-		create_rose = yes
-		custom_tooltip = C_ROSE
+		name = bgbn_yumenokessho.0.a
+		create_bgbn_rose = yes
+		custom_tooltip = C_bgbn_ROSE
 	}
 }
 
-#yumenokessho.1（PASTEL）——单人招募，骨架：配图待补
+#bgbn_yumenokessho.1（PASTEL）——单人招募，骨架：配图待补
 country_event = {
-	id = yumenokessho.1
+	id = bgbn_yumenokessho.1
 	is_triggered_only = yes
-	picture = GFX_evt_yumenokessho_1
-	title = yumenokessho.1.t
-	desc = yumenokessho.1.d
+	picture = GFX_evt_bgbn_yumenokessho_1
+	title = bgbn_yumenokessho.1.t
+	desc = bgbn_yumenokessho.1.d
 
 	immediate = {
 	}
 
 	option = {
-		name = yumenokessho.1.a
-		create_pastel = yes
-		custom_tooltip = C_PASTEL
+		name = bgbn_yumenokessho.1.a
+		create_bgbn_pastel = yes
+		custom_tooltip = C_bgbn_PASTEL
 	}
 }
 
-#yumenokessho.2（HALO）——单人招募，骨架：配图待补
+#bgbn_yumenokessho.2（HALO）——单人招募，骨架：配图待补
 country_event = {
-	id = yumenokessho.2
+	id = bgbn_yumenokessho.2
 	is_triggered_only = yes
-	picture = GFX_evt_yumenokessho_1
-	title = yumenokessho.2.t
-	desc = yumenokessho.2.d
+	picture = GFX_evt_bgbn_yumenokessho_1
+	title = bgbn_yumenokessho.2.t
+	desc = bgbn_yumenokessho.2.d
 
 	immediate = {
 	}
 
 	option = {
-		name = yumenokessho.2.a
-		create_halo = yes
-		custom_tooltip = C_HALO
+		name = bgbn_yumenokessho.2.a
+		create_bgbn_halo = yes
+		custom_tooltip = C_bgbn_HALO
 	}
 }
 
-#yumenokessho.3（AVER）——单人招募，骨架：配图待补
+#bgbn_yumenokessho.3（AVER）——单人招募，骨架：配图待补
 country_event = {
-	id = yumenokessho.3
+	id = bgbn_yumenokessho.3
 	is_triggered_only = yes
-	picture = GFX_evt_yumenokessho_1
-	title = yumenokessho.3.t
-	desc = yumenokessho.3.d
+	picture = GFX_evt_bgbn_yumenokessho_1
+	title = bgbn_yumenokessho.3.t
+	desc = bgbn_yumenokessho.3.d
 
 	immediate = {
 	}
 
 	option = {
-		name = yumenokessho.3.a
-		create_aver = yes
-		custom_tooltip = C_AVER
+		name = bgbn_yumenokessho.3.a
+		create_bgbn_aver = yes
+		custom_tooltip = C_bgbn_AVER
 	}
 }
 
-#yumenokessho.4（MEW）——单人招募，骨架：配图待补
+#bgbn_yumenokessho.4（MEW）——单人招募，骨架：配图待补
 country_event = {
-	id = yumenokessho.4
+	id = bgbn_yumenokessho.4
 	is_triggered_only = yes
-	picture = GFX_evt_yumenokessho_1
-	title = yumenokessho.4.t
-	desc = yumenokessho.4.d
+	picture = GFX_evt_bgbn_yumenokessho_1
+	title = bgbn_yumenokessho.4.t
+	desc = bgbn_yumenokessho.4.d
 
 	immediate = {
 	}
 
 	option = {
-		name = yumenokessho.4.a
-		create_mew = yes
-		custom_tooltip = C_MEW
+		name = bgbn_yumenokessho.4.a
+		create_bgbn_mew = yes
+		custom_tooltip = C_bgbn_MEW
 	}
 }
 #修复事件
@@ -367,405 +367,405 @@ country_event = {
 		every_owned_leader = {
 			if = {
 				limit = { 
-					has_leader_flag = ruler_ksm
+					has_leader_flag = ruler_bgbn_ksm
 				}
-				change_leader_portrait = ksm_leader_popipa_portrait
+				change_leader_portrait = ksm_leader_bgbn_popipa_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = arisa
+					has_leader_flag = bgbn_arisa
 				}
-				change_leader_portrait = arisa_leader_popipa_portrait
+				change_leader_portrait = arisa_leader_bgbn_popipa_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = saaya
+					has_leader_flag = bgbn_saaya
 				}
-				change_leader_portrait = saaya_leader_popipa_portrait
+				change_leader_portrait = saaya_leader_bgbn_popipa_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = tae
+					has_leader_flag = bgbn_tae
 				}
-				change_leader_portrait = tae_leader_popipa_portrait
+				change_leader_portrait = tae_leader_bgbn_popipa_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = rimi
+					has_leader_flag = bgbn_rimi
 				}
-				change_leader_portrait = rimi_leader_popipa_portrait
+				change_leader_portrait = rimi_leader_bgbn_popipa_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = asuka
+					has_leader_flag = bgbn_asuka
 				}
-				change_leader_portrait = asuka_leader_popipa_portrait
+				change_leader_portrait = asuka_leader_bgbn_popipa_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = popy
+					has_leader_flag = bgbn_popy
 				}
-				change_leader_portrait = popy_leader_popipa_portrait
+				change_leader_portrait = popy_leader_bgbn_popipa_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = ran
+					has_leader_flag = bgbn_ran
 				}
-				change_leader_portrait = ran_leader_ag_portrait
+				change_leader_portrait = ran_leader_bgbn_ag_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = moca
+					has_leader_flag = bgbn_moca
 				}
-				change_leader_portrait = moca_leader_ag_portrait
+				change_leader_portrait = moca_leader_bgbn_ag_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = tsugu
+					has_leader_flag = bgbn_tsugu
 				}
-				change_leader_portrait = tsugu_leader_ag_portrait
+				change_leader_portrait = tsugu_leader_bgbn_ag_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = tme
+					has_leader_flag = bgbn_tme
 				}
-				change_leader_portrait = tme_leader_ag_portrait
+				change_leader_portrait = tme_leader_bgbn_ag_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = hmr
+					has_leader_flag = bgbn_hmr
 				}
-				change_leader_portrait = hmr_leader_ag_portrait
+				change_leader_portrait = hmr_leader_bgbn_ag_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = aya
+					has_leader_flag = bgbn_aya
 				}
-				change_leader_portrait = aya_leader_paspal_portrait
+				change_leader_portrait = aya_leader_bgbn_paspal_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = cst
+					has_leader_flag = bgbn_cst
 				}
-				change_leader_portrait = cst_leader_paspal_portrait
+				change_leader_portrait = cst_leader_bgbn_paspal_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = eve
+					has_leader_flag = bgbn_eve
 				}
-				change_leader_portrait = eve_leader_paspal_portrait
+				change_leader_portrait = eve_leader_bgbn_paspal_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = hina
+					has_leader_flag = bgbn_hina
 				}
-				change_leader_portrait = hina_leader_paspal_portrait
+				change_leader_portrait = hina_leader_bgbn_paspal_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = maya
+					has_leader_flag = bgbn_maya
 				}
-				change_leader_portrait = maya_leader_paspal_portrait
+				change_leader_portrait = maya_leader_bgbn_paspal_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = ykn
+					has_leader_flag = bgbn_ykn
 				}
-				change_leader_portrait = ykn_leader_roselia_portrait
+				change_leader_portrait = ykn_leader_bgbn_roselia_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = sayo
+					has_leader_flag = bgbn_sayo
 				}
-				change_leader_portrait = sayo_leader_roselia_portrait
+				change_leader_portrait = sayo_leader_bgbn_roselia_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = rinko
+					has_leader_flag = bgbn_rinko
 				}
-				change_leader_portrait = rinko_leader_roselia_portrait
+				change_leader_portrait = rinko_leader_bgbn_roselia_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = lisa
+					has_leader_flag = bgbn_lisa
 				}
-				change_leader_portrait = lisa_leader_roselia_portrait
+				change_leader_portrait = lisa_leader_bgbn_roselia_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = ako
+					has_leader_flag = bgbn_ako
 				}
-				change_leader_portrait = ako_leader_roselia_portrait
+				change_leader_portrait = ako_leader_bgbn_roselia_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = kkr
+					has_leader_flag = bgbn_kkr
 				}
-				change_leader_portrait = kkr_leader_hhw_portrait
+				change_leader_portrait = kkr_leader_bgbn_hhw_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = hgm
+					has_leader_flag = bgbn_hgm
 				}
-				change_leader_portrait = hgm_leader_hhw_portrait
+				change_leader_portrait = hgm_leader_bgbn_hhw_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = msk
+					has_leader_flag = bgbn_msk
 				}
-				change_leader_portrait = msk_leader_hhw_portrait
+				change_leader_portrait = msk_leader_bgbn_hhw_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = kaoru
+					has_leader_flag = bgbn_kaoru
 				}
-				change_leader_portrait = kaoru_leader_hhw_portrait
+				change_leader_portrait = kaoru_leader_bgbn_hhw_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = kanon
+					has_leader_flag = bgbn_kanon
 				}
-				change_leader_portrait = kanon_leader_hhw_portrait
+				change_leader_portrait = kanon_leader_bgbn_hhw_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = mashiro
+					has_leader_flag = bgbn_mashiro
 				}
-				change_leader_portrait = mashiro_leader_monica_portrait
+				change_leader_portrait = mashiro_leader_bgbn_monica_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = rui
+					has_leader_flag = bgbn_rui
 				}
-				change_leader_portrait = rui_leader_monica_portrait
+				change_leader_portrait = rui_leader_bgbn_monica_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = tsukushi
+					has_leader_flag = bgbn_tsukushi
 				}
-				change_leader_portrait = tsukushi_leader_monica_portrait
+				change_leader_portrait = tsukushi_leader_bgbn_monica_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = nanami
+					has_leader_flag = bgbn_nanami
 				}
-				change_leader_portrait = nanami_leader_monica_portrait
+				change_leader_portrait = nanami_leader_bgbn_monica_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = toko
+					has_leader_flag = bgbn_toko
 				}
-				change_leader_portrait = toko_leader_monica_portrait
+				change_leader_portrait = toko_leader_bgbn_monica_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = chuchu
+					has_leader_flag = bgbn_chuchu
 				}
-				change_leader_portrait = chuchu_leader_ras_portrait
+				change_leader_portrait = chuchu_leader_bgbn_ras_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = lock
+					has_leader_flag = bgbn_lock
 				}
-				change_leader_portrait = lock_leader_ras_portrait
+				change_leader_portrait = lock_leader_bgbn_ras_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = layer
+					has_leader_flag = bgbn_layer
 				}
-				change_leader_portrait = layer_leader_ras_portrait
+				change_leader_portrait = layer_leader_bgbn_ras_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = masking
+					has_leader_flag = bgbn_masking
 				}
-				change_leader_portrait = masking_leader_ras_portrait
+				change_leader_portrait = masking_leader_bgbn_ras_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = pareo
+					has_leader_flag = bgbn_pareo
 				}
-				change_leader_portrait = pareo_leader_ras_portrait
+				change_leader_portrait = pareo_leader_bgbn_ras_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = tomori
+					has_leader_flag = bgbn_tomori
 				}
-				change_leader_portrait = tomori_leader_mygo_portrait
+				change_leader_portrait = tomori_leader_bgbn_mygo_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = anon
+					has_leader_flag = bgbn_anon
 				}
-				change_leader_portrait = anon_leader_mygo_portrait
+				change_leader_portrait = anon_leader_bgbn_mygo_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = rana
+					has_leader_flag = bgbn_rana
 				}
-				change_leader_portrait = rana_leader_mygo_portrait
+				change_leader_portrait = rana_leader_bgbn_mygo_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = soyo
+					has_leader_flag = bgbn_soyo
 				}
-				change_leader_portrait = soyo_leader_mygo_portrait
+				change_leader_portrait = soyo_leader_bgbn_mygo_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = taki
+					has_leader_flag = bgbn_taki
 				}
-				change_leader_portrait = taki_leader_mygo_portrait
+				change_leader_portrait = taki_leader_bgbn_mygo_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = sakiko
+					has_leader_flag = bgbn_sakiko
 				}
-				change_leader_portrait = sakiko_leader_mujica_portrait
+				change_leader_portrait = sakiko_leader_bgbn_mujica_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = mutsumi
+					has_leader_flag = bgbn_mutsumi
 				}
-				change_leader_portrait = mutsumi_leader_mujica_portrait
+				change_leader_portrait = mutsumi_leader_bgbn_mujica_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = uika
+					has_leader_flag = bgbn_uika
 				}
-				change_leader_portrait = uika_leader_mujica_portrait
+				change_leader_portrait = uika_leader_bgbn_mujica_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = umiri
+					has_leader_flag = bgbn_umiri
 				}
-				change_leader_portrait = umiri_leader_mujica_portrait
+				change_leader_portrait = umiri_leader_bgbn_mujica_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = nyamu
+					has_leader_flag = bgbn_nyamu
 				}
-				change_leader_portrait = nyamu_leader_mujica_portrait
+				change_leader_portrait = nyamu_leader_bgbn_mujica_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = arale
+					has_leader_flag = bgbn_arale
 				}
-				change_leader_portrait = arale_leader_mugendai_portrait
+				change_leader_portrait = arale_leader_bgbn_mugendai_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = nonoka
+					has_leader_flag = bgbn_nonoka
 				}
-				change_leader_portrait = nonoka_leader_mugendai_portrait
+				change_leader_portrait = nonoka_leader_bgbn_mugendai_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = ritsu
+					has_leader_flag = bgbn_ritsu
 				}
-				change_leader_portrait = ritsu_leader_mugendai_portrait
+				change_leader_portrait = ritsu_leader_bgbn_mugendai_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = miyako
+					has_leader_flag = bgbn_miyako
 				}
-				change_leader_portrait = miyako_leader_mugendai_portrait
+				change_leader_portrait = miyako_leader_bgbn_mugendai_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = yuno
+					has_leader_flag = bgbn_yuno
 				}
-				change_leader_portrait = yuno_leader_mugendai_portrait
+				change_leader_portrait = yuno_leader_bgbn_mugendai_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = hotaru
+					has_leader_flag = bgbn_hotaru
 				}
-				change_leader_portrait = hotaru_leader_millsage_portrait
+				change_leader_portrait = hotaru_leader_bgbn_millsage_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = natsume
+					has_leader_flag = bgbn_natsume
 				}
-				change_leader_portrait = natsume_leader_millsage_portrait
+				change_leader_portrait = natsume_leader_bgbn_millsage_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = nagi
+					has_leader_flag = bgbn_nagi
 				}
-				change_leader_portrait = nagi_leader_millsage_portrait
+				change_leader_portrait = nagi_leader_bgbn_millsage_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = mahoro
+					has_leader_flag = bgbn_mahoro
 				}
-				change_leader_portrait = mahoro_leader_millsage_portrait
+				change_leader_portrait = mahoro_leader_bgbn_millsage_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = houka
+					has_leader_flag = bgbn_houka
 				}
-				change_leader_portrait = houka_leader_millsage_portrait
+				change_leader_portrait = houka_leader_bgbn_millsage_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = raika
+					has_leader_flag = bgbn_raika
 				}
-				change_leader_portrait = raika_leader_dumbrock_portrait
+				change_leader_portrait = raika_leader_bgbn_dumbrock_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = miku
+					has_leader_flag = bgbn_miku
 				}
-				change_leader_portrait = miku_leader_dumbrock_portrait
+				change_leader_portrait = miku_leader_bgbn_dumbrock_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = chieri
+					has_leader_flag = bgbn_chieri
 				}
-				change_leader_portrait = chieri_leader_dumbrock_portrait
+				change_leader_portrait = chieri_leader_bgbn_dumbrock_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = yomogi
+					has_leader_flag = bgbn_yomogi
 				}
-				change_leader_portrait = yomogi_leader_dumbrock_portrait
+				change_leader_portrait = yomogi_leader_bgbn_dumbrock_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = shizuku
+					has_leader_flag = bgbn_shizuku
 				}
-				change_leader_portrait = shizuku_leader_dumbrock_portrait
+				change_leader_portrait = shizuku_leader_bgbn_dumbrock_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = rose
+					has_leader_flag = bgbn_rose
 				}
-				change_leader_portrait = rose_leader_yumenokessho_portrait
+				change_leader_portrait = rose_leader_bgbn_yumenokessho_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = pastel
+					has_leader_flag = bgbn_pastel
 				}
-				change_leader_portrait = pastel_leader_yumenokessho_portrait
+				change_leader_portrait = pastel_leader_bgbn_yumenokessho_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = halo
+					has_leader_flag = bgbn_halo
 				}
-				change_leader_portrait = halo_leader_yumenokessho_portrait
+				change_leader_portrait = halo_leader_bgbn_yumenokessho_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = aver
+					has_leader_flag = bgbn_aver
 				}
-				change_leader_portrait = aver_leader_yumenokessho_portrait
+				change_leader_portrait = aver_leader_bgbn_yumenokessho_portrait
 			}
 			if = {
 				limit = { 
-					has_leader_flag = mew
+					has_leader_flag = bgbn_mew
 				}
-				change_leader_portrait = mew_leader_yumenokessho_portrait
+				change_leader_portrait = mew_leader_bgbn_yumenokessho_portrait
 			}
 		}
 	}

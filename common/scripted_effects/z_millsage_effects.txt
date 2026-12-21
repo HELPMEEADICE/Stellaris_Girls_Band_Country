@@ -1,10 +1,10 @@
-create_hotaru = { #汐见萤
+create_bgbn_hotaru = { #汐见萤
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_hotaru1
-		custom_description = PRESCRIPTED_ruler_name_hotaru1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_hotaru1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_hotaru1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -13,27 +13,27 @@ create_hotaru = { #汐见萤
 		randomize_traits = no
 		background_ethic = ethic_spiritualist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_millsage
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_millsage
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = hotaru_leader_millsage_portrait
-			set_leader_flag = hotaru
-			set_leader_flag = millsage
+			change_leader_portrait = hotaru_leader_bgbn_millsage_portrait
+			set_leader_flag = bgbn_hotaru
+			set_leader_flag = bgbn_millsage
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_vocal
-			save_global_event_target_as = hotaru #方便在事件中锁定领袖
+			save_global_event_target_as = bgbn_hotaru #方便在事件中锁定领袖
 		}
 	}
 }
-create_natsume = { #伊泽枣
+create_bgbn_natsume = { #伊泽枣
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_natsume1
-		custom_description = PRESCRIPTED_ruler_name_natsume1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_natsume1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_natsume1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -42,27 +42,27 @@ create_natsume = { #伊泽枣
 		randomize_traits = no
 		background_ethic = ethic_authoritarian
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_millsage
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_millsage
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = natsume_leader_millsage_portrait
-			set_leader_flag = natsume
-			set_leader_flag = millsage
+			change_leader_portrait = natsume_leader_bgbn_millsage_portrait
+			set_leader_flag = bgbn_natsume
+			set_leader_flag = bgbn_millsage
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_guitarist
-			save_global_event_target_as = natsume
+			save_global_event_target_as = bgbn_natsume
 		}
 	}
 }
-create_nagi = { #琴平凪
+create_bgbn_nagi = { #琴平凪
 	create_leader = {
 		species = event_target:bangdream_species
 		class = scientist
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_nagi1
-		custom_description = PRESCRIPTED_ruler_name_nagi1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_nagi1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_nagi1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -71,27 +71,27 @@ create_nagi = { #琴平凪
 		randomize_traits = no
 		background_ethic = ethic_pacifist
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_millsage
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_millsage
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = nagi_leader_millsage_portrait
-			set_leader_flag = nagi
-			set_leader_flag = millsage
+			change_leader_portrait = nagi_leader_bgbn_millsage_portrait
+			set_leader_flag = bgbn_nagi
+			set_leader_flag = bgbn_millsage
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_guitarist
-			save_global_event_target_as = nagi
+			save_global_event_target_as = bgbn_nagi
 		}
 	}
 }
-create_mahoro = { #滨崎茉幌
+create_bgbn_mahoro = { #滨崎茉幌
 	create_leader = {
 		species = event_target:bangdream_species
 		class = official
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_mahoro1
-		custom_description = PRESCRIPTED_ruler_name_mahoro1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_mahoro1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_mahoro1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -100,27 +100,27 @@ create_mahoro = { #滨崎茉幌
 		randomize_traits = no
 		background_ethic = ethic_egalitarian
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_millsage
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_millsage
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = mahoro_leader_millsage_portrait
-			set_leader_flag = mahoro
-			set_leader_flag = millsage
+			change_leader_portrait = mahoro_leader_bgbn_millsage_portrait
+			set_leader_flag = bgbn_mahoro
+			set_leader_flag = bgbn_millsage
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_bassist
-			save_global_event_target_as = mahoro
+			save_global_event_target_as = bgbn_mahoro
 		}
 	}
 }
-create_houka = { #和泉朋花
+create_bgbn_houka = { #和泉朋花
 	create_leader = {
 		species = event_target:bangdream_species
 		class = commander
 		skip_background_generation = no
-		name = PRESCRIPTED_ruler_name_houka1
-		custom_description = PRESCRIPTED_ruler_name_houka1_desc
+		name = PRESCRIPTED_ruler_name_bgbn_houka1
+		custom_description = PRESCRIPTED_ruler_name_bgbn_houka1_desc
 		immortal = yes
 		set_age = 18
 		hide_age = yes
@@ -129,59 +129,59 @@ create_houka = { #和泉朋花
 		randomize_traits = no
 		background_ethic = ethic_xenophile
 		traits = {
-			trait = leader_trait_star_beat
-			trait = trait_millsage
+			trait = leader_trait_bgbn_star_beat
+			trait = trait_bgbn_millsage
 		}
 		event_leader = yes
 		effect = {
-			change_leader_portrait = houka_leader_millsage_portrait
-			set_leader_flag = houka
-			set_leader_flag = millsage
+			change_leader_portrait = houka_leader_bgbn_millsage_portrait
+			set_leader_flag = bgbn_houka
+			set_leader_flag = bgbn_millsage
 			set_leader_flag = legendary_leader
 			change_background_job = bgbn_drummer
-			save_global_event_target_as = houka
+			save_global_event_target_as = bgbn_houka
 		}
 	}
 }
 
-fix_millsage = {
+fix_bgbn_millsage = {
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = hotaru
+			has_leader_flag = bgbn_hotaru
 		}
-		change_leader_portrait = "hotaru_leader_millsage_portrait"
+		change_leader_portrait = "hotaru_leader_bgbn_millsage_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = natsume
+			has_leader_flag = bgbn_natsume
 		}
-		change_leader_portrait = "natsume_leader_millsage_portrait"
+		change_leader_portrait = "natsume_leader_bgbn_millsage_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = mahoro
+			has_leader_flag = bgbn_mahoro
 		}
-		change_leader_portrait = "mahoro_leader_millsage_portrait"
+		change_leader_portrait = "mahoro_leader_bgbn_millsage_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = nagi
+			has_leader_flag = bgbn_nagi
 		}
-		change_leader_portrait = "nagi_leader_millsage_portrait"
+		change_leader_portrait = "nagi_leader_bgbn_millsage_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
 	every_owned_leader = {
 		limit = {
-			has_leader_flag = houka
+			has_leader_flag = bgbn_houka
 		}
-		change_leader_portrait = "houka_leader_millsage_portrait"
+		change_leader_portrait = "houka_leader_bgbn_millsage_portrait"
 		set_age = 18
 		remove_all_negative_traits = yes
 	}
