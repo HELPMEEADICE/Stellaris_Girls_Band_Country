@@ -1,0 +1,2510 @@
+﻿# 科技链总表（固定文件）：按 物理 → 社会学 → 工程学 分区，共 174 个科技
+
+# ==================== 一、物理（60 项） ====================
+tech_bgbn_quantitative_empathy_hypothesis = {
+	area = physics
+	icon = tech_bgbn_quantitative_empathy_hypothesis
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { particles }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_unity_produces_mult = 0.02	# 凝聚力产出 +2%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_photonic_beat_measurement = {
+	area = physics
+	icon = tech_bgbn_photonic_beat_measurement
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { particles }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_physics_tech_research_speed = 0.03	# 物理学研究速度 +3%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_acoustic_energy_conversion_principle = {
+	area = physics
+	icon = tech_bgbn_acoustic_energy_conversion_principle
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { particles }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_energy_produces_mult = 0.02	# 能源产出 +2%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_micro_vibrational_cartography = {
+	area = physics
+	icon = tech_bgbn_micro_vibrational_cartography
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { particles }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		leader_exp_gain = 0.05	# 领袖经验获取速度 +5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_harmonic_frequency_cataloguing = {
+	area = physics
+	icon = tech_bgbn_harmonic_frequency_cataloguing
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { particles }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		all_technology_research_speed = 0.02	# 所有科技研究速度 +2%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_synchronized_metronomes_principle = {
+	area = physics
+	icon = tech_bgbn_synchronized_metronomes_principle
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { particles }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_jobs_worker_produces_mult = 0.03	# 工人岗位产出 +3%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_gravitational_wave_preludes = {
+	area = physics
+	icon = tech_bgbn_gravitational_wave_preludes
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { particles }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_anomaly_generation_chance_mult = 0.05	# 异常现象发现几率 +5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_cryo_acoustics = {
+	area = physics
+	icon = tech_bgbn_cryo_acoustics
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { particles }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_jobs_energy_produces_mult = 0.03	# 岗位能源产出 +3%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_cosmic_microwave_background_analysis = {
+	area = physics
+	icon = tech_bgbn_cosmic_microwave_background_analysis
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { particles }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_physics_tech_research_speed = 0.03	# 物理学研究速度 +3%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_observer_effect_theory = {
+	area = physics
+	icon = tech_bgbn_observer_effect_theory
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { particles }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		leader_exp_gain = 0.05	# 领袖经验获取速度 +5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_narrative_causality_chains = {
+	area = physics
+	icon = tech_bgbn_narrative_causality_chains
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { particles }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_anomaly_research_speed_mult = 0.05	# 异常现象研究速度 +5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_solar_sail_propulsion_concepts = {
+	area = physics
+	icon = tech_bgbn_solar_sail_propulsion_concepts
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { particles }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_naval_cap_add = 10	# 海军容量 +10
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_cognitive_harmonics_model = {
+	area = physics
+	icon = tech_bgbn_cognitive_harmonics_model
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { particles }
+	prerequisites = { "tech_bgbn_quantitative_empathy_hypothesis" "tech_bgbn_micro_vibrational_cartography" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_leader_cap_add = 1	# 领袖上限 +1
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_macro_acoustic_laws = {
+	area = physics
+	icon = tech_bgbn_macro_acoustic_laws
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { particles }
+	prerequisites = { "tech_bgbn_acoustic_energy_conversion_principle" "tech_bgbn_cryo_acoustics" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_jobs_energy_produces_mult = 0.05	# 岗位能源产出 +5%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_social_resonance_field_theory = {
+	area = physics
+	icon = tech_bgbn_social_resonance_field_theory
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { particles }
+	prerequisites = { "tech_bgbn_quantitative_empathy_hypothesis" "tech_bgbn_synchronized_metronomes_principle" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_jobs_unity_produces_mult = 0.05	# 来自岗位的凝聚力产出 +5%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_quantum_foam_tuning = {
+	area = physics
+	icon = tech_bgbn_quantum_foam_tuning
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { particles }
+	prerequisites = { "tech_bgbn_micro_vibrational_cartography" "tech_bgbn_harmonic_frequency_cataloguing" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		all_technology_research_speed = 0.02	# 所有科技研究速度 +2%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_choral_ftl_calculations = {
+	area = physics
+	icon = tech_bgbn_choral_ftl_calculations
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { particles }
+	prerequisites = { "tech_bgbn_synchronized_metronomes_principle" "tech_bgbn_solar_sail_propulsion_concepts" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_jumpdrive_cooldown_mult = -0.05	# 跃迁冷却时间 -5%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_resonance_based_prospecting = {
+	area = physics
+	icon = tech_bgbn_resonance_based_prospecting
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { particles }
+	prerequisites = { "tech_bgbn_acoustic_energy_conversion_principle" "tech_bgbn_gravitational_wave_preludes" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		station_gatherers_minerals_produces_mult = 0.1	# 采矿站矿物产出 +10%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_bio_harmonics = {
+	area = physics
+	icon = tech_bgbn_bio_harmonics
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { particles }
+	prerequisites = { "tech_bgbn_quantitative_empathy_hypothesis" "tech_bgbn_acoustic_energy_conversion_principle" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		logistic_growth_mult = 0.05	# 人口增长速度 +5%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_newtype_resonance_theory = {
+	area = physics
+	icon = tech_bgbn_newtype_resonance_theory
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { particles }
+	prerequisites = { "tech_bgbn_quantitative_empathy_hypothesis" "tech_bgbn_observer_effect_theory" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_leader_pool_size = 1	# 领袖池规模 +1
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_acoustic_levitation_logistics = {
+	area = physics
+	icon = tech_bgbn_acoustic_levitation_logistics
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { particles }
+	prerequisites = { "tech_bgbn_acoustic_energy_conversion_principle" "tech_bgbn_solar_sail_propulsion_concepts" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_jobs_produces_mult = 0.02	# 所有岗位产出 +2%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_memetic_frequency_broadcasting = {
+	area = physics
+	icon = tech_bgbn_memetic_frequency_broadcasting
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { particles }
+	prerequisites = { "tech_bgbn_photonic_beat_measurement" "tech_bgbn_narrative_causality_chains" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		edict_length_mult = 0.1	# 法令持续时间 +10%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_psychosomatic_amplification = {
+	area = physics
+	icon = tech_bgbn_psychosomatic_amplification
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { particles }
+	prerequisites = { "tech_bgbn_quantitative_empathy_hypothesis" "tech_bgbn_harmonic_frequency_cataloguing" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		leader_lifespan_add = 5	# 领袖寿命 +5年
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_subspace_echo_mapping = {
+	area = physics
+	icon = tech_bgbn_subspace_echo_mapping
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { particles }
+	prerequisites = { "tech_bgbn_gravitational_wave_preludes" "tech_bgbn_cosmic_microwave_background_analysis" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_trade_produces_mult = 0.05	# 全国贸易额产出 +5%（「贸易保护度」无对应修正，改用贸易额产出近似）
+	}
+	ai_weight = { weight = 80 }
+	# 已实装：country_trade_produces_mult = 0.05（原「帝国贸易保护度 +5」无可用修正，改用贸易额产出近似）
+}
+tech_bgbn_emotional_spectrum_analysis = {
+	area = physics
+	icon = tech_bgbn_emotional_spectrum_analysis
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { particles }
+	prerequisites = { "tech_bgbn_cognitive_harmonics_model" "tech_bgbn_newtype_resonance_theory" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_influence_produces_mult = 0.05	# 影响力产出 +5%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_subspace_timbre_studies = {
+	area = physics
+	icon = tech_bgbn_subspace_timbre_studies
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { particles }
+	prerequisites = { "tech_bgbn_quantum_foam_tuning" "tech_bgbn_subspace_echo_mapping" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_anomaly_research_speed_mult = 0.1	# 异常现象研究速度 +10%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_theory_of_improvisational_concerto = {
+	area = physics
+	icon = tech_bgbn_theory_of_improvisational_concerto
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { particles }
+	prerequisites = { "tech_bgbn_cognitive_harmonics_model" "tech_bgbn_macro_acoustic_laws" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_theory_of_improvisational_concerto_effect
+	ai_weight = { weight = 65 }
+}
+tech_bgbn_formula_of_perfect_harmony = {
+	area = physics
+	icon = tech_bgbn_formula_of_perfect_harmony
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { particles }
+	prerequisites = { "tech_bgbn_cognitive_harmonics_model" "tech_bgbn_macro_acoustic_laws" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_formula_of_perfect_harmony_effect
+	ai_weight = { weight = 65 }
+}
+tech_bgbn_causal_dissonance = {
+	area = physics
+	icon = tech_bgbn_causal_dissonance
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { particles }
+	prerequisites = { "tech_bgbn_narrative_causality_chains" "tech_bgbn_psychosomatic_amplification" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_anomaly_research_speed_mult = 0.1	# 异常现象研究速度 +10%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_emotional_force_field_theory = {
+	area = physics
+	icon = tech_bgbn_emotional_force_field_theory
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { particles }
+	prerequisites = { "tech_bgbn_social_resonance_field_theory" "tech_bgbn_psychosomatic_amplification" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		army_defense_damage_mult = 0.1	# 防御陆军伤害 +10%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_quantum_entanglement_communication = {
+	area = physics
+	icon = tech_bgbn_quantum_entanglement_communication
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { particles }
+	prerequisites = { "tech_bgbn_quantum_foam_tuning" "tech_bgbn_choral_ftl_calculations" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_unity_produces_mult = 0.02	# 凝聚力产出 +2%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_stellar_sonology = {
+	area = physics
+	icon = tech_bgbn_stellar_sonology
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { particles }
+	prerequisites = { "tech_bgbn_macro_acoustic_laws" "tech_bgbn_subspace_echo_mapping" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		starbase_collected_system_energy_mult = 0.15	# 星港能源产出 +15%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_the_soloist_paradigm = {
+	area = physics
+	icon = tech_bgbn_the_soloist_paradigm
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { particles }
+	prerequisites = { "tech_bgbn_newtype_resonance_theory" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_researchers_produces_mult = 0.05	# 研究人员研究点产出 +5%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_the_orchestra_paradigm = {
+	area = physics
+	icon = tech_bgbn_the_orchestra_paradigm
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { particles }
+	prerequisites = { "tech_bgbn_social_resonance_field_theory" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_jobs_unity_produces_mult = 0.05	# 来自岗位的凝聚力产出 +5%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_improvisational_phrase_generation = {
+	area = physics
+	icon = tech_bgbn_improvisational_phrase_generation
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { particles }
+	prerequisites = { "tech_bgbn_theory_of_improvisational_concerto" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_improvisational_phrase_generation_effect
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_metronomic_precision = {
+	area = physics
+	icon = tech_bgbn_metronomic_precision
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { particles }
+	prerequisites = { "tech_bgbn_formula_of_perfect_harmony" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_metronomic_precision_effect
+	ai_weight = { weight = 65 }
+}
+tech_bgbn_spacetime_string_theory = {
+	area = physics
+	icon = tech_bgbn_spacetime_string_theory
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { particles }
+	prerequisites = { "tech_bgbn_subspace_timbre_studies" "tech_bgbn_stellar_sonology" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		all_technology_research_speed = 0.05	# 所有科技研究速度 +5%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_zero_point_energy_harmonics = {
+	area = physics
+	icon = tech_bgbn_zero_point_energy_harmonics
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { particles }
+	prerequisites = { "tech_bgbn_subspace_timbre_studies" "tech_bgbn_quantum_entanglement_communication" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_resource_max_energy_add = 5000	# 能量币储存上限 +5000（原「每月能源上限 +10%」无对应百分比修正，改为储存上限加成）
+	}
+	ai_weight = { weight = 50 }
+	# 已实装：country_resource_max_energy_add = 5000（原「每月能源上限 +10%」无对应修正，改为能量币储存上限）
+}
+tech_bgbn_entropic_increase_from_chaotic_melodies = {
+	area = physics
+	icon = tech_bgbn_entropic_increase_from_chaotic_melodies
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { particles }
+	prerequisites = { "tech_bgbn_improvisational_phrase_generation" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_researchers_produces_mult = 0.05	# 研究人员研究点产出 +5%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_cosmic_fundamental_frequency_lock = {
+	area = physics
+	icon = tech_bgbn_cosmic_fundamental_frequency_lock
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { particles }
+	prerequisites = { "tech_bgbn_metronomic_precision" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_stability_add = 5	# 行星稳定度 +5
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_psychohistory_as_sheet_music = {
+	area = physics
+	icon = tech_bgbn_psychohistory_as_sheet_music
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { particles }
+	prerequisites = { "tech_bgbn_emotional_spectrum_analysis" "tech_bgbn_causal_dissonance" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		pop_factions_influence_produces_mult = 0.1	# 派系影响力产出 +10%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_the_audience_effect_amplification = {
+	area = physics
+	icon = tech_bgbn_the_audience_effect_amplification
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { particles }
+	prerequisites = { "tech_bgbn_emotional_force_field_theory" "tech_bgbn_quantum_entanglement_communication" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_jobs_produces_mult = 0.01	# 所有岗位产出 +1%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_heisenberg_compensator_idol_edition = {
+	area = physics
+	icon = tech_bgbn_heisenberg_compensator_idol_edition
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { particles }
+	prerequisites = { "tech_bgbn_causal_dissonance" "tech_bgbn_quantum_entanglement_communication" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_upkeep_mult = -0.05	# 舰船维护费 -5%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_acausal_harmonics = {
+	area = physics
+	icon = tech_bgbn_acausal_harmonics
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { particles }
+	prerequisites = { "tech_bgbn_subspace_timbre_studies" "tech_bgbn_causal_dissonance" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		pop_happiness = 0.05	# 人口幸福度 +5%（近似“幸福度加成效果 +5%”）
+	}
+	ai_weight = { weight = 50 }
+}
+tech_bgbn_dissonant_harmony = {
+	area = physics
+	icon = tech_bgbn_dissonant_harmony
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { particles }
+	prerequisites = { "tech_bgbn_improvisational_phrase_generation" "tech_bgbn_entropic_increase_from_chaotic_melodies" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		pop_factions_unity_produces_mult = 0.10	# 来自派系的凝聚力产出 +10%
+		planet_stability_mult = 0.10	# 行星稳定度 +10%（近似“来自幸福度的稳定度加成 +10%”）
+	}
+	ai_weight = { weight = 50 }
+}
+tech_bgbn_emotive_broadcasting_network = {
+	area = physics
+	icon = tech_bgbn_emotive_broadcasting_network
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { particles }
+	prerequisites = { "tech_bgbn_metronomic_precision" "tech_bgbn_cosmic_fundamental_frequency_lock" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_unity_produces_mult = 0.05	# 凝聚力产出 +5%
+		planet_crime_add = -5	# 行星犯罪度 -5
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_reality_tuning_forks = {
+	area = physics
+	icon = tech_bgbn_reality_tuning_forks
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { particles }
+	prerequisites = { "tech_bgbn_emotional_force_field_theory" "tech_bgbn_stellar_sonology" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		terraforming_cost_mult = -0.1	# 改造花费 -10%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_gravitational_lensing_concert = {
+	area = physics
+	icon = tech_bgbn_gravitational_lensing_concert
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { particles }
+	prerequisites = { "tech_bgbn_emotional_force_field_theory" "tech_bgbn_stellar_sonology" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		diplo_weight_mult = 0.1	# 外交权重 +10%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_vacuum_idol_theory = {
+	area = physics
+	icon = tech_bgbn_vacuum_idol_theory
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { particles }
+	prerequisites = { "tech_bgbn_the_audience_effect_amplification" "tech_bgbn_heisenberg_compensator_idol_edition" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		pop_happiness = 0.10	# 人口幸福度 +10%（近似“幸福度加成效果 +10%”）
+	}
+	ai_weight = { weight = 20 }
+}
+tech_bgbn_the_final_encore_paradox = {
+	area = physics
+	icon = tech_bgbn_the_final_encore_paradox
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { particles }
+	prerequisites = { "tech_bgbn_acausal_harmonics" "tech_bgbn_reality_tuning_forks" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 原效果「领袖年龄 -10 岁」已删除：邦邦角色固定 18 岁
+	custom_tooltip = tech_bgbn_the_final_encore_paradox_effect
+	ai_weight = { weight = 20 }
+}
+tech_bgbn_galactic_chord = {
+	area = physics
+	icon = tech_bgbn_galactic_chord
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { particles }
+	prerequisites = { "tech_bgbn_cosmic_fundamental_frequency_lock" "tech_bgbn_emotive_broadcasting_network" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_base_influence_produces_add = 1	# 每月影响力 +1
+	}
+	ai_weight = { weight = 20 }
+}
+
+tech_bgbn_self_observing_concerto = {
+	area = physics
+	icon = tech_bgbn_self_observing_concerto
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { particles }
+	prerequisites = { "tech_bgbn_entropic_increase_from_chaotic_melodies" "tech_bgbn_dissonant_harmony" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_jobs_produces_mult = 0.02	# 所有岗位产出 +2%
+	}
+	ai_weight = { weight = 20 }
+}
+
+tech_bgbn_the_existential_beat = {
+	area = physics
+	icon = tech_bgbn_the_existential_beat
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { particles }
+	prerequisites = { "tech_bgbn_psychohistory_as_sheet_music" "tech_bgbn_acausal_harmonics" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		pop_happiness = 0.05	# 人口幸福度 +5%
+	}
+	ai_weight = { weight = 20 }
+}
+
+tech_bgbn_final_stage_a_cosmic_string = {
+	area = physics
+	icon = tech_bgbn_final_stage_a_cosmic_string
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { particles }
+	prerequisites = { "tech_bgbn_spacetime_string_theory" "tech_bgbn_gravitational_lensing_concert" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_final_stage_a_cosmic_string_effect
+	ai_weight = { weight = 20 }
+	# 解锁原版巨型建筑科技 tech_mega_art（巨型艺术设施）由事件 bgbn_tech_chain.1 授予；改名为「宇宙弦舞台」
+}
+tech_bgbn_symphony_s_finale_heat_death = {
+	area = physics
+	icon = tech_bgbn_symphony_s_finale_heat_death
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { particles }
+	prerequisites = { "tech_bgbn_zero_point_energy_harmonics" "tech_bgbn_cosmic_fundamental_frequency_lock" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_physics_research_produces_mult = 0.05	# 物理学研究产出 +5%
+		country_society_research_produces_mult = 0.05	# 社会学研究产出 +5%
+		country_engineering_research_produces_mult = 0.05	# 工程学研究产出 +5%
+	}
+	ai_weight = { weight = 20 }
+}
+
+tech_bgbn_producer_the_universe = {
+	area = physics
+	icon = tech_bgbn_producer_the_universe
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { particles }
+	prerequisites = { "tech_bgbn_psychohistory_as_sheet_music" "tech_bgbn_reality_tuning_forks" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_jobs_produces_mult = 0.03	# 所有岗位产出 +3%（近似“所有资源产出”）
+	}
+	ai_weight = { weight = 20 }
+}
+tech_bgbn_the_universal_channel = {
+	area = physics
+	icon = tech_bgbn_the_universal_channel
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { particles }
+	prerequisites = { "tech_bgbn_the_audience_effect_amplification" "tech_bgbn_emotive_broadcasting_network" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		first_contact_speed_mult = 0.5	# 初次接触建立速度 +50%
+	}
+	ai_weight = { weight = 20 }
+}
+
+tech_bgbn_five_dimensional_sheet_music = {
+	area = physics
+	icon = tech_bgbn_five_dimensional_sheet_music
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { particles }
+	prerequisites = { "tech_bgbn_spacetime_string_theory" "tech_bgbn_acausal_harmonics" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_five_dimensional_sheet_music_effect
+	ai_weight = { weight = 20 }
+	# 一次性研究加成：研究完成后由事件 bgbn_tech_chain.1 给予 90 天 bgbn_five_dimensional_windfall（全科技研究速度 +200%）
+}
+tech_bgbn_the_physics_of_encore = {
+	area = physics
+	icon = tech_bgbn_the_physics_of_encore
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { particles }
+	prerequisites = { "tech_bgbn_heisenberg_compensator_idol_edition" "tech_bgbn_acausal_harmonics" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_edict_fund_add = 50	# 法令基金 +50
+	}
+	ai_weight = { weight = 20 }
+}
+
+tech_bgbn_the_singularity_idol = {
+	area = physics
+	icon = tech_bgbn_the_singularity_idol
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { particles }
+	prerequisites = { "tech_bgbn_zero_point_energy_harmonics" "tech_bgbn_gravitational_lensing_concert" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		all_technology_research_speed = 0.1	# 所有科技研究速度 +10%
+	}
+	ai_weight = { weight = 20 }
+}
+
+# ==================== 二、社会学（60 项） ====================
+tech_bgbn_the_debut_declaration = {
+	area = society
+	icon = tech_bgbn_the_debut_declaration
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { statecraft }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_unity_produces_mult = 0.05	# 凝聚力产出 +5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_fan_psychology_101 = {
+	area = society
+	icon = tech_bgbn_fan_psychology_101
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { statecraft }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		pop_happiness = 0.02	# 人口幸福度 +2%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_early_idol_contracts = {
+	area = society
+	icon = tech_bgbn_early_idol_contracts
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { statecraft }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		leaders_cost_mult = -0.05	# 领袖招募花费 -5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_acoustic_architecture = {
+	area = society
+	icon = tech_bgbn_acoustic_architecture
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { statecraft }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		building_cost_mult = -0.05	# 建筑花费 -5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_merchandising_concepts = {
+	area = society
+	icon = tech_bgbn_merchandising_concepts
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { statecraft }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_trade_produces_mult = 0.05	# 全国贸易额产出 +5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_provincial_broadcasting_network = {
+	area = society
+	icon = tech_bgbn_provincial_broadcasting_network
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { statecraft }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		pop_government_ethic_attraction = 0.1	# 统治伦理吸引力 +10%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_standardized_choreography = {
+	area = society
+	icon = tech_bgbn_standardized_choreography
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { statecraft }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		army_morale_damage_mult = 0.05	# 陆军士气 +5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_fan_club_database = {
+	area = society
+	icon = tech_bgbn_fan_club_database
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { statecraft }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		logistic_growth_mult = 0.05	# 人口增长速度 +5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_public_speaking_protocols = {
+	area = society
+	icon = tech_bgbn_public_speaking_protocols
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { statecraft }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		edict_length_mult = 0.1	# 法令持续时间 +10%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_cultural_heritage_studies = {
+	area = society
+	icon = tech_bgbn_cultural_heritage_studies
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { statecraft }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_jobs_unity_produces_mult = 0.03	# 来自岗位的凝聚力产出 +3%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_colonial_auditions = {
+	area = society
+	icon = tech_bgbn_colonial_auditions
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { statecraft }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_colony_development_speed_mult = 0.15	# 新殖民地发展速度 +15%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_social_cohesion_theory = {
+	area = society
+	icon = tech_bgbn_social_cohesion_theory
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { statecraft }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_base_unity_produces_add = 2	# 每月凝聚力 +2
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_idol_academies = {
+	area = society
+	icon = tech_bgbn_idol_academies
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_the_debut_declaration" "tech_bgbn_standardized_choreography" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		leader_exp_gain = 0.1	# 领袖经验获取速度 +10%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_entertainment_zoning = {
+	area = society
+	icon = tech_bgbn_entertainment_zoning
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_acoustic_architecture" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁建筑 building_bgbn_holo_pleasure_theater（见 common/buildings/bgbn_buildings.txt）
+	ai_weight = { weight = 80 }
+}
+tech_bgbn_nationwide_holo_net = {
+	area = society
+	icon = tech_bgbn_nationwide_holo_net
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_provincial_broadcasting_network" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_unity_produces_mult = 0.05	# 凝聚力产出 +5%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_brand_identity_management = {
+	area = society
+	icon = tech_bgbn_brand_identity_management
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_early_idol_contracts" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		diplo_weight_pops_mult = 0.1	# 来自人口的外交权重 +10%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_anti_scandal_protocols = {
+	area = society
+	icon = tech_bgbn_anti_scandal_protocols
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_public_speaking_protocols" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_stability_add = 3	# 行星稳定度 +3
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_concert_tour_logistics = {
+	area = society
+	icon = tech_bgbn_concert_tour_logistics
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_colonial_auditions" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		empire_size_mult = -0.05	# 帝国规模 -5%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_xeno_charisma_studies = {
+	area = society
+	icon = tech_bgbn_xeno_charisma_studies
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_fan_psychology_101" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_immigration_pull_add = 15	# 帝国移民吸引力 +15
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_sub_genre_diversification = {
+	area = society
+	icon = tech_bgbn_sub_genre_diversification
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_cultural_heritage_studies" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		pop_happiness = 0.03	# 人口幸福度 +3%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_trend_prediction_algorithms = {
+	area = society
+	icon = tech_bgbn_trend_prediction_algorithms
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_fan_club_database" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_unity_produces_mult = 0.05	# 凝聚力产出 +5%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_centralized_command = {
+	area = society
+	icon = tech_bgbn_centralized_command
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_social_cohesion_theory" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_base_influence_produces_add = 0.5	# 每月影响力 +0.5
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_closed_loop_fan_economy = {
+	area = society
+	icon = tech_bgbn_closed_loop_fan_economy
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_merchandising_concepts" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_trade_produces_mult = 0.05	# 全国贸易额产出 +5%
+		planet_jobs_unity_produces_mult = 0.05	# 来自岗位的凝聚力产出 +5%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_model_citizen_propaganda = {
+	area = society
+	icon = tech_bgbn_model_citizen_propaganda
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_public_speaking_protocols" "tech_bgbn_social_cohesion_theory" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		pop_government_ethic_attraction = 0.1	# 统治伦理吸引力 +10%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_indie_producer_theory = {
+	area = society
+	icon = tech_bgbn_indie_producer_theory
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_brand_identity_management" "tech_bgbn_sub_genre_diversification" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_indie_producer_theory_effect
+	ai_weight = { weight = 65 }
+}
+tech_bgbn_national_idol_project = {
+	area = society
+	icon = tech_bgbn_national_idol_project
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_centralized_command" "tech_bgbn_model_citizen_propaganda" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_national_idol_project_effect
+	ai_weight = { weight = 65 }
+}
+tech_bgbn_indie_label_incentives = {
+	area = society
+	icon = tech_bgbn_indie_label_incentives
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_indie_producer_theory" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_indie_label_incentives_effect
+	ai_weight = { weight = 65 }
+}
+tech_bgbn_unified_fan_colors = {
+	area = society
+	icon = tech_bgbn_unified_fan_colors
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_national_idol_project" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_unified_fan_colors_effect
+	ai_weight = { weight = 65 }
+}
+tech_bgbn_transmedia_storytelling = {
+	area = society
+	icon = tech_bgbn_transmedia_storytelling
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_nationwide_holo_net" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_jobs_unity_produces_mult = 0.1	# 来自岗位的凝聚力产出 +10%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_virtual_idols = {
+	area = society
+	icon = tech_bgbn_virtual_idols
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_trend_prediction_algorithms" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_leader_pool_size = 1	# 领袖池规模 +1
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_spectacle_theater = {
+	area = society
+	icon = tech_bgbn_spectacle_theater
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_entertainment_zoning" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁决议 decision_bgbn_hold_spectacle_concert（见 common/decisions/bgbn_tech_chain_decisions.txt）
+	ai_weight = { weight = 65 }
+}
+tech_bgbn_galactic_idol_awards = {
+	area = society
+	icon = tech_bgbn_galactic_idol_awards
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_concert_tour_logistics" "tech_bgbn_xeno_charisma_studies" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		diplo_weight_mult = 0.05	# 外交权重 +5%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_hereditary_charisma = {
+	area = society
+	icon = tech_bgbn_hereditary_charisma
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_xeno_charisma_studies" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		leader_trait_selection_options_add = 1	# 领袖特质选择项 +1（近似提高出现“魅力非凡”特质的几率）
+	}
+	ai_weight = { weight = 65 }
+}
+tech_bgbn_faction_harmony_act = {
+	area = society
+	icon = tech_bgbn_faction_harmony_act
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_model_citizen_propaganda" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		pop_factions_influence_produces_mult = 0.1	# 派系影响力产出 +10%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_national_mood_index = {
+	area = society
+	icon = tech_bgbn_national_mood_index
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_trend_prediction_algorithms" "tech_bgbn_closed_loop_fan_economy" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		edicts_cost_mult = -0.05	# 法令花费 -5%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_cultural_bureaucracy = {
+	area = society
+	icon = tech_bgbn_cultural_bureaucracy
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_centralized_command" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_unity_produces_mult = 0.05	# 凝聚力产出 +5%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_ftl_concert_tours = {
+	area = society
+	icon = tech_bgbn_ftl_concert_tours
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_galactic_idol_awards" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_ftl_concert_tours_effect
+	ai_weight = { weight = 50 }
+	# TODO 未接修正/新内容（custom_tooltip 占位）：解锁飞船指令：文化巡演 (unlocks ship command: cultural tour) (在其他帝国境内使用可缓慢提升关系和贸易吸引力)。
+}
+tech_bgbn_cultural_embassy = {
+	area = society
+	icon = tech_bgbn_cultural_embassy
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_galactic_idol_awards" "tech_bgbn_faction_harmony_act" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		diplo_weight_mult = 0.25	# 外交权重 +25%（近似“大使馆提供的外交加成 +25%”）
+	}
+	ai_weight = { weight = 50 }
+}
+tech_bgbn_legendary_producer = {
+	area = society
+	icon = tech_bgbn_legendary_producer
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_indie_label_incentives" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_jobs_specialist_produces_mult = 0.05	# 专家岗位产出 +5%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_the_national_idol_genesis_voice = {
+	area = society
+	icon = tech_bgbn_the_national_idol_genesis_voice
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_unified_fan_colors" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_stability_add = 5	# 行星稳定度 +5
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_universal_aesthetic_principles = {
+	area = society
+	icon = tech_bgbn_universal_aesthetic_principles
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_hereditary_charisma" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_trade_produces_mult = 0.1	# 全国贸易额产出 +10%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_graduation_and_inheritance = {
+	area = society
+	icon = tech_bgbn_graduation_and_inheritance
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_transmedia_storytelling" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		leader_exp_gain = 0.05	# 领袖经验获取速度 +5%
+		leader_lifespan_add = 10	# 领袖寿命 +10年
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_cultural_sanctions = {
+	area = society
+	icon = tech_bgbn_cultural_sanctions
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_cultural_bureaucracy" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_cultural_sanctions_effect
+	ai_weight = { weight = 50 }
+	# TODO 未接修正/新内容（custom_tooltip 占位）：解锁对其他帝国的制裁选项：文化禁运 (unlocks sanction option on other empires: cultural embargo) (降低其幸福度和稳…
+}
+tech_bgbn_galactic_communications_act = {
+	area = society
+	icon = tech_bgbn_galactic_communications_act
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_galactic_idol_awards" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_galactic_communications_act_effect
+	ai_weight = { weight = 50 }
+	# TODO 未接修正/新内容（custom_tooltip 占位）：解锁银河社区议案：建立银河标准频道 (unlocks galactic community resolution: establish galactic standard ch…
+}
+tech_bgbn_emotional_consumerism = {
+	area = society
+	icon = tech_bgbn_emotional_consumerism
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_national_mood_index" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		monthly_trades_consumer_goods_produces_mult = 0.1	# 来自贸易的消费品产出 +10%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_theology_of_idol_worship = {
+	area = society
+	icon = tech_bgbn_theology_of_idol_worship
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_the_national_idol_genesis_voice" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_high_priests_unity_produces_mult = 0.15	# 大祭司凝聚力产出 +15%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_fan_organization_mobilization = {
+	area = society
+	icon = tech_bgbn_fan_organization_mobilization
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_unified_fan_colors" "tech_bgbn_national_mood_index" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_army_build_speed_mult = 0.25	# 陆军招募速度 +25%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_shaping_the_collective_unconscious = {
+	area = society
+	icon = tech_bgbn_shaping_the_collective_unconscious
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_national_mood_index" "tech_bgbn_cultural_bureaucracy" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		empire_size_mult = -0.1	# 帝国规模 -10%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_persona_is_truth = {
+	area = society
+	icon = tech_bgbn_persona_is_truth
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_theology_of_idol_worship" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_base_influence_produces_add = 1	# 每月影响力 +1
+		pop_cat_specialist_happiness = 0.15	# 专家阶层幸福度 +15%
+	}
+	ai_weight = { weight = 20 }
+}
+
+tech_bgbn_narrative_weaponry = {
+	area = society
+	icon = tech_bgbn_narrative_weaponry
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_cultural_sanctions" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_narrative_weaponry_effect
+	ai_weight = { weight = 20 }
+	# 解锁间谍活动 operation_bgbn_narrative_erosion（见 common/espionage_operation_types/bgbn_espionage_operations.txt）
+}
+tech_bgbn_breaking_the_fourth_wall = {
+	area = society
+	icon = tech_bgbn_breaking_the_fourth_wall
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_graduation_and_inheritance" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_unity_produces_mult = 0.1	# 凝聚力产出 +10%
+		all_technology_research_speed = 0.05	# 所有科技研究速度 +5%
+	}
+	ai_weight = { weight = 20 }
+}
+
+tech_bgbn_cosmic_fan_theory = {
+	area = society
+	icon = tech_bgbn_cosmic_fan_theory
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_emotional_consumerism" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_anomaly_generation_chance_mult = 0.1	# 异常现象发现几率 +10%
+	}
+	ai_weight = { weight = 20 }
+}
+
+tech_bgbn_rewriting_the_persona = {
+	area = society
+	icon = tech_bgbn_rewriting_the_persona
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_legendary_producer" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁决议 decision_bgbn_rewrite_persona（见 common/decisions/bgbn_tech_chain_decisions.txt）
+	ai_weight = { weight = 20 }
+}
+tech_bgbn_the_ultimate_encore = {
+	area = society
+	icon = tech_bgbn_the_ultimate_encore
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_ftl_concert_tours" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_jobs_produces_mult = 0.05	# 所有岗位产出 +5%（近似“所有资源产出”）
+	}
+	ai_weight = { weight = 20 }
+}
+tech_bgbn_becoming_a_concept = {
+	area = society
+	icon = tech_bgbn_becoming_a_concept
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_universal_aesthetic_principles" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		empire_size_penalty_mult = -0.25	# 帝国规模惩罚 -25%
+	}
+	ai_weight = { weight = 20 }
+}
+
+tech_bgbn_the_galactic_dome = {
+	area = society
+	icon = tech_bgbn_the_galactic_dome
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_cultural_embassy" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_the_galactic_dome_effect
+	ai_weight = { weight = 20 }
+	# 解锁原版巨型建筑科技 tech_galactic_halls（星海殿堂）由事件 bgbn_tech_chain.1 授予；改名为「银河巨蛋」
+}
+tech_bgbn_the_perfect_ending = {
+	area = society
+	icon = tech_bgbn_the_perfect_ending
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_graduation_and_inheritance" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_edict_fund_add = 50	# 法令基金 +50
+	}
+	ai_weight = { weight = 20 }
+}
+
+tech_bgbn_reality_scriptwriters = {
+	area = society
+	icon = tech_bgbn_reality_scriptwriters
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_shaping_the_collective_unconscious" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_stability_add = 5	# 行星稳定度 +5
+	}
+	ai_weight = { weight = 20 }
+}
+
+tech_bgbn_emotional_singularity = {
+	area = society
+	icon = tech_bgbn_emotional_singularity
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_emotional_consumerism" "tech_bgbn_shaping_the_collective_unconscious" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_base_physics_research_produces_add = 15	# 每月物理学研究点 +15（近似“随机研究点”）
+		country_base_society_research_produces_add = 15	# 每月社会学研究点 +15（近似“随机研究点”）
+		country_base_engineering_research_produces_add = 15	# 每月工程学研究点 +15（近似“随机研究点”）
+	}
+	ai_weight = { weight = 20 }
+}
+tech_bgbn_authorship = {
+	area = society
+	icon = tech_bgbn_authorship
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_breaking_the_fourth_wall" "tech_bgbn_reality_scriptwriters" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		pop_happiness = 0.05	# 人口幸福度 +5%
+		country_unity_produces_mult = 0.15	# 凝聚力产出 +15%
+	}
+	ai_weight = { weight = 20 }
+}
+
+# ==================== 三、工程学（54 项） ====================
+tech_bgbn_glittersteel_plating = {
+	area = engineering
+	icon = tech_bgbn_glittersteel_plating
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { industry }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_hull_add = 0.05	# 舰船船体值 +5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_automated_merchandise_looms = {
+	area = engineering
+	icon = tech_bgbn_automated_merchandise_looms
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { industry }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_jobs_consumer_goods_produces_mult = 0.05	# 岗位消费品产出 +5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_stage_lighting_optimization = {
+	area = engineering
+	icon = tech_bgbn_stage_lighting_optimization
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { industry }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_districts_generator_energy_produces_mult = 0.05	# 来自发电区划的能源产出 +5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_modular_stage_construction = {
+	area = engineering
+	icon = tech_bgbn_modular_stage_construction
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { industry }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_building_build_speed_mult = 0.1	# 建筑建造速度 +10%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_mineral_pulverization_for_cosmetics = {
+	area = engineering
+	icon = tech_bgbn_mineral_pulverization_for_cosmetics
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { industry }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_jobs_minerals_produces_mult = 0.05	# 岗位矿物产出 +5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_basic_holography = {
+	area = engineering
+	icon = tech_bgbn_basic_holography
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { industry }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_jobs_unity_produces_mult = 0.05	# 来自岗位的凝聚力产出 +5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_planetary_amplification_systems = {
+	area = engineering
+	icon = tech_bgbn_planetary_amplification_systems
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { industry }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_amenities_add = 5	# 行星舒适度 +5
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_starport_backstage = {
+	area = engineering
+	icon = tech_bgbn_starport_backstage
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { industry }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		starbase_buildings_trade_produces_add = 1	# 贸易站提供的贸易额 +1
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_exo_skeleton_dancers = {
+	area = engineering
+	icon = tech_bgbn_exo_skeleton_dancers
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { industry }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		army_damage_mult = 0.05	# 陆军伤害 +5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_drone_camerawork = {
+	area = engineering
+	icon = tech_bgbn_drone_camerawork
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { industry }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_survey_speed = 0.1	# 调查速度 +10%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_orbital_assembly = {
+	area = engineering
+	icon = tech_bgbn_orbital_assembly
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { industry }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_build_speed = 0.1	# 舰船建造速度 +10%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_controlled_pyrotechnics = {
+	area = engineering
+	icon = tech_bgbn_controlled_pyrotechnics
+	tier = 1
+	cost = 3000
+	weight = 200
+	category = { industry }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		weapon_type_energy_weapon_damage_mult = 0.05	# 能量武器伤害 +5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_concert_grade_laser_systems = {
+	area = engineering
+	icon = tech_bgbn_concert_grade_laser_systems
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { industry }
+	prerequisites = { "tech_bgbn_stage_lighting_optimization" "tech_bgbn_controlled_pyrotechnics" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_concert_grade_laser_systems_effect
+	ai_weight = { weight = 80 }
+	# 解锁武器：演唱会激光 S/M/L 三型（见 common/component_templates/bgbn_weapons.txt 与 weapon_components.csv）
+}
+tech_bgbn_resonance_torpedoes = {
+	area = engineering
+	icon = tech_bgbn_resonance_torpedoes
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { industry }
+	prerequisites = { "tech_bgbn_glittersteel_plating" "tech_bgbn_controlled_pyrotechnics" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_resonance_torpedoes_effect
+	ai_weight = { weight = 80 }
+	# 解锁武器：谐振鱼雷 G 槽（见 common/component_templates/bgbn_weapons.txt 与 weapon_components.csv）
+}
+tech_bgbn_giga_scale_3d_printing = {
+	area = engineering
+	icon = tech_bgbn_giga_scale_3d_printing
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { industry }
+	prerequisites = { "tech_bgbn_automated_merchandise_looms" "tech_bgbn_mineral_pulverization_for_cosmetics" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁建筑 building_bgbn_merchandise_mega_factory（见 common/buildings/bgbn_buildings.txt）
+	ai_weight = { weight = 80 }
+}
+tech_bgbn_interstellar_tour_logistics = {
+	area = engineering
+	icon = tech_bgbn_interstellar_tour_logistics
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { industry }
+	prerequisites = { "tech_bgbn_starport_backstage" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ships_upkeep_mult = -0.1	# 舰船维护费 -10%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_cruiser_class_stages = {
+	area = engineering
+	icon = tech_bgbn_cruiser_class_stages
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { industry }
+	prerequisites = { "tech_bgbn_modular_stage_construction" "tech_bgbn_orbital_assembly" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁原版科技 tech_cruisers（由事件 bgbn_tech_chain.1 授予）
+	ai_weight = { weight = 80 }
+}
+tech_bgbn_orbital_habitat_stages = {
+	area = engineering
+	icon = tech_bgbn_orbital_habitat_stages
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { industry }
+	prerequisites = { "tech_bgbn_modular_stage_construction" "tech_bgbn_orbital_assembly" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁原版科技 tech_habitat_1（由事件 bgbn_tech_chain.1 授予）
+	ai_weight = { weight = 80 }
+}
+tech_bgbn_zero_g_set_design = {
+	area = engineering
+	icon = tech_bgbn_zero_g_set_design
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { industry }
+	prerequisites = { "tech_bgbn_modular_stage_construction" "tech_bgbn_drone_camerawork" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		habitat_build_cost_mult = -0.15	# 轨道栖息地建筑花费 -15%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_terraforming_acoustics = {
+	area = engineering
+	icon = tech_bgbn_terraforming_acoustics
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { industry }
+	prerequisites = { "tech_bgbn_planetary_amplification_systems" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁陆军类型 bgbn_sonic_tank（音波坦克，见 common/armies/bgbn_tech_chain_armies.txt）
+	ai_weight = { weight = 80 }
+}
+tech_bgbn_adaptive_camouflage = {
+	area = engineering
+	icon = tech_bgbn_adaptive_camouflage
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { industry }
+	prerequisites = { "tech_bgbn_glittersteel_plating" "tech_bgbn_basic_holography" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_evasion_add = 0.05	# 舰船规避 +5%
+	}
+	ai_weight = { weight = 80 }
+}
+
+tech_bgbn_star_fortress_galactic_expo_center = {
+	area = engineering
+	icon = tech_bgbn_star_fortress_galactic_expo_center
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { industry }
+	prerequisites = { "tech_bgbn_starport_backstage" "tech_bgbn_orbital_assembly" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁原版科技 tech_starbase_4（由事件 bgbn_tech_chain.1 授予）
+	ai_weight = { weight = 80 }
+}
+tech_bgbn_holo_immersive_theaters = {
+	area = engineering
+	icon = tech_bgbn_holo_immersive_theaters
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { industry }
+	prerequisites = { "tech_bgbn_stage_lighting_optimization" "tech_bgbn_basic_holography" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁建筑 building_bgbn_immersive_experience_center（见 common/buildings/bgbn_buildings.txt）
+	ai_weight = { weight = 80 }
+}
+tech_bgbn_robotic_dance_troupes = {
+	area = engineering
+	icon = tech_bgbn_robotic_dance_troupes
+	tier = 2
+	cost = 6000
+	weight = 160
+	category = { industry }
+	prerequisites = { "tech_bgbn_automated_merchandise_looms" "tech_bgbn_exo_skeleton_dancers" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁原版科技 tech_robotic_workers（由事件 bgbn_tech_chain.1 授予）
+	ai_weight = { weight = 80 }
+}
+tech_bgbn_battleship_class_flagship_stage = {
+	area = engineering
+	icon = tech_bgbn_battleship_class_flagship_stage
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { industry }
+	prerequisites = { "tech_bgbn_cruiser_class_stages" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁原版科技 tech_battleships（由事件 bgbn_tech_chain.1 授予）
+	ai_weight = { weight = 65 }
+}
+tech_bgbn_harmonic_shields = {
+	area = engineering
+	icon = tech_bgbn_harmonic_shields
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { industry }
+	prerequisites = { "tech_bgbn_resonance_torpedoes" "tech_bgbn_terraforming_acoustics" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		shield_hardening_add = 0.1	# 护盾硬化 +10%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_mega_artisan_forges = {
+	area = engineering
+	icon = tech_bgbn_mega_artisan_forges
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { industry }
+	prerequisites = { "tech_bgbn_giga_scale_3d_printing" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁建筑 building_bgbn_mega_artisan_forge（见 common/buildings/bgbn_buildings.txt）
+	ai_weight = { weight = 65 }
+}
+tech_bgbn_climate_sculpting = {
+	area = engineering
+	icon = tech_bgbn_climate_sculpting
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { industry }
+	prerequisites = { "tech_bgbn_terraforming_acoustics" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		pop_environment_tolerance = 0.1	# 宜居性 +10%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_sentient_metal_for_stage_costumes = {
+	area = engineering
+	icon = tech_bgbn_sentient_metal_for_stage_costumes
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { industry }
+	prerequisites = { "tech_bgbn_giga_scale_3d_printing" "tech_bgbn_adaptive_camouflage" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		leader_exp_gain = 0.05	# 领袖经验获取速度 +5%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_advanced_androids = {
+	area = engineering
+	icon = tech_bgbn_advanced_androids
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { industry }
+	prerequisites = { "tech_bgbn_robotic_dance_troupes" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_pops_robotics_upkeep_mult = -0.05	# 机器人维护费 -5%
+	}
+	# 解锁原版科技 tech_droid_workers（由事件 bgbn_tech_chain.1 授予）
+	ai_weight = { weight = 65 }
+}
+tech_bgbn_jump_drive_grand_entrance = {
+	area = engineering
+	icon = tech_bgbn_jump_drive_grand_entrance
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { industry }
+	prerequisites = { "tech_bgbn_interstellar_tour_logistics" "tech_bgbn_zero_g_set_design" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_jumpdrive_cooldown_mult = -0.1	# 跃迁冷却时间 -10%
+	}
+	# 解锁原版科技 tech_jump_drive_1（由事件 bgbn_tech_chain.1 授予）
+	ai_weight = { weight = 65 }
+}
+tech_bgbn_citadel_the_aesthetic_fortress = {
+	area = engineering
+	icon = tech_bgbn_citadel_the_aesthetic_fortress
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { industry }
+	prerequisites = { "tech_bgbn_star_fortress_galactic_expo_center" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		starbase_defense_platform_capacity_add = 4	# 星港防御平台容量 +4
+	}
+	# 解锁原版科技 tech_starbase_5（由事件 bgbn_tech_chain.1 授予）
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_resonance_cracker_cannon = {
+	area = engineering
+	icon = tech_bgbn_resonance_cracker_cannon
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { industry }
+	prerequisites = { "tech_bgbn_concert_grade_laser_systems" "tech_bgbn_resonance_torpedoes" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_resonance_cracker_cannon_effect
+	ai_weight = { weight = 65 }
+	# 解锁武器：共振裂解炮 T 槽（见 common/component_templates/bgbn_weapons.txt 与 weapon_components.csv）
+}
+tech_bgbn_emotion_infused_materials = {
+	area = engineering
+	icon = tech_bgbn_emotion_infused_materials
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { industry }
+	prerequisites = { "tech_bgbn_adaptive_camouflage" "tech_bgbn_holo_immersive_theaters" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		pop_happiness = 0.05	# 人口幸福度 +5%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_ftl_signal_broadcasting = {
+	area = engineering
+	icon = tech_bgbn_ftl_signal_broadcasting
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { industry }
+	prerequisites = { "tech_bgbn_interstellar_tour_logistics" "tech_bgbn_holo_immersive_theaters" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_unity_produces_mult = 0.05	# 凝聚力产出 +5%
+	}
+	ai_weight = { weight = 65 }
+}
+
+tech_bgbn_planetary_computer_for_special_effects = {
+	area = engineering
+	icon = tech_bgbn_planetary_computer_for_special_effects
+	tier = 3
+	cost = 12000
+	weight = 130
+	category = { industry }
+	prerequisites = { "tech_bgbn_holo_immersive_theaters" "tech_bgbn_robotic_dance_troupes" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁建筑 building_bgbn_rendering_core（见 common/buildings/bgbn_buildings.txt）
+	ai_weight = { weight = 65 }
+}
+tech_bgbn_titan_class_mobile_pantheon = {
+	area = engineering
+	icon = tech_bgbn_titan_class_mobile_pantheon
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { industry }
+	prerequisites = { "tech_bgbn_battleship_class_flagship_stage" "tech_bgbn_citadel_the_aesthetic_fortress" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁原版科技 tech_titans（由事件 bgbn_tech_chain.1 授予）
+	ai_weight = { weight = 50 }
+}
+tech_bgbn_colossus_the_peacemaker = {
+	area = engineering
+	icon = tech_bgbn_colossus_the_peacemaker
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { industry }
+	prerequisites = { "tech_bgbn_battleship_class_flagship_stage" "tech_bgbn_resonance_cracker_cannon" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_colossus_the_peacemaker_effect
+	ai_weight = { weight = 50 }
+	# TODO 待做武器：和平主义信标（巨像本体 tech_colossus 已由 bgbn_tech_chain.1 授予）
+}
+tech_bgbn_ring_world_the_endless_stage = {
+	area = engineering
+	icon = tech_bgbn_ring_world_the_endless_stage
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { industry }
+	prerequisites = { "tech_bgbn_climate_sculpting" "tech_bgbn_planetary_computer_for_special_effects" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁原版科技 tech_ring_world（由事件 bgbn_tech_chain.1 授予）
+	ai_weight = { weight = 50 }
+}
+tech_bgbn_dyson_sphere_starlight_spotlight = {
+	area = engineering
+	icon = tech_bgbn_dyson_sphere_starlight_spotlight
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { industry }
+	prerequisites = { "tech_bgbn_mega_artisan_forges" "tech_bgbn_planetary_computer_for_special_effects" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁原版科技 tech_dyson_sphere（由事件 bgbn_tech_chain.1 授予）
+	ai_weight = { weight = 50 }
+}
+tech_bgbn_matter_decompressor_encore_reclamation = {
+	area = engineering
+	icon = tech_bgbn_matter_decompressor_encore_reclamation
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { industry }
+	prerequisites = { "tech_bgbn_mega_artisan_forges" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁原版科技 tech_matter_decompressor（由事件 bgbn_tech_chain.1 授予）
+	ai_weight = { weight = 50 }
+}
+tech_bgbn_mega_shipyard_grand_wardrobe = {
+	area = engineering
+	icon = tech_bgbn_mega_shipyard_grand_wardrobe
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { industry }
+	prerequisites = { "tech_bgbn_battleship_class_flagship_stage" "tech_bgbn_mega_artisan_forges" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁原版科技 tech_mega_shipyard（由事件 bgbn_tech_chain.1 授予）
+	ai_weight = { weight = 50 }
+}
+tech_bgbn_stellar_tuning = {
+	area = engineering
+	icon = tech_bgbn_stellar_tuning
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { industry }
+	prerequisites = { "tech_bgbn_climate_sculpting" "tech_bgbn_ftl_signal_broadcasting" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		starbase_collected_system_energy_mult = 0.15	# 星港能源产出 +15%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_aetherophasic_engine_for_special_effects = {
+	area = engineering
+	icon = tech_bgbn_aetherophasic_engine_for_special_effects
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { industry }
+	prerequisites = { "tech_bgbn_jump_drive_grand_entrance" "tech_bgbn_emotion_infused_materials" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_unity_produces_mult = 0.25	# 凝聚力产出 +25%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_zero_point_energy_choreography = {
+	area = engineering
+	icon = tech_bgbn_zero_point_energy_choreography
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { industry }
+	prerequisites = { "tech_bgbn_sentient_metal_for_stage_costumes" "tech_bgbn_advanced_androids" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_energy_produces_mult = 0.20	# 能源产出 +20%（近似“零点能源反应堆的能量 +20%”）
+	}
+	ai_weight = { weight = 50 }
+}
+tech_bgbn_gravitational_wave_communication = {
+	area = engineering
+	icon = tech_bgbn_gravitational_wave_communication
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { industry }
+	prerequisites = { "tech_bgbn_ftl_signal_broadcasting" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		empire_size_mult = -0.05	# 帝国规模 -5%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_autorepairing_hulls = {
+	area = engineering
+	icon = tech_bgbn_autorepairing_hulls
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { industry }
+	prerequisites = { "tech_bgbn_harmonic_shields" "tech_bgbn_sentient_metal_for_stage_costumes" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_hull_regen_add_perc = 0.5	# 舰船每日船体再生 +50%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_dark_matter_thrusters = {
+	area = engineering
+	icon = tech_bgbn_dark_matter_thrusters
+	tier = 4
+	cost = 24000
+	weight = 100
+	category = { industry }
+	prerequisites = { "tech_bgbn_jump_drive_grand_entrance" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_evasion_add = 0.05	# 舰船规避 +5%
+		ship_speed_mult = 0.15	# 舰船速度 +15%
+	}
+	ai_weight = { weight = 50 }
+}
+
+tech_bgbn_spacetime_choreography = {
+	area = engineering
+	icon = tech_bgbn_spacetime_choreography
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { industry }
+	prerequisites = { "tech_bgbn_zero_point_energy_choreography" "tech_bgbn_dark_matter_thrusters" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_evasion_add = 0.15	# 舰船规避 +15%
+	}
+	ai_weight = { weight = 20 }
+}
+
+tech_bgbn_law_tuner = {
+	area = engineering
+	icon = tech_bgbn_law_tuner
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { industry }
+	prerequisites = { "tech_bgbn_stellar_tuning" "tech_bgbn_aetherophasic_engine_for_special_effects" }
+	potential = { has_authority = auth_radiant_harmony }
+	# 解锁星港建筑 bgbn_law_tuner（法则调谐器，见 common/starbase_buildings/bgbn_starbase_buildings.txt）
+	ai_weight = { weight = 20 }
+}
+tech_bgbn_cosmic_string_instrument = {
+	area = engineering
+	icon = tech_bgbn_cosmic_string_instrument
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { industry }
+	prerequisites = { "tech_bgbn_stellar_tuning" "tech_bgbn_gravitational_wave_communication" }
+	potential = { has_authority = auth_radiant_harmony }
+	custom_tooltip = tech_bgbn_cosmic_string_instrument_effect
+	ai_weight = { weight = 20 }
+	# 解锁原版巨型建筑科技 tech_science_nexus（科学枢纽，由事件 bgbn_tech_chain.1 授予）；研究完成时一次性获得 250 暗物质
+}
+tech_bgbn_probability_drum_machine = {
+	area = engineering
+	icon = tech_bgbn_probability_drum_machine
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { industry }
+	prerequisites = { "tech_bgbn_zero_point_energy_choreography" "tech_bgbn_gravitational_wave_communication" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_tracking_add = 20	# 舰船索敌 +20
+	}
+	ai_weight = { weight = 20 }
+}
+
+tech_bgbn_stage_of_existence = {
+	area = engineering
+	icon = tech_bgbn_stage_of_existence
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { industry }
+	prerequisites = { "tech_bgbn_ring_world_the_endless_stage" "tech_bgbn_dyson_sphere_starlight_spotlight" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		all_technology_research_speed = 0.1	# 所有科技研究速度 +10%
+	}
+	ai_weight = { weight = 20 }
+}
+
+tech_bgbn_the_final_curtain_call = {
+	area = engineering
+	icon = tech_bgbn_the_final_curtain_call
+	tier = 5
+	cost = 48000
+	weight = 40
+	is_rare = yes
+	category = { industry }
+	prerequisites = { "tech_bgbn_colossus_the_peacemaker" "tech_bgbn_aetherophasic_engine_for_special_effects" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		all_technology_research_speed = 0.35	# 全科技研究速度 +35%
+		ship_fire_rate_mult = 0.25	# 舰船武器射速 +25%
+		country_unity_produces_mult = 0.50	# 帝国凝聚力产出 +50%
+	}
+	# 另附：所有星球修正 bgbn_grand_astral_stage、所有生物物种特质 trait_bgbn_starlight_resonance；原“立即获胜”已废弃
+	# 自动补挂见 events/bgbn_tech_chain_events.txt（.1/.2/.3）与 common/on_actions/06_bgbn_tech_chain_on_actions.txt
+	ai_weight = { weight = 20 }
+}

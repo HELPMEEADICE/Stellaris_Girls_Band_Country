@@ -1,0 +1,137 @@
+﻿namespace = bgbn_tech_chain
+
+# 科技链解锁原版科技：每次研究完成(on_tech_increased)检查一次，已授予过就不再触发
+country_event = {
+	id = bgbn_tech_chain.1
+	hide_window = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { has_technology = tech_bgbn_cruiser_class_stages NOT = { has_technology = tech_cruisers } }
+			give_technology = { tech = tech_cruisers message = no }
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_orbital_habitat_stages NOT = { has_technology = tech_habitat_1 } }
+			give_technology = { tech = tech_habitat_1 message = no }
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_star_fortress_galactic_expo_center NOT = { has_technology = tech_starbase_4 } }
+			give_technology = { tech = tech_starbase_4 message = no }
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_robotic_dance_troupes NOT = { has_technology = tech_robotic_workers } }
+			give_technology = { tech = tech_robotic_workers message = no }
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_battleship_class_flagship_stage NOT = { has_technology = tech_battleships } }
+			give_technology = { tech = tech_battleships message = no }
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_advanced_androids NOT = { has_technology = tech_droid_workers } }
+			give_technology = { tech = tech_droid_workers message = no }
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_jump_drive_grand_entrance NOT = { has_technology = tech_jump_drive_1 } }
+			give_technology = { tech = tech_jump_drive_1 message = no }
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_citadel_the_aesthetic_fortress NOT = { has_technology = tech_starbase_5 } }
+			give_technology = { tech = tech_starbase_5 message = no }
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_titan_class_mobile_pantheon NOT = { has_technology = tech_titans } }
+			give_technology = { tech = tech_titans message = no }
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_colossus_the_peacemaker NOT = { has_technology = tech_colossus } }
+			give_technology = { tech = tech_colossus message = no }
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_ring_world_the_endless_stage NOT = { has_technology = tech_ring_world } }
+			give_technology = { tech = tech_ring_world message = no }
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_dyson_sphere_starlight_spotlight NOT = { has_technology = tech_dyson_sphere } }
+			give_technology = { tech = tech_dyson_sphere message = no }
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_matter_decompressor_encore_reclamation NOT = { has_technology = tech_matter_decompressor } }
+			give_technology = { tech = tech_matter_decompressor message = no }
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_mega_shipyard_grand_wardrobe NOT = { has_technology = tech_mega_shipyard } }
+			give_technology = { tech = tech_mega_shipyard message = no }
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_the_final_curtain_call NOT = { has_country_flag = bgbn_grand_astral_stage_done } }
+			every_owned_planet = { add_modifier = { modifier = bgbn_grand_astral_stage permanent = yes } }
+			set_country_flag = bgbn_grand_astral_stage_done
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_the_final_curtain_call NOT = { has_country_flag = bgbn_starlight_resonance_done } }
+			every_owned_species = {
+				limit = { is_archetype = BIOLOGICAL NOT = { has_trait = trait_bgbn_starlight_resonance } }
+				add_trait = trait_bgbn_starlight_resonance
+			}
+			set_country_flag = bgbn_starlight_resonance_done
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_final_stage_a_cosmic_string NOT = { has_technology = tech_mega_art } }
+			give_technology = { tech = tech_mega_art message = no }
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_the_galactic_dome NOT = { has_technology = tech_galactic_halls } }
+			give_technology = { tech = tech_galactic_halls message = no }
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_cosmic_string_instrument NOT = { has_technology = tech_science_nexus } }
+			give_technology = { tech = tech_science_nexus message = no }
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_cosmic_string_instrument NOT = { has_country_flag = bgbn_cosmic_string_dm_done } }
+			add_resource = { sr_dark_matter = 250 }
+			set_country_flag = bgbn_cosmic_string_dm_done
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_five_dimensional_sheet_music NOT = { has_country_flag = bgbn_five_dimensional_windfall_done } }
+			add_modifier = { modifier = bgbn_five_dimensional_windfall days = 90 }
+			set_country_flag = bgbn_five_dimensional_windfall_done
+		}
+	}
+}
+# 每种星球每月检查一次（on_colony_monthly_pulse，星球 scope）：已研究最终谢幕且尚未拥有修正的星球自动补挂
+# 覆盖新殖民、征服/转移、事件获得等所有途径，不再依赖不存在的 on_colony_established 钩子
+planet_event = {
+	id = bgbn_tech_chain.2
+	hide_window = yes
+	is_triggered_only = yes
+	trigger = {
+		exists = owner
+		owner = { has_technology = tech_bgbn_the_final_curtain_call }
+		NOT = { has_modifier = bgbn_grand_astral_stage }
+	}
+	immediate = {
+		add_modifier = { modifier = bgbn_grand_astral_stage permanent = yes }
+	}
+}
+
+# 每月国家脉冲（on_monthly_pulse_country，国家 scope）：研究「最终谢幕」之后新加入帝国的物种/新取得的星球自动补挂
+country_event = {
+	id = bgbn_tech_chain.3
+	hide_window = yes
+	is_triggered_only = yes
+	trigger = {
+		has_technology = tech_bgbn_the_final_curtain_call
+	}
+	immediate = {
+		every_owned_species = {
+			limit = { is_archetype = BIOLOGICAL NOT = { has_trait = trait_bgbn_starlight_resonance } }
+			add_trait = trait_bgbn_starlight_resonance
+		}
+		every_owned_planet = {
+			limit = { NOT = { has_modifier = bgbn_grand_astral_stage } }
+			add_modifier = { modifier = bgbn_grand_astral_stage permanent = yes }
+		}
+	}
+}

@@ -1,0 +1,46 @@
+﻿namespace = bgbn_espionage
+
+# 叙事侵蚀 · 第一阶段
+espionage_operation_event = {
+	id = bgbn_espionage.1
+	title = bgbn_espionage.1.title
+	desc = bgbn_espionage.1.desc
+	espionage_operation = yes
+	picture = GFX_evt_smear_campaign
+	show_sound = event_default
+	is_triggered_only = yes
+	option = { name = ACKNOWLEDGED }
+}
+
+# 叙事侵蚀 · 第二阶段
+espionage_operation_event = {
+	id = bgbn_espionage.2
+	title = bgbn_espionage.2.title
+	desc = bgbn_espionage.2.desc
+	espionage_operation = yes
+	picture = GFX_evt_smear_campaign
+	show_sound = event_default
+	is_triggered_only = yes
+	option = { name = ACKNOWLEDGED }
+}
+
+# 叙事侵蚀 · 第三阶段（完成：对目标帝国施加 debuff）
+espionage_operation_event = {
+	id = bgbn_espionage.3
+	title = bgbn_espionage.3.title
+	desc = bgbn_espionage.3.desc
+	espionage_operation = yes
+	picture = GFX_evt_smear_campaign
+	show_sound = event_default
+	is_triggered_only = yes
+	immediate = {
+		set_espionage_operation_progress_locked = yes
+		target = {
+			add_modifier = { modifier = bgbn_narrative_erosion_debuff days = 720 }
+		}
+	}
+	option = { name = ACKNOWLEDGED }
+	after = {
+		set_espionage_operation_progress_locked = no
+	}
+}

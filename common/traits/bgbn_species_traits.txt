@@ -1,4 +1,4 @@
-#物种特质文件
+﻿#物种特质文件
 trait_bgbn_first_glowing = {
 	cost = 0
 	icon = "1"
@@ -23,5 +23,23 @@ trait_bgbn_first_glowing = {
 	}
 	slave_cost = {
 		energy = 1500
+	}
+}
+
+# ==================== 科技链：最终谢幕（tech_bgbn_the_final_curtain_call）====================
+trait_bgbn_starlight_resonance = {
+	cost = 0
+	icon = "1"
+	initial = no
+	randomized = no
+	species_potential_add = { always = no }
+	species_possible_remove = { always = no }
+	species_possible_merge_add = { always = yes }
+	allowed_archetypes = { BIOLOGICAL }
+	tags = { organic positive pop_output }
+	modifier = {
+		pop_happiness = 0.25	#人口幸福度 +25%
+		pop_amenities_usage_mult = -0.30	#人口舒适度消耗 -30%
+		planet_jobs_produces_mult = 0.20	#所有岗位资源产出 +20%
 	}
 }

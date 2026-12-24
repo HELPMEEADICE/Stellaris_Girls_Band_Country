@@ -1,0 +1,56 @@
+﻿# ==================== 科技链：叙事侵蚀（tech_bgbn_narrative_weaponry 解锁）====================
+# 仿原版 operation_smear_campaign 结构；成功后在 720 天内对目标帝国施加 bgbn_narrative_erosion_debuff
+operation_bgbn_narrative_erosion = {
+	target = none
+	categories = { op_cat_manipulation }
+	picture = GFX_evt_smear_campaign
+	desc = operation_bgbn_narrative_erosion_desc
+	stages = 3
+
+	resources = {
+		category = operations
+		cost = {
+			influence = 75
+		}
+		upkeep = {
+			energy = 8
+		}
+	}
+
+	spy_power_cost = 45
+	potential = {
+		has_nemesis = yes
+		owner = {
+			has_technology = tech_bgbn_narrative_weaponry
+		}
+		target = { is_country_type = default }
+	}
+	allow = {
+		target = {
+			is_fallen_empire = no
+			NOT = { has_modifier = bgbn_narrative_erosion_debuff }
+		}
+		custom_tooltip = {
+			is_running_espionage_operation = no
+			fail_text = operation_one_at_a_time
+		}
+	}
+	stage = {
+		difficulty = 8
+		icon = GFX_espionage_chapter_icon_document
+		event = bgbn_espionage.1
+	}
+	stage = {
+		difficulty = 8
+		icon = GFX_espionage_chapter_icon_motion
+		event = bgbn_espionage.2
+	}
+	stage = {
+		difficulty = 8
+		icon = GFX_espionage_chapter_icon_success
+		event = bgbn_espionage.3
+	}
+	on_roll_failed = {
+		standard_espionage_operation_on_roll_failed = { RANDOM_EVENTS = operation_random_events_generic }
+	}
+}

@@ -1,4 +1,4 @@
-#各种普通事件修正文件 通用国家修正图标gfx/interface/icons/modifiers/bgbn_modifiers_general_icon_kirakira.dds  国家修正是25x25左右的图标，一般是25x25
+﻿#各种普通事件修正文件 通用国家修正图标gfx/interface/icons/modifiers/bgbn_modifiers_general_icon_kirakira.dds  国家修正是25x25左右的图标，一般是25x25
 #通用星球修正图标gfx/interface/icons/planet_modifiers/bgbn_planets_modifiers_general_icon_kirakira.dds 星球修正图标颜色icon_frame = 1(绿色) 2（黄色） 3（红色） 星球图标是60x60图标文件里面54直径的圆形
 #国家修正
 
@@ -201,4 +201,42 @@ bgbn_violavirus_91 = {
 	icon = "gfx/interface/icons/modifiers/bgbn_modifiers_general_icon_kirakira.dds"
 	pop_government_ethic_attraction = 0.25
 	planet_stability_add = 10
+}
+
+# ==================== 科技链：奇观剧场（tech_bgbn_spectacle_theater）====================
+
+bgbn_spectacle_concert_afterglow = {
+	icon = "gfx/interface/icons/modifiers/bgbn_modifiers_general_icon_kirakira.dds"
+	pop_happiness = 0.10
+	planet_jobs_unity_produces_mult = 0.20
+	planet_amenities_add = 50
+}
+
+# ==================== 科技链：重写人设 / 最终谢幕 ====================
+
+bgbn_rewritten_persona_attraction = {
+	icon = "gfx/interface/icons/modifiers/bgbn_modifiers_general_icon_kirakira.dds"
+	pop_ethic_egalitarian_attraction_mult = 0.80
+	pop_ethic_xenophile_attraction_mult = 0.60
+	pop_ethic_pacifist_attraction_mult = 0.50
+	pop_ethic_materialist_attraction_mult = 0.40
+	pop_ethic_spiritualist_attraction_mult = 0.30
+}
+
+bgbn_grand_astral_stage = {
+	icon = "gfx/interface/icons/modifiers/bgbn_modifiers_general_icon_kirakira.dds"
+	planet_stability_add = 15
+	planet_jobs_produces_mult = 0.20
+	planet_amenities_mult = 0.35
+}
+
+# ==================== 科技链：五维乐谱 / 叙事侵蚀 ====================
+bgbn_five_dimensional_windfall = {
+	icon = "gfx/interface/icons/modifiers/bgbn_modifiers_general_icon_kirakira.dds"
+	all_technology_research_speed = 2.0	# 全科技研究速度 +200%（一次性研究加成，持续 90 天）
+}
+bgbn_narrative_erosion_debuff = {
+	icon = "gfx/interface/icons/modifiers/bgbn_modifiers_general_icon_kirakira.dds"
+	planet_stability_add = -20	# 行星稳定度 -20
+	country_unity_produces_mult = -0.30	# 帝国凝聚力产出 -30%
 }

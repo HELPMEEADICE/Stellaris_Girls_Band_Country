@@ -1,4 +1,4 @@
-#恒星基地组件（需要绑定建筑）
+﻿#恒星基地组件（需要绑定建筑）
 
 utility_component_template = {
 	key = "bgbn_ultra_high_energy_stellar_excitation_experimental_facility"
@@ -65,4 +65,31 @@ utility_component_template = {
 	}
 }
 
+# ==================== 科技链：法则调谐器（tech_bgbn_law_tuner）====================
 
+utility_component_template = {
+	key = "bgbn_law_tuner"
+	size = medium
+	icon = "GFX_bgbn_law_tuner_aura"
+	icon_frame = 1
+	power = 0
+
+	friendly_aura = {
+		name = "aura_bgbn_law_tuner"
+		system_wide = yes
+
+		stack_info = {
+			id = friendly_law_tuner_aura
+			priority = 10
+		}
+
+		modifier = {
+			ship_fire_rate_mult = 0.15	#舰船攻击速度
+			ship_weapon_damage = 0.15	#舰船伤害
+			ship_shield_mult = 0.15	#护盾承受值
+			ship_armor_mult = 0.15	#装甲值
+			ship_hull_mult = 0.15	#船体值
+			ship_speed_mult = 0.10	#亚空间航速
+		}
+	}
+}

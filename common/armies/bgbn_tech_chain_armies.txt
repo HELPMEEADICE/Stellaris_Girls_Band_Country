@@ -1,0 +1,28 @@
+﻿# 科技链：音波坦克（tech_bgbn_army）
+bgbn_sonic_tank = {
+	damage = 1.60
+	health = 1.40
+	morale = 1.00
+	morale_damage = 1.20
+	collateral_damage = 0.80
+	war_exhaustion = 1.00
+	time = 120
+	icon = GFX_army_type_bgbn_sonic_tank
+	prerequisites = { "tech_bgbn_terraforming_acoustics" }
+	resources = {
+		category = armies
+		cost = {
+			minerals = 150
+		}
+		upkeep = {
+			energy = 2
+		}
+	}
+	potential = {
+		exists = owner
+		owner = { has_authority = auth_radiant_harmony }
+	}
+	ai_weight = {
+		weight = 100
+	}
+}

@@ -1,0 +1,19 @@
+﻿# 科技链 on_actions（原版 4.6.2 有效钩子）
+on_tech_increased = {
+	events = {
+		bgbn_tech_chain.1
+	}
+}
+
+# 旧版写的 on_colony_established 在原版 4.6.2 不存在，已改成星球月度脉冲
+on_colony_monthly_pulse = {
+	events = {
+		bgbn_tech_chain.2
+	}
+}
+
+on_monthly_pulse_country = {
+	events = {
+		bgbn_tech_chain.3
+	}
+}

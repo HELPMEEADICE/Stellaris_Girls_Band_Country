@@ -1,4 +1,4 @@
-building_114514 = {
+﻿building_114514 = {
 	base_buildtime = 360
 	can_build = yes
 	can_demolish = yes
@@ -113,4 +113,190 @@ building_350234 = {
 			energy = 30
 		}
     }
+}
+
+# ==================== 科技链：新建筑（tech_bgbn_*）====================
+
+
+building_bgbn_holo_pleasure_theater = {
+	base_buildtime = 360
+	can_build = yes
+	icon = building_bgbn_holo_pleasure_theater
+	can_demolish = yes
+
+	category = amenity
+	building_sets = {
+		entertainment
+	}
+
+	potential = {
+		exists = owner
+		owner = {
+			has_authority = auth_radiant_harmony
+			has_technology = tech_bgbn_entertainment_zoning
+		}
+	}
+
+	planet_modifier = {
+		planet_jobs_unity_produces_mult = 0.10
+		pop_happiness = 0.05
+		planet_amenities_add = 20
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			energy = 400
+			minerals = 200
+		}
+		upkeep = {
+			energy = 2
+		}
+	}
+}
+
+building_bgbn_merchandise_mega_factory = {
+	base_buildtime = 360
+	can_build = yes
+	icon = building_bgbn_merchandise_mega_factory
+	can_demolish = yes
+
+	category = manufacturing
+	building_sets = {
+		factory
+	}
+
+	potential = {
+		exists = owner
+		owner = {
+			has_authority = auth_radiant_harmony
+			has_technology = tech_bgbn_giga_scale_3d_printing
+		}
+	}
+
+	planet_modifier = {
+		planet_jobs_consumer_goods_produces_mult = 0.15
+		planet_jobs_produces_mult = 0.05
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			minerals = 300
+			energy = 150
+		}
+		upkeep = {
+			energy = 2
+		}
+	}
+}
+
+building_bgbn_immersive_experience_center = {
+	base_buildtime = 360
+	can_build = yes
+	icon = building_bgbn_immersive_experience_center
+	can_demolish = yes
+
+	category = unity
+	building_sets = {
+		unity
+	}
+
+	potential = {
+		exists = owner
+		owner = {
+			has_authority = auth_radiant_harmony
+			has_technology = tech_bgbn_holo_immersive_theaters
+		}
+	}
+
+	planet_modifier = {
+		planet_jobs_unity_produces_mult = 0.15
+		planet_amenities_add = 30
+		pop_happiness = 0.05
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			energy = 350
+			minerals = 200
+		}
+		upkeep = {
+			energy = 2
+		}
+	}
+}
+
+building_bgbn_mega_artisan_forge = {
+	base_buildtime = 360
+	can_build = yes
+	icon = building_bgbn_mega_artisan_forge
+	can_demolish = yes
+
+	category = manufacturing
+	building_sets = {
+		foundry
+	}
+
+	potential = {
+		exists = owner
+		owner = {
+			has_authority = auth_radiant_harmony
+			has_technology = tech_bgbn_mega_artisan_forges
+		}
+	}
+
+	planet_modifier = {
+		planet_jobs_alloys_produces_mult = 0.20
+		planet_jobs_consumer_goods_produces_mult = 0.10
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			minerals = 400
+			alloys = 100
+		}
+		upkeep = {
+			energy = 2
+		}
+	}
+}
+
+building_bgbn_rendering_core = {
+	base_buildtime = 360
+	can_build = yes
+	icon = building_bgbn_rendering_core
+	can_demolish = yes
+
+	category = research
+	building_sets = {
+		research
+	}
+
+	potential = {
+		exists = owner
+		owner = {
+			has_authority = auth_radiant_harmony
+			has_technology = tech_bgbn_planetary_computer_for_special_effects
+		}
+	}
+
+	planet_modifier = {
+		planet_jobs_physics_research_produces_mult = 0.15
+		planet_jobs_society_research_produces_mult = 0.15
+		planet_jobs_engineering_research_produces_mult = 0.15
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			energy = 400
+			minerals = 250
+		}
+		upkeep = {
+			energy = 2
+		}
+	}
 }

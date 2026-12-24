@@ -1,4 +1,4 @@
-#恒星基地建筑
+﻿#恒星基地建筑
 
 ultra_high_energy_stellar_excitation_experimental_facility = {
 	icon = ""
@@ -61,4 +61,36 @@ resonance_enhancement_system = {
 		weight = 1000
 	}
 
+}
+
+# ==================== 科技链：法则调谐器（tech_bgbn_law_tuner）====================
+
+bgbn_law_tuner = {
+	icon = "GFX_bgbn_law_tuner"
+	construction_days = 360
+
+	potential = {
+		exists = owner
+		owner = { has_technology = tech_bgbn_law_tuner }
+		is_space_citadel = no
+	}
+
+	resources = {
+		category = starbase_buildings
+		cost = {
+			alloys = 800
+			unity = 500
+		}
+		upkeep = {
+			energy = 60
+			unity = 30
+		}
+	}
+
+	equipped_component = "bgbn_law_tuner"
+	show_in_tech = "tech_bgbn_law_tuner"
+
+	ai_weight = {
+		weight = 1000
+	}
 }

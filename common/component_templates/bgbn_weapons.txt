@@ -1,0 +1,191 @@
+﻿# ==================== 科技链新武器（133 演唱会激光 / 134 谐振鱼雷 / 153 共振裂解炮）====================
+# 数值在 common/component_templates/weapon_components.csv 追加区；组件集见 common/component_sets/bgbn_weapon_component_sets.txt
+
+# ---------- 演唱会激光（S / M / L）：能量武器，索敌高、伤害浮动大 ----------
+weapon_component_template = {
+	key = "SMALL_BGB_CONCERT_LASER"
+	size = small
+	type = instant
+	icon = "GFX_ship_part_laser_3"
+	icon_frame = 1
+	power = -12
+	potential = {
+		from = { country_uses_bio_ships = no }
+	}
+	show_tech_unlock_if = { country_uses_bio_ships = no }
+	prerequisites = { "tech_bgbn_concert_grade_laser_systems" }
+	component_set = "BGB_CONCERT_LASER"
+	projectile_gfx = "uv_laser_s"
+	tags = {
+		weapon_type_energy
+		s_slot
+	}
+	ai_tags = {
+		weapon_role_anti_armor
+		gunship
+		gunship_stealth
+	}
+	resources = {
+		category = ship_components
+		cost = { alloys = @s_t3_cost }
+		upkeep = {
+			energy = @s_t3_upkeep_energy
+			alloys = @s_t3_upkeep_alloys
+		}
+	}
+}
+
+weapon_component_template = {
+	key = "MEDIUM_BGB_CONCERT_LASER"
+	size = medium
+	type = instant
+	icon = "GFX_ship_part_laser_3"
+	icon_frame = 1
+	power = -26
+	potential = {
+		from = { country_uses_bio_ships = no }
+	}
+	show_tech_unlock_if = { country_uses_bio_ships = no }
+	prerequisites = { "tech_bgbn_concert_grade_laser_systems" }
+	component_set = "BGB_CONCERT_LASER"
+	projectile_gfx = "uv_laser_m"
+	tags = {
+		weapon_type_energy
+		m_slot
+	}
+	ai_tags = {
+		weapon_role_anti_armor
+		gunship
+		gunship_stealth
+	}
+	resources = {
+		category = ship_components
+		cost = { alloys = @m_t3_cost }
+		upkeep = {
+			energy = @m_t3_upkeep_energy
+			alloys = @m_t3_upkeep_alloys
+		}
+	}
+}
+
+weapon_component_template = {
+	key = "LARGE_BGB_CONCERT_LASER"
+	size = large
+	type = instant
+	icon = "GFX_ship_part_laser_3"
+	icon_frame = 1
+	power = -60
+	potential = {
+		from = { country_uses_bio_ships = no }
+	}
+	show_tech_unlock_if = { country_uses_bio_ships = no }
+	prerequisites = { "tech_bgbn_concert_grade_laser_systems" }
+	component_set = "BGB_CONCERT_LASER"
+	projectile_gfx = "uv_laser_l"
+	tags = {
+		weapon_type_energy
+		l_slot
+	}
+	ai_tags = {
+		weapon_role_anti_armor
+		artillery
+		artillery_stealth
+	}
+	resources = {
+		category = ship_components
+		cost = { alloys = @l_t3_cost }
+		upkeep = {
+			energy = @l_t3_upkeep_energy
+			alloys = @l_t3_upkeep_alloys
+		}
+	}
+}
+
+# ---------- 谐振鱼雷（G 槽）：不穿透护盾，对护盾倍率极高、对船体倍率很低 ----------
+weapon_component_template = {
+	key = "BGB_RESONANCE_TORPEDO"
+	size = torpedo
+	entity = "turret_torpedo_entity"
+	icon = "GFX_ship_part_torpedo_1"
+	icon_frame = 1
+	type = missile
+	power = -48
+	firing_arc = 25.0
+	prerequisites = { "tech_bgbn_resonance_torpedoes" }
+	component_set = "BGB_RESONANCE_TORPEDO"
+	projectile_gfx = "large_torpedo"
+	tags = {
+		weapon_type_explosive
+		g_slot
+	}
+	ai_tags = {
+		weapon_role_anti_shield
+		explosive
+		explosive_stealth
+	}
+	potential = {
+		ship_uses_mauler_components = no
+		ship_uses_harbinger_components = no
+	}
+	resources = {
+		category = ship_components
+		cost = { alloys = @m_t3_cost }
+		upkeep = {
+			energy = @m_t3_upkeep_energy
+			alloys = @m_t3_upkeep_alloys
+		}
+	}
+}
+
+# ---------- 共振裂解炮（T 槽）：完全穿透护盾与装甲，直击船体 ----------
+weapon_component_template = {
+	key = "BGB_RESONANCE_CRACKER_CANNON"
+	size = titanic
+	type = instant
+	prio_projectile = yes
+	icon = "GFX_ship_part_perdition_beam"
+	icon_frame = 1
+	power = -450
+	use_ship_main_target = no
+	prerequisites = { "tech_bgbn_resonance_cracker_cannon" }
+	component_set = "BGB_RESONANCE_CRACKER_CANNON"
+	projectile_gfx = "perdition_beam"
+	tags = {
+		weapon_type_energy
+		weapon_role_artillery
+		t_slot
+	}
+	ai_tags = {
+		weapon_role_artillery
+		artillery
+		artillery_stealth
+	}
+	potential = {
+		ship_uses_titan_components = yes
+	}
+	resources = {
+		category = ship_components
+		cost = {
+			alloys = @titanic_t6_cost
+			rare_crystals = @titanic_t6_rare
+		}
+		upkeep = {
+			alloys = @titanic_t6_upkeep_alloys
+			energy = @titanic_t6_upkeep_energy
+		}
+	}
+	target_weights = {
+		titan = 3
+		battleship = 2
+		stinger_stage_1 = 1.5
+		stinger_stage_2 = 2
+		stinger_stage_3 = 2
+	}
+	ai_weight = {
+		weight = 1
+		modifier = {
+			factor = 0.0
+			no_resource_for_component = { RESOURCE = rare_crystals }
+		}
+	}
+}

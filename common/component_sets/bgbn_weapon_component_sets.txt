@@ -1,0 +1,18 @@
+﻿# ==================== 科技链新武器 · 组件集（图标沿用原版 GFX）====================
+component_set = {
+	key = "BGB_CONCERT_LASER"
+	icon = "GFX_ship_part_laser_3"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "BGB_RESONANCE_TORPEDO"
+	icon = "GFX_ship_part_torpedo_1"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "BGB_RESONANCE_CRACKER_CANNON"
+	icon = "GFX_ship_part_perdition_beam"
+	icon_frame = 1
+}

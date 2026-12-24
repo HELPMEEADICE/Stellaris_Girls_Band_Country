@@ -1,0 +1,54 @@
+﻿# 科技链配套决议（由 tech_bgbn_spectacle_theater 解锁）
+
+decision_bgbn_hold_spectacle_concert = {
+	owned_planets_only = yes
+	sound = event_administrative_work
+	icon = decision_resources
+	resources = {
+		category = decisions
+		cost = {
+			energy = 500
+			unity = 100
+		}
+	}
+	potential = {
+		owner = {
+			is_ai = no
+			has_authority = auth_radiant_harmony
+			has_technology = tech_bgbn_spectacle_theater
+		}
+	}
+	allow = {
+		NOT = { has_modifier = bgbn_spectacle_concert_afterglow }
+	}
+	effect = {
+		add_modifier = { modifier = bgbn_spectacle_concert_afterglow days = 720 }
+	}
+	ai_weight = {
+		weight = 0
+	}
+}
+
+decision_bgbn_rewrite_persona = {
+	icon = decision_events
+	resources = {
+		category = decisions
+		cost = {
+			unity = 500
+		}
+	}
+	potential = {
+		owner = {
+			is_ai = no
+			has_authority = auth_radiant_harmony
+			has_technology = tech_bgbn_rewriting_the_persona
+		}
+	}
+	allow = {
+		NOT = { has_modifier = bgbn_rewritten_persona_attraction }
+	}
+	effect = {
+		add_modifier = { modifier = bgbn_rewritten_persona_attraction days = 720 }
+	}
+	ai_weight = { weight = 0 }
+}
