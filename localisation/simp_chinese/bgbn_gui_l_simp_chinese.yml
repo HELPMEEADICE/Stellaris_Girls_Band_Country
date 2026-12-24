@@ -17,7 +17,7 @@
  bgbn_nav_empty_tip: "这一页还没做"
  bgbn_global_header: "全局设置"
  bgbn_setting_placeholder: "（设置项以后加）"
- bgbn_setting_placeholder_tip: "这一格先占着，以后放本局设置"
+ bgbn_setting_placeholder_tip: "本ui仅测试，暂无实际功能"
  bgbn_tap_to_start: "TAP TO START"
  bgbn_open_setting: "打开本局设置"
  bgbn_open_setting_desc: "重新打开大少女乐团国的本局设置界面。"
