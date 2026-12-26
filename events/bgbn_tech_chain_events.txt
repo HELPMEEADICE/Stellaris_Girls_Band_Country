@@ -98,6 +98,60 @@ country_event = {
 			add_modifier = { modifier = bgbn_five_dimensional_windfall days = 90 }
 			set_country_flag = bgbn_five_dimensional_windfall_done
 		}
+		if = {
+			limit = { has_technology = tech_bgbn_primordial_kesshou_advent NOT = { has_country_flag = bgbn_popy_awakened } }
+			set_country_flag = bgbn_popy_awakened
+			set_country_flag = bgbn_POPY
+			if = {
+				limit = { NOT = { any_owned_leader = { has_leader_flag = bgbn_popy } } }
+				country_event = { id = bgbn_popy.0 }
+			}
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_violet_rose_command NOT = { has_country_flag = bgbn_rose_awakened } }
+			set_country_flag = bgbn_rose_awakened
+			if = {
+				limit = { NOT = { any_owned_leader = { has_leader_flag = bgbn_rose } } }
+				country_event = { id = bgbn_yumenokessho.0 }
+			}
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_pastel_grace_physics NOT = { has_country_flag = bgbn_pastel_awakened } }
+			set_country_flag = bgbn_pastel_awakened
+			if = {
+				limit = { NOT = { any_owned_leader = { has_leader_flag = bgbn_pastel } } }
+				country_event = { id = bgbn_yumenokessho.1 }
+			}
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_genesis_halo_matrix NOT = { has_country_flag = bgbn_halo_awakened } }
+			set_country_flag = bgbn_halo_awakened
+			if = {
+				limit = { NOT = { any_owned_leader = { has_leader_flag = bgbn_halo } } }
+				country_event = { id = bgbn_yumenokessho.2 }
+			}
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_crimson_phantasm_projection NOT = { has_country_flag = bgbn_aver_awakened } }
+			set_country_flag = bgbn_aver_awakened
+			if = {
+				limit = { NOT = { any_owned_leader = { has_leader_flag = bgbn_aver } } }
+				country_event = { id = bgbn_yumenokessho.3 }
+			}
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_galactic_canvas_projection NOT = { has_country_flag = bgbn_mew_awakened } }
+			set_country_flag = bgbn_mew_awakened
+			if = {
+				limit = { NOT = { any_owned_leader = { has_leader_flag = bgbn_mew } } }
+				country_event = { id = bgbn_yumenokessho.4 }
+			}
+		}
+		if = {
+			limit = { has_technology = tech_bgbn_kesshou_harmonics_symphony NOT = { has_country_flag = bgbn_yumenokessho_mass_done } }
+			set_country_flag = bgbn_yumenokessho_mass_done
+			country_event = { id = bgbn_yumenokessho.10 }
+		}
 	}
 }
 # 每种星球每月检查一次（on_colony_monthly_pulse，星球 scope）：已研究最终谢幕且尚未拥有修正的星球自动补挂
@@ -132,6 +186,68 @@ country_event = {
 		every_owned_planet = {
 			limit = { NOT = { has_modifier = bgbn_grand_astral_stage } }
 			add_modifier = { modifier = bgbn_grand_astral_stage permanent = yes }
+		}
+	}
+}
+
+# 每月星球脉冲兜底：梦结塑造所/圣堂与原版机械组装厂（含升级）互斥，保留梦结建筑
+planet_event = {
+	id = bgbn_tech_chain.4
+	hide_window = yes
+	is_triggered_only = yes
+	trigger = {
+		exists = owner
+		OR = {
+			has_building = building_bgbn_dual_architecture_atelier
+			has_building = building_bgbn_harmonic_sanctuary
+		}
+		OR = {
+			has_building = building_robot_assembly_plant
+			has_building = building_robot_assembly_complex
+		}
+	}
+	immediate = {
+		if = {
+			limit = { has_building = building_robot_assembly_plant }
+			remove_building = building_robot_assembly_plant
+		}
+		if = {
+			limit = { has_building = building_robot_assembly_complex }
+			remove_building = building_robot_assembly_complex
+		}
+	}
+}
+
+
+# 建筑完成/升级当刻立即兜底互斥：保留梦结建筑，移除原版机械组装厂/复合体（月度脉冲 .4 继续兜底）
+carrier_event = {
+	id = bgbn_tech_chain.5
+	hide_window = yes
+	is_triggered_only = yes
+	trigger = {
+		OR = {
+			last_building_changed = building_robot_assembly_plant
+			last_building_changed = building_robot_assembly_complex
+			last_building_changed = building_bgbn_dual_architecture_atelier
+			last_building_changed = building_bgbn_harmonic_sanctuary
+		}
+		OR = {
+			has_building = building_bgbn_dual_architecture_atelier
+			has_building = building_bgbn_harmonic_sanctuary
+		}
+		OR = {
+			has_building = building_robot_assembly_plant
+			has_building = building_robot_assembly_complex
+		}
+	}
+	immediate = {
+		if = {
+			limit = { has_building = building_robot_assembly_plant }
+			remove_building = building_robot_assembly_plant
+		}
+		if = {
+			limit = { has_building = building_robot_assembly_complex }
+			remove_building = building_robot_assembly_complex
 		}
 	}
 }

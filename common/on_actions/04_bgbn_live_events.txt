@@ -22,5 +22,11 @@ on_monthly_pulse_country = {
 		3 = bgbn_ramdom_live.6
 		3 = bgbn_ramdom_live.7
 		3 = bgbn_ramdom_live.8
+		3 = bgbn_ramdom_live.9
+		4 = bgbn_ramdom_live.10
+		5 = bgbn_ramdom_live.11
+		5 = bgbn_ramdom_live.13
+		4 = bgbn_ramdom_live.15
+		5 = bgbn_ramdom_live.16
 	}
 }

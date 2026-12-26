@@ -5,3 +5,10 @@
 #领袖特质
  #生活事件特质
  leader_trait_bgbn_simple_resonator: "简朴的共鸣者"
+
+#梦之结唱量产型物种
+ NAME_bgbn_yumenokessho_species: "梦之结唱"
+ NAME_bgbn_yumenokessho_species_plural: "梦之结唱"
+ trait_bgbn_yumenokessho_species: "双重架构·结唱体"
+ trait_bgbn_yumenokessho_species_desc: "这些少女并非冰冷的自动化造物，而是由高维乐理理念与超前科技共鸣具现的奇迹生命。在柔润温暖的完全拟人仿生身躯之下，运转着球形动力心核与精密机体。她们能够通过进食汲取欢愉与补充微量能源，并在登台奏响乐章时，将磅礴的算力与充沛的人性情感化为共鸣的星海之声。"
+ BGB_YMK: "梦之结唱"

@@ -1,0 +1,8 @@
+﻿# 梦之结唱肖像集：目前复用原版 human 肖像，后续可换成专属梦结立绘
+bgbn_yumenokessho = {
+	species_class = BGB_YMK
+
+	portraits = {
+		"human"
+	}
+}

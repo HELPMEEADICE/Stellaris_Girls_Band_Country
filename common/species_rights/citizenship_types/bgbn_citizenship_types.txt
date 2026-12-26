@@ -1,0 +1,21 @@
+﻿# 梦之结唱专属公民权（只对量产梦结物种生效；不等同于给所有机器人 AI 全权）
+citizenship_bgbn_yumenokessho_full = {
+	is_full_citizenship = yes
+
+	potential = {
+		exists = from
+		has_species_flag = bgbn_yumenokessho_mass_produced
+		from = {
+			is_gestalt = no
+		}
+	}
+
+	allow = {
+		hidden_trigger = { exists = from }
+		is_sapient = yes
+	}
+
+	ai_will_do = {
+		factor = 0
+	}
+}

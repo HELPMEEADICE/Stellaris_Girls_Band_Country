@@ -43,3 +43,54 @@ trait_bgbn_starlight_resonance = {
 		planet_jobs_produces_mult = 0.20	#所有岗位资源产出 +20%
 	}
 }
+
+# ==================== 科技链：梦之结唱量产（tech_bgbn_kesshou_harmonics_symphony）====================
+# 量产型梦之结唱：明显弱于 POPY/ROSE 等唯一领袖，仅是可组装人口物种
+
+# ==================== 科技链：梦之结唱量产（tech_bgbn_kesshou_harmonics_symphony）====================
+# 量产型梦之结唱专属物种特质（单一主特质，取代原版机械体与旧四散装特质）
+# 说明：不写 pop_demotion_time_mult=-0.50——4.6.2 的 script_documentation/modifiers.log 无此 key；其余效果可用
+trait_bgbn_yumenokessho_species = {
+	cost = 0
+	icon = "1"
+	initial = no
+	randomized = no
+	species_potential_add = { always = no }
+	species_possible_remove = { always = no }
+	species_possible_merge_add = { always = yes }
+	allowed_archetypes = { BGB_YUMK }
+	tags = { organic positive }
+	modifier = {
+		pop_happiness = 0.10	# 人口幸福度 +10%
+		planet_jobs_produces_mult = 0.05	# 全岗位产出 +5%
+		planet_jobs_specialist_produces_mult = 0.05	# 专家岗位产出额外 +5%
+		pop_bonus_workforce_mult = 0.05	# 人口基础劳动力 +5%
+		army_damage_mult = 0.25	# 陆军伤害 +25%
+		pop_amenities_usage_mult = 0.15	# 人口舒适度消耗 +15%
+		# 双重维护费：每个梦结人口额外消耗 1 能量币 + 1 食物（按人口阶层分别加）
+		pop_category_workers_energy_upkeep_add = 1.0
+		pop_category_workers_food_upkeep_add = 1.0
+		pop_category_specialists_energy_upkeep_add = 1.0
+		pop_category_specialists_food_upkeep_add = 1.0
+		pop_category_rulers_energy_upkeep_add = 1.0
+		pop_category_rulers_food_upkeep_add = 1.0
+		pop_category_civilians_energy_upkeep_add = 1.0
+		pop_category_civilians_food_upkeep_add = 1.0
+		pop_category_precursor_energy_upkeep_add = 1.0
+		pop_category_precursor_food_upkeep_add = 1.0
+	}
+
+	# 按物种控制普通梦结领袖池候选权重（4.6.2）：庇护/同频压到最低，全面同格提高（约 3 倍）
+	triggered_species_modifier = {
+		potential = { from? = { has_policy_flag = bgbn_integration_sanctuary } }
+		leader_species_weight_mult = -0.9
+	}
+	triggered_species_modifier = {
+		potential = { from? = { has_policy_flag = bgbn_integration_symbiosis } }
+		leader_species_weight_mult = -0.9
+	}
+	triggered_species_modifier = {
+		potential = { from? = { has_policy_flag = bgbn_integration_full_autonomy } }
+		leader_species_weight_mult = 2.0
+	}
+}

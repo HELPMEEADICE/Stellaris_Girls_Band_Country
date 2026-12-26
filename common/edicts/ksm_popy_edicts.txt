@@ -1,34 +1,3 @@
-create_bgbn_popy_edict = {
-    length = 1
-    icon = "GFX_edict_type_bgbn_popy"
-    resources = {
-        category = edicts
-        cost = {
-            energy=10
-        }
-    }
-    allow = {
-        is_ai = no
-		has_country_flag = bgbn_poppinparty
-		NOT = {has_country_flag = bgbn_POPY}
-    }
-	potential = {
-		is_ai = no
-		has_country_flag = bgbn_poppinparty
-		NOT = {has_country_flag = bgbn_POPY}
-	}
-    ai_weight = {
-        weight = 0
-    }
-    effect = {
-		hidden_effect = {
-			set_country_flag = bgbn_POPY
-            country_event = {
-                id = bgbn_popy.0
-            }
-        }
-    }
-}
 
 change_bgbn_popy_edict = {
     length = 1

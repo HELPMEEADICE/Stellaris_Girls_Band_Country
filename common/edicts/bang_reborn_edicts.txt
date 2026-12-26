@@ -2170,6 +2170,7 @@ reborn_bgbn_rose_edict = {
         }
     }
     allow = {
+		has_technology = tech_bgbn_violet_rose_command
         is_ai = no
 		NOT = {
 			any_owned_leader = {
@@ -2179,6 +2180,7 @@ reborn_bgbn_rose_edict = {
 		has_country_flag = bgbn_poppinparty
     }
 	potential = {
+		has_technology = tech_bgbn_violet_rose_command
 		is_ai = no
 		NOT = {
 			any_owned_leader = {
@@ -2206,6 +2208,7 @@ reborn_bgbn_pastel_edict = {
         }
     }
     allow = {
+		has_technology = tech_bgbn_pastel_grace_physics
         is_ai = no
 		NOT = {
 			any_owned_leader = {
@@ -2215,6 +2218,7 @@ reborn_bgbn_pastel_edict = {
 		has_country_flag = bgbn_poppinparty
     }
 	potential = {
+		has_technology = tech_bgbn_pastel_grace_physics
 		is_ai = no
 		NOT = {
 			any_owned_leader = {
@@ -2242,6 +2246,7 @@ reborn_bgbn_halo_edict = {
         }
     }
     allow = {
+		has_technology = tech_bgbn_genesis_halo_matrix
         is_ai = no
 		NOT = {
 			any_owned_leader = {
@@ -2251,6 +2256,7 @@ reborn_bgbn_halo_edict = {
 		has_country_flag = bgbn_poppinparty
     }
 	potential = {
+		has_technology = tech_bgbn_genesis_halo_matrix
 		is_ai = no
 		NOT = {
 			any_owned_leader = {
@@ -2278,6 +2284,7 @@ reborn_bgbn_aver_edict = {
         }
     }
     allow = {
+		has_technology = tech_bgbn_crimson_phantasm_projection
         is_ai = no
 		NOT = {
 			any_owned_leader = {
@@ -2287,6 +2294,7 @@ reborn_bgbn_aver_edict = {
 		has_country_flag = bgbn_poppinparty
     }
 	potential = {
+		has_technology = tech_bgbn_crimson_phantasm_projection
 		is_ai = no
 		NOT = {
 			any_owned_leader = {
@@ -2314,6 +2322,7 @@ reborn_bgbn_mew_edict = {
         }
     }
     allow = {
+		has_technology = tech_bgbn_galactic_canvas_projection
         is_ai = no
 		NOT = {
 			any_owned_leader = {
@@ -2323,6 +2332,7 @@ reborn_bgbn_mew_edict = {
 		has_country_flag = bgbn_poppinparty
     }
 	potential = {
+		has_technology = tech_bgbn_galactic_canvas_projection
 		is_ai = no
 		NOT = {
 			any_owned_leader = {

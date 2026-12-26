@@ -1,0 +1,14 @@
+﻿# 梦之结唱：独立物种类别（由事件创建，不参与随机生成）
+BGB_YMK = {
+	archetype = BGB_YUMK
+
+	playable = { always = no }
+	randomized = no
+
+	gender = yes
+	portrait_modding = yes
+	use_climate_preference = no
+	graphical_culture = humanoid_01
+	move_pop_sound_effect = "moving_pop_confirmation"
+	resources = {}
+}

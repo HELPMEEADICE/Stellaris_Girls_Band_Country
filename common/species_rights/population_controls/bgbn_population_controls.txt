@@ -1,0 +1,16 @@
+﻿# 梦之结唱专属人口控制：不能自然繁衍，只能由双重架构塑造所的心核谐鸣师组装
+population_control_bgbn_yumenokessho_no_reproduction = {
+	can_reproduce = no
+	pop_group_modifier = {
+		pop_happiness = 0.0
+	}
+	potential = {
+		exists = from
+		has_species_flag = bgbn_yumenokessho_mass_produced
+		from = { is_gestalt = no }
+	}
+	allow = {
+		hidden_trigger = { exists = from }
+	}
+	ai_will_do = { factor = 0 }
+}

@@ -357,6 +357,46 @@ country_event = {
 		custom_tooltip = C_bgbn_MEW
 	}
 }
+#bgbn_yumenokessho.10（梦结量产）——终极科技完成，帝国获得新物种「梦之结唱」
+country_event = {
+	id = bgbn_yumenokessho.10
+	title = bgbn_yumenokessho.10.t
+	desc = bgbn_yumenokessho.10.d
+	picture = GFX_evt_bgbn_yumenokessho_1
+	is_triggered_only = yes
+
+	immediate = {
+		create_species = {
+			name = "NAME_bgbn_yumenokessho_species"
+			plural = "NAME_bgbn_yumenokessho_species_plural"
+			class = BGB_YMK
+			portrait = "human"
+			traits = {
+				trait = trait_bgbn_yumenokessho_species
+			}
+			effect = {
+				save_event_target_as = bgbn_yumenokessho_species
+				save_global_event_target_as = bgbn_yumenokessho_species
+				set_species_flag = bgbn_yumenokessho_mass_produced
+			}
+		}
+
+		event_target:bgbn_yumenokessho_species = {
+			set_population_controls = { country = root type = population_control_bgbn_yumenokessho_no_reproduction cooldown = no }
+		}
+		capital_scope = {
+			while = {
+				count = 4
+				create_pop_group = { species = event_target:bgbn_yumenokessho_species }
+			}
+		}
+	}
+
+	option = {
+		name = bgbn_yumenokessho.10.a
+	}
+}
+
 #修复事件
 country_event = {
 	id = bgbn_leader_fix.1	#修复所有角色立绘，之后每添加一个新领袖都需要在这里加上代码

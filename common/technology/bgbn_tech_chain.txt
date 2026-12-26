@@ -1,6 +1,6 @@
-﻿# 科技链总表（固定文件）：按 物理 → 社会学 → 工程学 分区，共 174 个科技
+﻿# 科技链总表（固定文件）：按 物理 → 社会学 → 工程学 分区，共 181 个科技
 
-# ==================== 一、物理（60 项） ====================
+# ==================== 一、物理（62 项） ====================
 tech_bgbn_quantitative_empathy_hypothesis = {
 	area = physics
 	icon = tech_bgbn_quantitative_empathy_hypothesis
@@ -884,7 +884,39 @@ tech_bgbn_the_singularity_idol = {
 	ai_weight = { weight = 20 }
 }
 
-# ==================== 二、社会学（60 项） ====================
+tech_bgbn_violet_rose_command = {
+	area = physics
+	icon = tech_bgbn_violet_rose_command
+	tier = 3
+	cost = 12000
+	weight = 110
+	category = { particles }
+	prerequisites = { "tech_bgbn_primordial_kesshou_advent" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_armor_mult = 0.05	# 舰船装甲 +5%
+		ship_shield_mult = 0.05	# 舰船护盾 +5%
+	}
+	ai_weight = { weight = 70 }
+}
+
+tech_bgbn_crimson_phantasm_projection = {
+	area = physics
+	icon = tech_bgbn_crimson_phantasm_projection
+	tier = 3
+	cost = 12000
+	weight = 110
+	category = { particles }
+	prerequisites = { "tech_bgbn_primordial_kesshou_advent" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		ship_anomaly_research_speed_mult = 0.10	# 异常研究速度 +10%
+		ship_anomaly_generation_chance_mult = 0.10	# 异常点发现几率 +10%
+	}
+	ai_weight = { weight = 70 }
+}
+
+# ==================== 二、社会学（62 项） ====================
 tech_bgbn_the_debut_declaration = {
 	area = society
 	icon = tech_bgbn_the_debut_declaration
@@ -1757,7 +1789,39 @@ tech_bgbn_authorship = {
 	ai_weight = { weight = 20 }
 }
 
-# ==================== 三、工程学（54 项） ====================
+tech_bgbn_pastel_grace_physics = {
+	area = society
+	icon = tech_bgbn_pastel_grace_physics
+	tier = 3
+	cost = 12000
+	weight = 110
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_primordial_kesshou_advent" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_jobs_consumer_goods_produces_mult = 0.10	# 消费品岗位产出 +10%
+		planet_building_build_speed_mult = 0.10	# 行星建筑建造速度 +10%
+	}
+	ai_weight = { weight = 70 }
+}
+
+tech_bgbn_genesis_halo_matrix = {
+	area = society
+	icon = tech_bgbn_genesis_halo_matrix
+	tier = 3
+	cost = 12000
+	weight = 110
+	category = { statecraft }
+	prerequisites = { "tech_bgbn_primordial_kesshou_advent" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		pop_happiness = 0.05	# 人口幸福度 +5%
+		planet_stability_add = 5	# 行星稳定度 +5
+	}
+	ai_weight = { weight = 70 }
+}
+
+# ==================== 三、工程学（57 项） ====================
 tech_bgbn_glittersteel_plating = {
 	area = engineering
 	icon = tech_bgbn_glittersteel_plating
@@ -2507,4 +2571,58 @@ tech_bgbn_the_final_curtain_call = {
 	# 另附：所有星球修正 bgbn_grand_astral_stage、所有生物物种特质 trait_bgbn_starlight_resonance；原“立即获胜”已废弃
 	# 自动补挂见 events/bgbn_tech_chain_events.txt（.1/.2/.3）与 common/on_actions/06_bgbn_tech_chain_on_actions.txt
 	ai_weight = { weight = 20 }
+}
+
+tech_bgbn_primordial_kesshou_advent = {
+	area = engineering
+	icon = tech_bgbn_primordial_kesshou_advent
+	tier = 2
+	cost = 5000
+	weight = 140
+	category = { industry }
+	prerequisites = { "tech_bgbn_robotic_dance_troupes" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_unity_produces_mult = 0.05	# 凝聚力产出 +5%
+		all_technology_research_speed = 0.05	# 全科技研究速度 +5%
+	}
+	ai_weight = { weight = 100 }
+}
+
+tech_bgbn_galactic_canvas_projection = {
+	area = engineering
+	icon = tech_bgbn_galactic_canvas_projection
+	tier = 3
+	cost = 12000
+	weight = 110
+	category = { industry }
+	prerequisites = { "tech_bgbn_primordial_kesshou_advent" }
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		planet_building_build_speed_mult = 0.10	# 行星建筑建造速度 +10%
+		planet_jobs_unity_produces_mult = 0.05	# 岗位凝聚力产出 +5%
+	}
+	ai_weight = { weight = 70 }
+}
+
+tech_bgbn_kesshou_harmonics_symphony = {
+	area = engineering
+	icon = tech_bgbn_kesshou_harmonics_symphony
+	tier = 4
+	cost = 25000
+	weight = 300
+	is_rare = yes
+	category = { industry }
+	prerequisites = {
+		"tech_bgbn_violet_rose_command"
+		"tech_bgbn_pastel_grace_physics"
+		"tech_bgbn_genesis_halo_matrix"
+		"tech_bgbn_crimson_phantasm_projection"
+		"tech_bgbn_galactic_canvas_projection"
+	}
+	potential = { has_authority = auth_radiant_harmony }
+	modifier = {
+		country_unity_produces_mult = 0.10	# 凝聚力产出 +10%
+	}
+	ai_weight = { weight = 80 }
 }

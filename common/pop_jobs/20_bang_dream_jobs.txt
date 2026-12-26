@@ -79,3 +79,48 @@ band_girl = {
 		weight = 1000
 	}
 }
+
+# ==================== 梦之结唱：心核谐鸣师 ====================
+bgbn_core_harmonizer = {
+	category = specialist
+
+	swappable_data = {
+		default = {
+			building_icon = building_robot_assembly_plant
+			icon = roboticist
+		}
+	}
+	tags = { pop_assembly }
+
+	possible_pre_triggers = {
+		has_owner = yes
+		is_being_purged = no
+		is_being_assimilated = no
+		is_sapient = yes
+	}
+	possible_precalc = can_fill_specialist_job
+
+	resources = {
+		category = planet_jobs
+		produces = {
+			unity = 3
+		}
+		upkeep = {
+			energy = 2
+			consumer_goods = 1.5
+			food = 1
+		}
+	}
+
+	planet_modifier = {
+		planet_amenities_add = 5
+	}
+
+	triggered_planet_modifier = {
+		planet_pop_assembly_add = 1.5
+	}
+
+	weight = {
+		weight = 1000
+	}
+}

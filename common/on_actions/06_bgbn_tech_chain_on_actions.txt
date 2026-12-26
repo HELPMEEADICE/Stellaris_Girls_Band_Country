@@ -9,11 +9,24 @@ on_tech_increased = {
 on_colony_monthly_pulse = {
 	events = {
 		bgbn_tech_chain.2
+		bgbn_tech_chain.4
 	}
 }
 
 on_monthly_pulse_country = {
 	events = {
 		bgbn_tech_chain.3
+	}
+}
+
+on_building_complete = {
+	events = {
+		bgbn_tech_chain.5
+	}
+}
+
+on_building_upgraded = {
+	events = {
+		bgbn_tech_chain.5
 	}
 }

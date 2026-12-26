@@ -300,25 +300,24 @@ country_event = {
     trigger = {
         has_country_flag = bgbn_poppinparty
     }
-    
-    fire_only_once = yes #只触发一次
+
+    fire_only_once = yes
 
     option = {
         name = bgbn_ramdom_live.9.a
-        owner = {
-            add_modifier = {
+        add_modifier = {
             modifier = bgbn_ramdom_live_9
             days = 720
-            }
-            add_monthly_resource_mult = {
+        }
+        add_monthly_resource_mult = {
             resource = unity
             value = -3
             min = -60
             max = -3000
-            }
         }
     }
 }
+
 
 country_event = {
     id = bgbn_ramdom_live.10
@@ -329,17 +328,15 @@ country_event = {
     trigger = {
         has_country_flag = bgbn_poppinparty
     }
-    
-    fire_only_once = yes #只触发一次
+
+    fire_only_once = yes
 
     option = {
         name = bgbn_ramdom_live.10.a
-        owner = {
         add_modifier = {
             modifier = bgbn_ramdom_live_10_a
             days = 720
         }
-    }
     }
     option = {
         name = bgbn_ramdom_live.10.b
@@ -350,43 +347,38 @@ country_event = {
     }
 }
 
-planet_event = {
+
+country_event = {
     id = bgbn_ramdom_live.11
     title = bgbn_ramdom_live.11.name
     desc = bgbn_ramdom_live.11.desc
     is_triggered_only = yes
 
-    location = event_target:bgbn_random_live_11_planet
-    
     trigger = {
         has_country_flag = bgbn_poppinparty
     }
-    
-    fire_only_once = yes #只触发一次
-    
+
+    fire_only_once = yes
+
     immediate = {
-		while = {
-            count = 1
-            random_owned_planet = {
-                save_global_event_target_as = bgbn_random_live_11_planet
-            }
+        random_owned_planet = {
+            save_global_event_target_as = bgbn_random_live_11_planet
         }
-	}
-    
+    }
+
     option = {
         name = bgbn_ramdom_live.11.a
-        owner = {
-			country_event = { id = bgbn_ramdom_live.11 days = 90}
-		}	
-        resource = {
+        add_resource = {
             alloys = -50
             energy = -200
             consumer_goods = -50
         }
+        country_event = { id = bgbn_ramdom_live.12 days = 90 }
     }
 }
 
-planet_event = {
+
+country_event = {
     id = bgbn_ramdom_live.12
     title = bgbn_ramdom_live.12.name
     desc = bgbn_ramdom_live.12.desc
@@ -395,27 +387,18 @@ planet_event = {
     trigger = {
         has_country_flag = bgbn_poppinparty
     }
-    
-    fire_only_once = yes #只触发一次
-    
-    immediate = {
-		while = {
-            count = 1
-            random_owned_planet = {
-                save_global_event_target_as = bgbn_random_live_11_planet
-            }
-        }
-	}
+
+    fire_only_once = yes
+
     option = {
         name = bgbn_ramdom_live.12.a
-        owner = {
         add_modifier = {
             modifier = bgbn_ramdom_live_12
             days = 1080
         }
     }
-    }
 }
+
 
 country_event = {
     id = bgbn_ramdom_live.13
@@ -426,16 +409,15 @@ country_event = {
     trigger = {
         has_country_flag = bgbn_poppinparty
     }
-    
-    fire_only_once = yes #只触发一次
+
+    fire_only_once = yes
 
     option = {
         name = bgbn_ramdom_live.13.a
-        owner = {
-			country_event = { id = bgbn_ramdom_live.14 days = 90}
-		}	
+        country_event = { id = bgbn_ramdom_live.14 days = 90 }
     }
 }
+
 
 country_event = {
     id = bgbn_ramdom_live.14
@@ -446,15 +428,16 @@ country_event = {
     trigger = {
         has_country_flag = bgbn_poppinparty
     }
-    
-    fire_only_once = yes #只触发一次
+
+    fire_only_once = yes
 
     option = {
         name = bgbn_ramdom_live.14.a
     }
 }
 
-planet_event = {
+
+country_event = {
     id = bgbn_ramdom_live.15
     title = bgbn_ramdom_live.15.name
     desc = bgbn_ramdom_live.15.desc
@@ -463,25 +446,24 @@ planet_event = {
     trigger = {
         has_country_flag = bgbn_poppinparty
     }
-    
-    fire_only_once = yes #只触发一次
-    
+
+    fire_only_once = yes
+
     immediate = {
-        random_owned_planet = { 
+        random_owned_planet = {
             save_event_target_as = bgbn_random_live_15_planet
         }
     }
 
     option = {
         name = bgbn_ramdom_live.15.a
-        owner = {
         add_modifier = {
             modifier = bgbn_ramdom_live_15
             days = 1080
         }
     }
-    }
 }
+
 
 country_event = {
     id = bgbn_ramdom_live.16
@@ -492,25 +474,22 @@ country_event = {
     trigger = {
         has_country_flag = bgbn_poppinparty
     }
-    
-    fire_only_once = yes #只触发一次
+
+    fire_only_once = yes
 
     option = {
         name = bgbn_ramdom_live.16.a
-        owner = {
         add_modifier = {
             modifier = bgbn_ramdom_live_16
             days = -1
         }
     }
-    }
     option = {
         name = bgbn_ramdom_live.16.b
-        owner = {
-			country_event = { id = bgbn_ramdom_live.17 days = 90}
-		}
+        country_event = { id = bgbn_ramdom_live.17 days = 90 }
     }
 }
+
 
 country_event = {
     id = bgbn_ramdom_live.17
@@ -521,12 +500,12 @@ country_event = {
     trigger = {
         has_country_flag = bgbn_poppinparty
     }
-    
-    fire_only_once = yes #只触发一次
+
+    fire_only_once = yes
 
     option = {
         name = bgbn_ramdom_live.17.a
-        resource = {
+        add_resource = {
             energy = -1000
             influence = -100
             unity = -1000
@@ -534,15 +513,14 @@ country_event = {
     }
     option = {
         name = bgbn_ramdom_live.17.b
-        owner = {
-            add_modifier = {
+        add_modifier = {
             modifier = bgbn_ramdom_live_17
             days = 1800
         }
-			country_event = { id = bgbn_ramdom_live.18 days = 1800}
-		}
+        country_event = { id = bgbn_ramdom_live.18 days = 1800 }
     }
 }
+
 
 country_event = {
     id = bgbn_ramdom_live.18
@@ -553,19 +531,18 @@ country_event = {
     trigger = {
         has_country_flag = bgbn_poppinparty
     }
-    
-    fire_only_once = yes #只触发一次
+
+    fire_only_once = yes
 
     option = {
         name = bgbn_ramdom_live.18.a
-        owner = {
-            add_modifier = {
+        add_modifier = {
             modifier = bgbn_ramdom_live_18
             days = 1800
         }
     }
-    }
 }
+
 
 # ============================================================
 #  第二类事件：剧情链（Story Chains）　namespace = bgbn_story

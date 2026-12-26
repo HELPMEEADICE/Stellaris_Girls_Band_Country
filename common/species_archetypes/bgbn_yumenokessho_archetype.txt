@@ -1,0 +1,10 @@
+﻿# 梦之结唱：独立的双重架构仿生生命（非机器人 archetype，不走 robotic 硬编码）
+BGB_YUMK = {
+	inherit_trait_points_from = BIOLOGICAL
+	inherit_traits_from = { BIOLOGICAL }
+
+	resources = {
+		category = planet_pops
+		inline_script = "pop_resources/pop_misc_production"
+	}
+}

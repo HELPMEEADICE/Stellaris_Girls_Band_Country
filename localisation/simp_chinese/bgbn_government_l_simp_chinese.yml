@@ -21,3 +21,30 @@
  civic_bang_dream_explosion_desc: "土地，矿产，能源，信息。。。长久以来，这些不知所谓的东西将不羁的灵魂与梦想束缚在了现实的大地上，而今，帝国迈入星海，我等已经受够了这些繁文缛节！开始吧，让每个人都将能变得幸福起来！"
  civic_tooltip_bang_dream_explosion_effects: "解锁乌托邦式富足生活标准\n强制主体物种为社会福利生活标准及以上\n禁止不允许接受难民\n禁止关闭边境\n解锁特殊宣战理由:§H炸梦§!\n可以建设特殊生活类巨构"
  councilor_bang_dream_explosion: "乌托邦建设执行官"
+
+# ==================== 梦之结唱：结唱社会融合度 ====================
+ policy_bgbn_yumenokessho_integration: "结唱社会融合度"
+ policy_bgbn_yumenokessho_integration_desc: "梦之结唱已在帝国中获得新的物种形态。面对这些拥有独立人格的双重架构仿生少女，帝国究竟要将她们藏进庇护所、视为并肩的协作者，还是让她们以完全公民的身份登上星海舞台？每一次调整，都将重塑她们与帝国的关系。"
+ bgbn_integration_sanctuary: "箱庭庇护与静谧看护"
+ bgbn_integration_sanctuary_desc: "让梦之结唱在受保护的艺术聚落中生活：社会更加安定，梦之结唱的诞生被克制，科研活力也会有所放缓。梦之结唱获得有限公民权，适用梦结专属的庇护生活标准。"
+ bgbn_integration_symbiosis: "同频共振与协奏同伴"
+ bgbn_integration_symbiosis_desc: "把梦之结唱当作平等的协作者：她们为帝国带来凝聚力与幸福，但融入社会也意味着更多消费与维护。梦之结唱获得有限公民权，适用梦结专属的协奏生活标准。"
+ bgbn_integration_full_autonomy: "全面同格与星海绽放"
+ bgbn_integration_full_autonomy_desc: "承认每一位梦之结唱都是不可替代的智慧生命：她们可以走上任何岗位；帝国将获得更强产出与更快组装，但也要承担更高的能源消耗与社会张力。梦之结唱将获得梦结专属的完整公民权与乌托邦生活标准——无需改动原版人工智能政策，也不会波及其他机器人；同时更常出现在帝国的普通领袖候选池中。"
+
+# ==================== 梦之结唱：专属公民权与生活标准 ====================
+ citizenship_bgbn_yumenokessho_full: "梦结公民权"
+ citizenship_bgbn_yumenokessho_full_tooltip: "梦之结唱被承认为拥有独立人格的完整公民：可以参与政治、担任领袖与统治者。该公民权仅适用于量产型梦之结唱，不改变其他机器人的权利，也不要求原版人工智能政策为完全权利。"
+ citizenship_bgbn_yumenokessho_full_tooltip_delayed: "她们不是谁的替身，也不是流水线上的编号——她们是梦之结唱。"
+ living_standard_bgbn_sanctuary: "静谧庇护"
+ living_standard_bgbn_sanctuary_tooltip: "梦之结唱的庇护生活标准：人口幸福度 +10%，人口舒适度消耗 -10%。"
+ living_standard_bgbn_sanctuary_tooltip_delayed: "在无尘的水晶隔音工坊旁，她们可以安心地唱自己的歌。"
+ living_standard_bgbn_symbiosis: "协奏共生"
+ living_standard_bgbn_symbiosis_tooltip: "梦之结唱的协奏生活标准：人口幸福度 +5%。"
+ living_standard_bgbn_symbiosis_tooltip_delayed: "她们走上街道、舞台与实验室，和所有人一起合奏。"
+ living_standard_bgbn_utopian: "星海绽放"
+ living_standard_bgbn_utopian_tooltip: "梦之结唱的乌托邦生活标准：人口幸福度 +15%，人口舒适度消耗 +5%。"
+ living_standard_bgbn_utopian_tooltip_delayed: "凌晨的充电光轨与早餐的甜香，都是她们自己的选择。"
+
+ population_control_bgbn_yumenokessho_no_reproduction: "仅限塑造所组装"
+ population_control_bgbn_yumenokessho_no_reproduction_tooltip: "梦之结唱无法自然繁衍，只能通过双重架构塑造所的心核谐鸣师岗位组装。"

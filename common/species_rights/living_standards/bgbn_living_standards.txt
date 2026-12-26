@@ -1,0 +1,41 @@
+﻿# 梦之结唱专属生活标准（只对量产梦结物种生效）
+living_standard_bgbn_sanctuary = {
+	pop_group_modifier = {
+		pop_happiness = 0.10
+		pop_amenities_usage_mult = -0.10
+	}
+	potential = {
+		exists = from
+		has_species_flag = bgbn_yumenokessho_mass_produced
+		from = { is_gestalt = no }
+	}
+	allow = { hidden_trigger = { exists = from } }
+	ai_will_do = { factor = 0 }
+}
+
+living_standard_bgbn_symbiosis = {
+	pop_group_modifier = {
+		pop_happiness = 0.05
+	}
+	potential = {
+		exists = from
+		has_species_flag = bgbn_yumenokessho_mass_produced
+		from = { is_gestalt = no }
+	}
+	allow = { hidden_trigger = { exists = from } }
+	ai_will_do = { factor = 0 }
+}
+
+living_standard_bgbn_utopian = {
+	pop_group_modifier = {
+		pop_happiness = 0.15
+		pop_amenities_usage_mult = 0.05
+	}
+	potential = {
+		exists = from
+		has_species_flag = bgbn_yumenokessho_mass_produced
+		from = { is_gestalt = no }
+	}
+	allow = { hidden_trigger = { exists = from } }
+	ai_will_do = { factor = 0 }
+}
